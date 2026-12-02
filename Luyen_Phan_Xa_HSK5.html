@@ -21,6 +21,14 @@
 <script src="sakuga/button.js"></script>
 <script src="sakuga/tabs.js"></script>
 <script src="sakuga/toast.js"></script>
+<script src="sakuga/toggle.js"></script>
+<script src="sakuga/slider.js"></script>
+<script src="sakuga/checkbox.js"></script>
+<script src="sakuga/radio.js"></script>
+<script src="sakuga/input.js"></script>
+<script src="sakuga/progress.js"></script>
+<script src="sakuga/rating.js"></script>
+<script src="sakuga/tooltip.js"></script>
 <style id="sakuga-overrides">
 :root{
   --ink:#1d1a4a;--muted:#726e9f;--teal:#655bd6;--teal2:#1d1a4a;--mint:#f0efff;
@@ -73,11 +81,17 @@ sakuga-button{display:block;min-width:0;max-width:100%;overflow:hidden}sakuga-bu
 #draw>#zeroKeyPanel.challenge-first{grid-column:1/-1!important;grid-row:1!important;order:-10}
 .challenge-first::after{content:"TẠO BÀI";position:absolute;right:26px;top:18px;color:#ff5fa844;font-size:clamp(30px,5vw,72px);font-weight:950;letter-spacing:-.08em;transform:rotate(-7deg);pointer-events:none}
 .challenge-first>*{position:relative;z-index:1}.challenge-kicker{margin-bottom:6px;color:var(--sk-acc);font-size:12px;font-weight:950;letter-spacing:.16em;text-transform:uppercase}.challenge-first h2{margin:0 0 8px;font-size:clamp(26px,3vw,38px)}.challenge-first .tip{max-width:820px;font-size:14px}.challenge-first .zerokey-row{grid-template-columns:minmax(0,1fr) minmax(180px,220px)!important}.challenge-first textarea{min-height:210px;font-size:16px;line-height:1.75}.challenge-first #zeroKeyBtn{min-width:240px}
-.draw-controls-panel{grid-column:1;grid-row:2}.sync-panel{grid-column:2;grid-row:2 / span 3;min-width:0;overflow:hidden}.sync-panel .panel-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.sync-panel .panel-heading h2{margin-bottom:3px}.sync-kicker{color:var(--sk-acc);font-size:11px;font-weight:950;letter-spacing:.14em;text-transform:uppercase}.sync-badge{display:inline-flex;align-items:center;min-height:30px;padding:4px 9px;border:2px solid var(--ink);border-radius:999px;background:var(--sk-pri);font-size:11px;font-weight:900;white-space:nowrap}.sync-form{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:10px;margin-top:14px}.sync-form .field:first-child{grid-column:1/-1}.sync-form input{width:100%}.sync-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.sync-actions>.btn,.sync-actions>sakuga-button{flex:1 1 175px;min-width:0}.sync-panel .status{width:100%;margin-top:12px;white-space:normal}.sync-strip{margin-top:18px;padding-top:16px;border-top:3px solid var(--ink)}.sync-strip-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}.sync-strip-head strong{font-size:13px;letter-spacing:.08em;text-transform:uppercase}.sync-strip-head span{color:var(--muted);font-size:12px;font-weight:750}.sync-hsk-pages{display:flex;flex-wrap:wrap;gap:8px}.hsk-page{min-width:54px;min-height:36px;padding:6px 10px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);font:800 12px/1.2 inherit;cursor:pointer;box-shadow:3px 4px 0 #d8d5f0}.hsk-page:hover,.hsk-page.active{background:var(--sk-pri);box-shadow:2px 3px 0 var(--ink)}.hsk-page small{display:block;color:var(--muted);font-size:10px}.hsk-page.active small{color:var(--ink)}
+  .draw-controls-panel{grid-column:1/-1;grid-row:2}.sync-panel{grid-column:2;grid-row:2 / span 3;min-width:0;overflow:hidden}.sync-panel .panel-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.sync-panel .panel-heading h2{margin-bottom:3px}.sync-kicker{color:var(--sk-acc);font-size:11px;font-weight:950;letter-spacing:.14em;text-transform:uppercase}.sync-badge{display:inline-flex;align-items:center;min-height:30px;padding:4px 9px;border:2px solid var(--ink);border-radius:999px;background:var(--sk-pri);font-size:11px;font-weight:900;white-space:nowrap}.sync-form{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:10px;margin-top:14px}.sync-form .field:first-child{grid-column:1/-1}.sync-form input{width:100%}.sync-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.sync-actions>.btn,.sync-actions>sakuga-button{flex:1 1 175px;min-width:0}.sync-panel .status{width:100%;margin-top:12px;white-space:normal}.sync-strip{margin-top:18px;padding-top:16px;border-top:3px solid var(--ink)}.sync-strip-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}.sync-strip-head strong{font-size:13px;letter-spacing:.08em;text-transform:uppercase}.sync-strip-head span{color:var(--muted);font-size:12px;font-weight:750}.sync-hsk-pages{display:flex;flex-wrap:wrap;gap:8px}.hsk-page{min-width:54px;min-height:36px;padding:6px 10px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);font:800 12px/1.2 inherit;cursor:pointer;box-shadow:3px 4px 0 #d8d5f0}.hsk-page:hover,.hsk-page.active{background:var(--sk-pri);box-shadow:2px 3px 0 var(--ink)}.hsk-page small{display:block;color:var(--muted);font-size:10px}.hsk-page.active small{color:var(--ink)}
 .sync-tool{margin-top:18px;padding-top:16px;border-top:3px solid var(--ink)}.sync-tool h3{margin:0;font-size:18px}.tool-title{display:flex;align-items:baseline;justify-content:space-between;gap:8px}.tool-title span{color:var(--muted);font-size:11px}.inline-search{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:10px}.inline-search input{min-width:0}.inline-search .btn{min-height:44px}.sync-dictionary-results{max-height:520px;overflow:auto;margin-top:12px}.sync-dict-item{padding:13px;border:3px solid var(--ink);border-radius:14px;background:#fff;box-shadow:4px 5px 0 var(--sk-soft)}.sync-dict-item+.sync-dict-item{margin-top:12px}.sync-dict-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.sync-dict-word{font-size:28px;font-weight:950}.sync-dict-pinyin{color:var(--sk-acc);font-size:16px;font-weight:900}.sync-dict-meta{margin-top:3px;color:var(--muted);font-size:12px}.sync-dict-meanings{margin:8px 0 0;padding-left:20px}.sync-dict-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.sync-dict-actions .btn{min-height:40px;padding:7px 11px}.sync-empty{padding:14px;border:2px dashed #aaa4dd;border-radius:12px;color:var(--muted);font-size:13px}.sync-cache-list{display:grid;gap:7px;max-height:180px;overflow:auto;margin-top:9px}.sync-cache-item{display:flex;justify-content:space-between;gap:10px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:#fbfaff;font-size:13px}.sync-cache-item b{font-size:16px}.sync-cache-item span{color:var(--muted);text-align:right}
 @media(max-width:900px){#draw{grid-template-columns:minmax(0,1fr)}#draw>.panel,#draw>#zeroKeyPanel,#draw>#topicMixer,#draw>#drawExtras,#draw .draw-controls-panel,#draw .sync-panel{grid-column:1!important;grid-row:auto!important}.challenge-first{min-height:0}.challenge-first::after{right:14px;top:14px;font-size:42px}.sync-panel{display:block}.sync-form{grid-template-columns:1fr}.sync-form .field:first-child{grid-column:auto}.sync-actions{display:grid;grid-template-columns:1fr}.sync-dictionary-results{max-height:none}}
 @media(max-width:560px){.sync-panel .panel-heading{display:block}.sync-badge{margin-top:10px}.inline-search{grid-template-columns:1fr}.inline-search .btn{width:100%}}
 .sync-note{margin:8px 0 0;color:var(--muted);font-size:12px}.sync-analysis{display:grid;gap:10px;margin-top:14px}.sync-analysis-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.sync-analysis-card{padding:10px;border:2px solid var(--ink);border-radius:12px;background:#fff;box-shadow:3px 4px 0 var(--sk-soft)}.sync-analysis-card strong{display:block;font-size:20px;line-height:1.1}.sync-analysis-card span{display:block;margin-top:4px;color:var(--muted);font-size:11px;font-weight:800}.sync-analysis-list{display:grid;gap:5px;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:#fbfaff}.sync-analysis-list>strong{font-size:12px;text-transform:uppercase;letter-spacing:.08em}.sync-analysis-list>div{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:12px}.sync-analysis-list>div b{color:var(--ink)}.sync-analysis-list small{color:var(--muted)}
+  .challenge-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}.challenge-heading>div:first-child{min-width:0}.challenge-heading .btn,.challenge-heading sakuga-button{flex:0 0 auto;min-width:180px}.zero-key-reveal{grid-column:1/-1;display:flex;align-items:center;gap:12px;margin-bottom:18px;padding:14px 18px;border:3px dashed var(--sk-acc);border-radius:15px;background:#fff0f6}.zero-key-reveal[hidden]{display:none!important}.zero-key-reveal .btn,.zero-key-reveal sakuga-button{min-width:220px}
+  @media(max-width:560px){.challenge-heading{display:block}.challenge-heading .btn,.challenge-heading sakuga-button,.zero-key-reveal .btn,.zero-key-reveal sakuga-button{width:100%;min-width:0;margin-top:10px}}
+  .hsk-filter strong{display:flex;align-items:center;gap:8px}.hsk-help,.practice-help{display:inline-block!important;margin:0!important;width:30px;height:30px}.hsk-help::part(button),.practice-help::part(button){width:30px;height:30px;padding:0;box-shadow:3px 3px 0 var(--sk-soft);font-size:13px}.hsk-filter sakuga-slider{display:block;min-width:0;--sk-slider-width:100%;margin:30px 0 0}.mode-choice sakuga-radio{display:block}.practice-meta{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:16px 0 4px;padding-top:14px;border-top:3px solid var(--ink);color:var(--muted);font-size:12px;font-weight:850}.practice-meta sakuga-rating{display:inline-block}.challenge-toggle{display:flex;align-items:center;gap:8px;flex:0 0 auto;color:var(--muted);font-size:12px;font-weight:850}.challenge-toggle sakuga-toggle{flex:0 0 108px;margin:0 21px 0 0}.challenge-toggle sakuga-tooltip{margin:0}.challenge-toggle .help{margin:0}.zero-key-progress{display:block;width:100%;--sk-progress-width:100%;margin:10px 0 2px}.zero-key-progress[hidden]{display:none!important}.sync-form sakuga-checkbox{grid-column:1/-1;margin-top:4px}.inline-search sakuga-input,#search{display:block;min-width:0;--sk-input-width:100%}.hsk-page{display:inline-block;min-width:54px}.hsk-page::part(button){min-width:54px;min-height:36px;padding:6px 10px;border-radius:10px;font:800 12px/1.2 inherit;box-shadow:3px 4px 0 #d8d5f0}.hsk-page:hover::part(button),.hsk-page.active::part(button){background:var(--sk-pri);box-shadow:2px 3px 0 var(--ink)}.hsk-page small{display:block;color:var(--muted);font-size:10px}.hsk-page.active small{color:var(--ink)}.sync-dict-actions sakuga-button{min-width:80px}.sync-dict-actions sakuga-button::part(button){min-height:40px;padding:7px 11px;font-size:13px}
+</style>
+<style id="tools-layout">
+  #toolsContent{display:grid;gap:18px;align-items:start}#toolsContent>.panel,#toolsContent>aside{grid-column:1!important;grid-row:auto!important;margin:0}#toolsContent .table-wrap{max-height:610px}.tools-intro{background:linear-gradient(135deg,#fff7fb,#fff)}.hanzii-inline-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:16px;align-items:start}.hanzii-inline-main{min-width:0}.hanzii-inline-side{position:sticky;top:18px;min-height:140px;max-height:calc(100vh - 40px);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:14px;border:3px solid var(--ink);border-radius:14px;background:#fff;box-shadow:4px 5px 0 var(--sk-soft)}.hanzii-inline-side .hanzii-result{margin-top:0}.hanzii-inline-side .hanzii-card{margin-top:0}.hanzii-inline-side .hanzii-card+.hanzii-card{margin-top:12px}.chinese-learning-reader#inlineSegmentResults,.chinese-learning-reader#segmentResults{font-size:clamp(24px,2.7vw,36px);line-height:2.05;letter-spacing:-.015em}.chinese-learning-reader#inlineSegmentResults .cl-reader-line,.chinese-learning-reader#segmentResults .cl-reader-line{min-height:52px;word-break:keep-all;overflow-wrap:anywhere;font-weight:700}.chinese-learning-reader#inlineSegmentResults .segment-run,.chinese-learning-reader#segmentResults .segment-run{gap:8px;margin-inline:3px}.chinese-learning-reader#inlineSegmentResults .zh-chip,.chinese-learning-reader#segmentResults .zh-chip,.chinese-learning-reader#inlineSegmentResults .zh-segment-char,.chinese-learning-reader#segmentResults .zh-segment-char{min-width:1.2em;padding:4px 9px;border-width:3px;font-size:1em;line-height:1.55}.chinese-learning-reader#inlineSegmentResults .zh-segment-chip,.chinese-learning-reader#segmentResults .zh-segment-chip{min-height:1.7em;padding:3px;border-width:3px;border-radius:10px;font-size:1em}.chinese-learning-reader#inlineSegmentResults .zh-segment-chars,.chinese-learning-reader#segmentResults .zh-segment-chars{gap:3px}@media(max-width:900px){.hanzii-inline-grid{grid-template-columns:1fr}.hanzii-inline-side{position:static;max-height:420px}}@media(max-width:560px){.chinese-learning-reader#inlineSegmentResults,.chinese-learning-reader#segmentResults{font-size:24px;line-height:1.95}.chinese-learning-reader#inlineSegmentResults .cl-reader-line,.chinese-learning-reader#segmentResults .cl-reader-line{min-height:46px}}
 </style>
 </head>
 <body>
@@ -88,8 +102,8 @@ sakuga-button{display:block;min-width:0;max-width:100%;overflow:hidden}sakuga-bu
     <div class="panel"><div class="controls"><div class="field"><label for="topic">Chủ đề</label><select id="topic"></select></div><div class="field"><label for="count">Số từ</label><select id="count"><option value="random">Ngẫu nhiên</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div><button id="drawBtn" class="btn">Bốc từ mới</button><button id="copyBtn" class="btn secondary">Sao chép</button></div><p id="status" class="status" aria-live="polite"></p><div class="output"><textarea id="output" readonly placeholder="Các từ đã chọn sẽ hiện ở đây..."></textarea></div></div>
     <div class="panel"><p class="tip"><span class="legend"></span>Dòng màu đỏ là từ đã được chọn trong lượt hiện tại.</p><div class="table-wrap"><table class="words"><thead><tr><th>Chữ Hán</th><th>Pinyin</th><th>Nghĩa tiếng Việt</th><th>Chủ đề</th><th>Cấp</th></tr></thead><tbody id="wordRows"></tbody></table></div></div>
   </section>
-  <section id="practice" class="view hidden"><div class="panel"><div class="controls"><div class="field"><label for="mode">Chế độ luyện</label><select id="mode"><option value="zh">Trung → Việt</option><option value="vi">Việt → Trung</option></select></div><div></div><button id="checkBtn" class="btn">Chấm đáp án</button><button id="clearBtn" class="btn secondary">Xóa đáp án</button></div><p class="tip">Gõ câu trả lời vào từng ô rồi bấm “Chấm đáp án”. Có thể nhập một nghĩa tiếng Việt hợp lệ trong danh sách nghĩa.</p><div id="practiceRows" class="practice-grid"></div><p id="score" class="status"></p></div></section>
-  <section id="bank" class="view hidden"><div class="panel"><div class="controls"><div class="field"><label for="search">Tìm trong kho từ</label><input id="search" placeholder="Nhập chữ Hán, pinyin hoặc nghĩa..." autocomplete="off"></div><div class="field"><label for="bankTopic">Lọc chủ đề</label><select id="bankTopic"></select></div><div></div><div></div></div><p id="bankStatus" class="status"></p><div class="table-wrap"><table class="words"><thead><tr><th>Chữ Hán</th><th>Pinyin</th><th>Nghĩa tiếng Việt</th><th>Chủ đề</th><th>Cấp</th></tr></thead><tbody id="bankRows"></tbody></table></div></div></section>
+  <section id="practice" class="view hidden"><div class="panel"><div class="controls"><div class="field mode-choice"><sakuga-radio id="mode" label="Chế độ luyện"><option value="zh" selected>Trung → Việt</option><option value="vi">Việt → Trung</option></sakuga-radio></div><div></div><button id="checkBtn" class="btn">Chấm đáp án</button><button id="clearBtn" class="btn secondary">Xóa đáp án</button></div><div class="practice-meta"><span>Đánh giá độ khó của lượt này</span><sakuga-rating id="practiceDifficulty" label="Độ khó lượt luyện"></sakuga-rating><sakuga-tooltip class="practice-help" text="Đánh giá chỉ lưu trên máy này, không ảnh hưởng điểm." label="Giải thích đánh giá">?</sakuga-tooltip></div><p class="tip">Gõ câu trả lời vào từng ô rồi bấm “Chấm đáp án”. Có thể nhập một nghĩa tiếng Việt hợp lệ trong danh sách nghĩa.</p><div id="practiceRows" class="practice-grid"></div><p id="score" class="status"></p></div></section>
+  <section id="bank" class="view hidden"><div class="panel"><div class="controls"><div class="field"><sakuga-input id="search" label="Tìm trong kho từ" placeholder="Nhập chữ Hán, pinyin hoặc nghĩa..." autocomplete="off" style="--sk-input-width:100%"></sakuga-input></div><div class="field"><label for="bankTopic">Lọc chủ đề</label><select id="bankTopic"></select></div><div></div><div></div></div><p id="bankStatus" class="status"></p><div class="table-wrap"><table class="words"><thead><tr><th>Chữ Hán</th><th>Pinyin</th><th>Nghĩa tiếng Việt</th><th>Chủ đề</th><th>Cấp</th></tr></thead><tbody id="bankRows"></tbody></table></div></div></section>
 </main>
 <script>
 const data=[];
@@ -120,7 +134,7 @@ function topicNameForRow(row){const group=topicGroups.find(g=>g.topics.includes(
 function persistTopicGroups(){localStorage.setItem(topicGroupStorageKey,JSON.stringify(topicGroups))}
 function levelValue(value){const m=String(value??'').match(/(?:HSK\s*)?(\d)/i);return m?Number(m[1]):9}
 function levelAllowed(row,index){const n=levelValue(row[index]);return n>=Number($('hskMin')?.value||1)&&n<=Number($('hskMax')?.value||9)}
-function setupHskFilter(){const hero=document.querySelector('.hero');const box=document.createElement('div');box.className='hsk-filter';box.innerHTML='<strong>Lọc HSK</strong><span id="hskLabel">HSK 1–9</span><label>từ <input id="hskMin" type="range" min="1" max="9" value="1"></label><label>đến <input id="hskMax" type="range" min="1" max="9" value="9"></label>';hero.append(box);const min=$('hskMin'),max=$('hskMax');const sync=()=>{if(Number(min.value)>Number(max.value))min.value=max.value;if(Number(max.value)<Number(min.value))max.value=min.value;$('hskLabel').textContent=`HSK ${min.value}–${max.value}`;refreshPool();refreshPracticeSet();renderBank();renderReferenceTables()};min.oninput=sync;max.oninput=sync}
+function setupHskFilter(){const hero=document.querySelector('.hero');const box=document.createElement('div');box.className='hsk-filter';box.innerHTML='<strong>Lọc HSK <sakuga-tooltip class="hsk-help" text="Giữ khoảng HSK để lượt bốc, luyện phản xạ và kho từ dùng cùng một bộ lọc." label="Giải thích bộ lọc">?</sakuga-tooltip></strong><span id="hskLabel">HSK 1–9</span><label>từ <sakuga-slider id="hskMin" min="1" max="9" step="1" value="1" unit="" label="HSK thấp nhất"></sakuga-slider></label><label>đến <sakuga-slider id="hskMax" min="1" max="9" step="1" value="9" unit="" label="HSK cao nhất"></sakuga-slider></label>';hero.append(box);const min=$('hskMin'),max=$('hskMax');const sync=()=>{if(Number(min.value)>Number(max.value))min.value=max.value;if(Number(max.value)<Number(min.value))max.value=min.value;$('hskLabel').textContent=`HSK ${min.value}–${max.value}`;refreshPool();refreshPracticeSet();renderBank();renderReferenceTables()};min.onchange=sync;max.onchange=sync}
 const allLabel='Tất cả';
 let topics=[allLabel,...new Set(data.map(r=>r[0]))];
 for(const t of topics){$('topic').add(new Option(t,t));$('bankTopic').add(new Option(t,t))}
@@ -135,7 +149,7 @@ function renderPractice(){const frag=document.createDocumentFragment();for(const
 let currentFormulas=[],currentMeasures=[];
 function pickRandom(rows,n){const a=rows.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,Math.min(n,a.length))}
 function measuresForWord(row){const text=row[1]+' '+row[3];const found=[];for(const noun of Object.keys(measureMap))if(text.includes(noun)&&!found.includes(measureMap[noun]))found.push(measureMap[noun]);return found}
-function renderDrawExtras(){let panel=$('drawExtras');if(!panel){panel=document.createElement('div');panel.id='drawExtras';panel.className='panel';$('draw').append(panel)}const formulaText=currentFormulas.map(r=>`<li><b>${r[0]}</b> · ${r[1]} · ${r[3]} · ${r[4]}</li>`).join('');const measureText=currentMeasures.length?currentMeasures.map(x=>`<li><b>${x}</b></li>`).join(''):'<li>Chưa tìm thấy danh từ có lượng từ riêng trong lượt này.</li>';panel.innerHTML=`<div class="practice-grid"><div><h3>Công thức của lượt này (${currentFormulas.length})</h3><ul>${formulaText||'<li>Chưa có lượt bốc.</li>'}</ul></div><div><h3>Lượng từ đi theo danh từ</h3><ul>${measureText}</ul></div></div>`}
+function renderDrawExtras(){let panel=$('drawExtras'),host=$('toolsContent')||$('draw');if(!panel){panel=document.createElement('div');panel.id='drawExtras';panel.className='panel';host.append(panel)}else if(panel.parentElement!==host)host.append(panel);const formulaText=currentFormulas.map(r=>`<li><b>${r[0]}</b> · ${r[1]} · ${r[3]} · ${r[4]}</li>`).join('');const measureText=currentMeasures.length?currentMeasures.map(x=>`<li><b>${x}</b></li>`).join(''):'<li>Chưa tìm thấy danh từ có lượng từ riêng trong lượt này.</li>';panel.innerHTML=`<h2>Chi tiết lượt bốc</h2><div class="practice-grid"><div><h3>Công thức của lượt này (${currentFormulas.length})</h3><ul>${formulaText||'<li>Chưa có lượt bốc.</li>'}</ul></div><div><h3>Lượng từ đi theo danh từ</h3><ul>${measureText}</ul></div></div>`}
 function draw(){const available=currentPool.filter(r=>!recent.includes(r[1]));const source=available.length>=7?available:currentPool;let n=$('count').value==='random'?7+Math.floor(Math.random()*4):Number($('count').value);n=Math.min(n,source.length);selected=pickRandom(source,n);recent=[...selected.map(r=>r[1]),...recent.filter(k=>!selected.some(r=>r[1]===k))].slice(0,30);localStorage.setItem('phanxa_recent',JSON.stringify(recent));currentFormulas=pickRandom(formulas.filter(r=>levelAllowed(r,0)),3+Math.floor(Math.random()*3));currentMeasures=[...new Set(selected.flatMap(measuresForWord))];$('output').value=selected.map(r=>`${r[1]} | ${r[2]} | ${r[3]}`).join('\\n');$('status').textContent=`Đã bốc ${n} từ, ${currentFormulas.length} công thức và ${currentMeasures.length} nhóm lượng từ phù hợp.`;renderTable(currentPool.slice(0,500),'wordRows',true);renderDrawExtras();renderPractice()}
 let practiceSet=[];
 function refreshPracticeSet(){const topic=$('practiceTopic').value;const rows=poolFor(topic);const limit=$('practiceLimit').value;practiceSet=limit==='all'?rows:rows.slice(0,Number(limit));renderPractice()}
@@ -397,7 +411,7 @@ function setupTopicMixer(){
 }
 function setupPromptDirection(){
   const controls=$('drawBtn').parentElement;
-  if(!$('promptDirection')){const field=document.createElement('div');field.className='field';field.innerHTML='<label for="promptDirection">Chế độ tạo prompt</label><select id="promptDirection"><option value="zh-vi">Trung → Việt</option><option value="vi-zh">Việt → Trung (tạo Trung trước)</option></select>';controls.insertBefore(field,$('promptBtn'))}
+  if(!$('promptDirection')){const field=document.createElement('div');field.className='field mode-choice';field.innerHTML='<sakuga-radio id="promptDirection" label="Chế độ tạo prompt"><option value="zh-vi">Trung → Việt</option><option value="vi-zh" selected>Việt → Trung (tạo Trung trước)</option></sakuga-radio>';controls.insertBefore(field,$('promptBtn'))}
   const saved=localStorage.getItem('phanxa_prompt_direction');
   const direction=saved&&['vi-zh','zh-vi'].includes(saved)?saved:($('mode')?.value==='zh'?'zh-vi':'vi-zh');
   $('promptDirection').value=direction;
@@ -417,14 +431,14 @@ buildSentencePrompt=function(){
   const source=buildCopyText();if(!source)return '';
   const direction=$('promptDirection')?.value||'vi-zh';
   const directionText=direction==='zh-vi'?'Trung → Việt':'Việt → Trung';
-  const directionInstruction=direction==='vi-zh'?'Trước hết hãy tạo câu/đoạn gốc bằng tiếng Trung, sau đó mới dịch chính câu/đoạn đó sang tiếng Việt. Chỉ đưa phần tiếng Việt làm đề bài để người học viết lại tiếng Trung; giữ bản tiếng Trung làm đáp án và không hiện trước.':'Hãy tạo câu/đoạn gốc bằng tiếng Trung rồi đưa chính câu/đoạn đó làm đề bài để người học dịch sang tiếng Việt.';
+  const directionInstruction=direction==='vi-zh'?'Trước hết hãy tạo câu/đoạn gốc bằng tiếng Trung, sau đó mới dịch chính câu/đoạn đó sang tiếng Việt. Khi trả kết quả phải có đủ cả bản tiếng Việt và bản tiếng Trung; không được chỉ trả bản tiếng Việt. Dùng đúng định dạng TIẾNG VIỆT: ... rồi TIẾNG TRUNG: ... .':'Hãy tạo câu/đoạn gốc bằng tiếng Trung rồi đưa chính câu/đoạn đó làm đề bài để người học dịch sang tiếng Việt.';
   return ['Bạn là giáo viên luyện phản xạ tiếng Trung cho người Việt.',
     'Dựa đúng vào danh sách dữ liệu bên dưới để tạo bài luyện. Bắt buộc sử dụng TOÀN BỘ các từ vựng đã chọn ít nhất một lần; không bỏ bớt và không tự chọn ngẫu nhiên một phần danh sách.',
     'Nếu không thể đưa hết vào một câu tự nhiên, hãy tạo một đoạn văn 3–5 câu liên mạch để bao phủ toàn bộ từ vựng. Ưu tiên công thức HSK và lượng từ phù hợp trong dữ liệu.',
     '',source,'',
     `Chiều dịch bắt buộc: ${directionText}. Không được tự đổi chiều và không được bốc ngẫu nhiên chiều dịch.`,
     directionInstruction,
-    'Chỉ hiện phần bài tập cần tôi trả lời trước, chưa hiện đáp án.',
+    direction==='vi-zh'?'Luôn hiển thị đồng thời cả bản tiếng Việt và bản tiếng Trung trong kết quả.':'Chỉ hiện phần bài tập cần tôi trả lời trước, chưa hiện đáp án.',
     'Sau khi tôi trả lời, mới đưa câu/đoạn đúng, pinyin, nghĩa tiếng Việt và góp ý ngắn.'].join('\\n');
 };
 setupReferenceView();setupHskFilter();renderReferenceTables();setupSingleWordPractice();setupPromptButton();setupPromptDirection();setupRetryBehavior();refreshPracticeSet();setupTopicMixer();
@@ -433,7 +447,7 @@ buildSentencePrompt=function(){
   const source=buildCopyText();if(!source)return '';
   const direction=$('promptDirection')?.value||'vi-zh';
   const directionText=direction==='zh-vi'?'Trung → Việt':'Việt → Trung';
-  const directionInstruction=direction==='vi-zh'?'Bắt buộc tạo câu/đoạn gốc bằng tiếng Trung trước, sau đó mới dịch đúng câu/đoạn đó sang tiếng Việt. Khi ra đề chỉ hiển thị bản tiếng Việt để người học viết lại tiếng Trung; giữ bản tiếng Trung làm đáp án và không hiện trước.':'Bắt buộc tạo câu/đoạn gốc bằng tiếng Trung, sau đó dùng chính câu/đoạn đó làm đề để người học dịch sang tiếng Việt.';
+  const directionInstruction=direction==='vi-zh'?'Bắt buộc tạo câu/đoạn gốc bằng tiếng Trung trước, sau đó mới dịch đúng câu/đoạn đó sang tiếng Việt. Khi trả kết quả phải có ĐỦ CẢ hai bản: bản tiếng Việt làm đề và bản tiếng Trung làm đáp án; không được chỉ trả bản tiếng Việt. Dùng đúng định dạng: TIẾNG VIỆT: ... rồi TIẾNG TRUNG: ... .':'Bắt buộc tạo câu/đoạn gốc bằng tiếng Trung, sau đó dùng chính câu/đoạn đó làm đề để người học dịch sang tiếng Việt.';
   const practiceDirection=$('mode')?.value==='zh'?'Trung → Việt':'Việt → Trung';
   const hskMin=Number($('hskMin')?.value||1),hskMax=Number($('hskMax')?.value||9);
   return ['Bạn là giáo viên luyện phản xạ tiếng Trung cho người Việt.',
@@ -444,7 +458,7 @@ buildSentencePrompt=function(){
     directionInstruction,
     `Khoảng HSK bắt buộc: HSK ${hskMin}–${hskMax}. Chỉ ưu tiên sử dụng từ và công thức trong khoảng HSK này; không tự gán cấp HSK cho mục chưa phân loại.`,
     `Chiều đang chọn ở phần luyện phản xạ: ${practiceDirection}.`,
-    'Chỉ hiện phần bài tập để tôi trả lời trước, chưa hiện đáp án. Sau khi tôi trả lời, mới đưa câu/đoạn đúng, pinyin, nghĩa tiếng Việt và góp ý ngắn.'].join('\n');
+    direction==='vi-zh'?'Với Việt → Trung, luôn hiển thị đồng thời cả TIẾNG VIỆT và TIẾNG TRUNG trong kết quả; không ẩn bản tiếng Trung. Với Trung → Việt, có thể đưa câu Trung làm đề và phần dịch Việt sau đó.':'Chỉ hiện phần bài tập để tôi trả lời trước, chưa hiện đáp án. Sau khi tôi trả lời, mới đưa câu/đoạn đúng, pinyin, nghĩa tiếng Việt và góp ý ngắn.'].join('\n');
 };
 function setupSessionPersistence(){
   const key='phanxa_session_v1';
@@ -479,7 +493,7 @@ function setupSessionPersistence(){
   }
   const oldDraw=draw;draw=function(){oldDraw();save()};
   ['topic','count','promptDirection'].forEach(id=>$(id)?.addEventListener('change',save));
-  ['hskMin','hskMax'].forEach(id=>$(id)?.addEventListener('input',save));
+  ['hskMin','hskMax'].forEach(id=>{ $(id)?.addEventListener('input',save); $(id)?.addEventListener('change',save) });
   $('topicMixer')?.addEventListener('click',()=>setTimeout(save,0));
   $('clearTopicMix')?.addEventListener('click',()=>setTimeout(save,0));
   window.addEventListener('beforeunload',save);
@@ -489,7 +503,7 @@ function buildZeroKeyPrompt(){
   if(!selected.length)return '';
   const direction=$('promptDirection')?.value||'vi-zh';
   const directionText=direction==='zh-vi'?'Trung → Việt':'Việt → Trung';
-  const directionInstruction=direction==='vi-zh'?'先在内部生成完整的简体中文原句，再准确翻译成越南语。越南语是给学习者的题面，中文原句是答案；但本次接口仍只返回中文原句或中文短文，供页面进行中文分词。':'先生成完整的简体中文原句，再把这句中文作为题面，等待学习者回答越南语；本次接口只返回中文原句或中文短文。';
+  const directionInstruction=direction==='vi-zh'?'先在内部生成完整的简体中文原句，再准确翻译成越南语。必须同时返回越南语题面和中文原句答案，不能只返回越南语。严格使用两段格式：VIETNAMESE: 后面是越南语；CHINESE: 后面是对应的简体中文原句。':'先生成完整的简体中文原句，再把这句中文作为题面，等待学习者回答越南语；本次接口只返回中文原句或中文短文。';
   const practiceDirection=$('mode')?.value==='zh'?'Trung → Việt':'Việt → Trung';
   const hskMin=Number($('hskMin')?.value||1),hskMax=Number($('hskMax')?.value||9);
   const wordBlock=selected.map((r,i)=>(i+1)+'. '+r[1]+'（'+r[3]+'）').join('\n');
@@ -502,9 +516,26 @@ function buildZeroKeyPrompt(){
     directionInstruction,
     `练习界面当前方向：${practiceDirection}。`,
     `HSK等级要求：HSK ${hskMin}–${hskMax}。优先并且只使用这个范围内的词汇和句型，不要自行给未分类词汇臆造HSK等级。`,
-    '只返回简体中文句子或简体中文短文，不要输出任何解释、翻译、拼音、标题、编号、代码块或其他内容。',
+    direction==='vi-zh'?'越南语到中文模式必须同时输出越南语和简体中文，严格使用 VIETNAMESE: 与 CHINESE: 两个标签，不要输出解释、拼音、标题、编号或代码块。':'只返回简体中文句子或简体中文短文，不要输出任何解释、翻译、拼音、标题、编号、代码块或其他内容。',
     '如果全部内容无法放进一句话，请生成3到5句连贯的简体中文短文。',
     '', '学习词汇：', wordBlock, '', 'HSK句型：', formulaBlock, '', '量词搭配：', measureBlock].join('\n');
+}
+function parseZeroKeyResponse(text,direction){
+  const clean=String(text||'').replace(/^\x60{3}(?:text|chinese)?\s*/i,'').replace(/\s*\x60{3}$/,'').trim();
+  if(direction!=='vi-zh')return{display:clean,chinese:clean,vietnamese:'',bilingual:false};
+  const vietnamese=[],chinese=[];let section='';
+  for(const raw of clean.split(/\r?\n/)){
+    const line=raw.replace(/^\s*(?:[*_#>\x60-]+\s*)+/,'').replace(/[*_]+/g,'').trim();
+    const viMatch=line.match(/^(?:VIETNAMESE|TIẾNG VIỆT|越南语)\s*[:：]\s*(.*)$/i);
+    const zhMatch=line.match(/^(?:CHINESE|TIẾNG TRUNG|中文)\s*[:：]\s*(.*)$/i);
+    if(viMatch){section='vi';if(viMatch[1])vietnamese.push(viMatch[1]);continue}
+    if(zhMatch){section='zh';if(zhMatch[1])chinese.push(zhMatch[1]);continue}
+    if(section==='vi')vietnamese.push(raw.trim());
+    if(section==='zh')chinese.push(raw.trim());
+  }
+  const viText=vietnamese.join('\n').trim(),zhText=chinese.join('\n').trim();
+  if(viText&&zhText)return{display:`Tiếng Việt:\n${viText}\n\nTiếng Trung:\n${zhText}`,chinese:zhText,vietnamese:viText,bilingual:true};
+  return{display:clean,chinese:clean,vietnamese:viText,bilingual:false};
 }
 function setupZeroKeyGenerator(){
   const oldPrompt=$('promptBtn');if(oldPrompt)oldPrompt.remove();
@@ -513,12 +544,36 @@ function setupZeroKeyGenerator(){
   if(!btn){btn=document.createElement('button');btn.id='zeroKeyBtn';btn.className='btn gold';btn.textContent='ZeroKey tạo câu';controls.append(btn)}
   let panel=$('zeroKeyPanel');
   if(!panel){panel=document.createElement('div');panel.id='zeroKeyPanel';panel.className='panel zerokey-card';$('draw').insertBefore(panel,$('draw').children[1])}
-  panel.innerHTML='<h3>Tạo bài trực tiếp bằng ZeroKey</h3><p class="tip">ZeroKey dùng phiên ChatGPT cục bộ. API mặc định: <code>http://127.0.0.1:8088/v1/chat/completions</code>. Nếu Chrome ZeroKey chưa đăng nhập ChatGPT, hãy đăng nhập trong cửa sổ Chrome mà ZeroKey mở.</p><div class="zerokey-row"><div class="field"><label for="zeroKeyEndpoint">Địa chỉ API</label><input id="zeroKeyEndpoint" value="http://127.0.0.1:8088/v1/chat/completions" autocomplete="off"></div><div class="field"><label for="zeroKeyModel">Model</label><input id="zeroKeyModel" value="chatgpt" autocomplete="off"></div></div><div class="zerokey-actions"><button id="copySentenceBtn" class="btn secondary">Sao chép câu</button></div><p id="zeroKeyStatus" class="status" aria-live="polite"></p><textarea id="sentenceResult" readonly placeholder="Câu/đoạn tiếng Trung do ZeroKey tạo sẽ hiện ở đây..."></textarea>';
+  panel.innerHTML='<h3>Tạo bài trực tiếp bằng ZeroKey</h3><p class="tip">ZeroKey dùng phiên ChatGPT cục bộ. API mặc định: <code>http://127.0.0.1:8088/v1/chat/completions</code>. Nếu Chrome ZeroKey chưa đăng nhập ChatGPT, hãy đăng nhập trong cửa sổ Chrome mà ZeroKey mở.</p><div class="zerokey-row"><div class="field"><label for="zeroKeyEndpoint">Địa chỉ API</label><input id="zeroKeyEndpoint" value="http://127.0.0.1:8088/v1/chat/completions" autocomplete="off"></div><div class="field"><label for="zeroKeyModel">Model</label><input id="zeroKeyModel" value="chatgpt" autocomplete="off"></div></div><div class="zerokey-actions"><button id="copySentenceBtn" class="btn secondary">Sao chép câu</button></div><p id="zeroKeyStatus" class="status" aria-live="polite"></p><sakuga-progress id="zeroKeyProgress" class="zero-key-progress" label="Tiến độ tạo câu" hidden></sakuga-progress><textarea id="sentenceResult" readonly placeholder="Câu/đoạn tiếng Trung do ZeroKey tạo sẽ hiện ở đây..."></textarea>';
+  $('sentenceResult').placeholder='Bản tiếng Việt và tiếng Trung do ZeroKey tạo sẽ hiện ở đây...';
+  const heading=panel.querySelector('h3');
+  if(heading&&!panel.querySelector('.challenge-heading')){
+    const titleWrap=document.createElement('div');titleWrap.append(heading);
+    const headingBar=document.createElement('div');headingBar.className='challenge-heading';
+    const toggleWrap=document.createElement('div');toggleWrap.className='challenge-toggle';toggleWrap.innerHTML='<span id="zeroKeyToggleLabel">Ẩn phần tạo bài</span><sakuga-toggle id="zeroKeyToggle" label="Hiện hoặc ẩn phần tạo bài luyện" checked></sakuga-toggle><sakuga-tooltip text="Tắt để thu gọn phần tạo bài; có thể bật lại bằng nút Hiện phần tạo bài luyện." label="Giải thích ẩn phần tạo bài">?</sakuga-tooltip>';
+    headingBar.append(titleWrap,toggleWrap);panel.prepend(headingBar);
+  }
+  let reveal=$('zeroKeyReveal');
+  if(!reveal){
+    reveal=document.createElement('div');reveal.id='zeroKeyReveal';reveal.className='zero-key-reveal';
+    const show=document.createElement('button');show.type='button';show.id='showZeroKeyPanel';show.className='btn secondary';show.setAttribute('aria-controls','zeroKeyPanel');show.textContent='Hiện phần tạo bài luyện';
+    reveal.append(show);$('draw').insertBefore(reveal,panel);
+  }
+  const setZeroKeyCollapsed=collapsed=>{
+    panel.classList.toggle('hidden',collapsed);panel.setAttribute('aria-hidden',String(collapsed));reveal.hidden=!collapsed;
+    const toggle=$('zeroKeyToggle');if(toggle){toggle.checked=!collapsed;toggle.setAttribute('aria-expanded',String(!collapsed))}$('zeroKeyToggleLabel').textContent=collapsed?'Hiện phần tạo bài luyện':'Ẩn phần tạo bài';
+    localStorage.setItem('phanxa_zero_key_collapsed',collapsed?'1':'0');
+  };
+  $('zeroKeyToggle').addEventListener('change',()=>setZeroKeyCollapsed(!$('zeroKeyToggle').checked));
+  $('showZeroKeyPanel').onclick=()=>setZeroKeyCollapsed(false);
+  setZeroKeyCollapsed(localStorage.getItem('phanxa_zero_key_collapsed')==='1');
   $('zeroKeyEndpoint').value=localStorage.getItem('phanxa_zerokey_endpoint')||'http://127.0.0.1:8088/v1/chat/completions';
   $('zeroKeyModel').value=localStorage.getItem('phanxa_zerokey_model')||'chatgpt';
   $('zeroKeyEndpoint').onchange=()=>localStorage.setItem('phanxa_zerokey_endpoint',$('zeroKeyEndpoint').value.trim());
   $('zeroKeyModel').onchange=()=>localStorage.setItem('phanxa_zerokey_model',$('zeroKeyModel').value.trim()||'chatgpt');
   $('copySentenceBtn').onclick=async()=>{const text=$('sentenceResult').value.trim();if(!text){$('zeroKeyStatus').textContent='Chưa có câu để sao chép.';return}try{await navigator.clipboard.writeText(text);$('zeroKeyStatus').textContent='Đã sao chép câu tiếng Trung.'}catch{$('sentenceResult').focus();$('sentenceResult').select();document.execCommand('copy');$('zeroKeyStatus').textContent='Đã chọn câu; nhấn Ctrl+C nếu trình duyệt yêu cầu.'}};
+  const oldCopySentence=$('copySentenceBtn').onclick;
+  $('copySentenceBtn').onclick=async()=>{await oldCopySentence();if($('promptDirection')?.value==='vi-zh'&&$('sentenceResult').value.trim())$('zeroKeyStatus').textContent='Đã sao chép cả bản tiếng Việt và tiếng Trung.'};
   btn.onclick=generateChineseSentence;
 }
 async function generateChineseSentence(){
@@ -526,20 +581,28 @@ async function generateChineseSentence(){
   const endpoint=$('zeroKeyEndpoint').value.trim(),model=$('zeroKeyModel').value.trim()||'chatgpt';
   if(!endpoint){$('zeroKeyStatus').textContent='Hãy nhập địa chỉ API ZeroKey.';return}
   localStorage.setItem('phanxa_zerokey_endpoint',endpoint);localStorage.setItem('phanxa_zerokey_model',model);
-  const btn=$('zeroKeyBtn');btn.disabled=true;btn.textContent='Đang tạo câu...';$('zeroKeyStatus').textContent='Đang gửi toàn bộ từ, công thức và lượng từ cho ZeroKey...';$('sentenceResult').value='';
+  const btn=$('zeroKeyBtn'),progress=$('zeroKeyProgress');btn.disabled=true;btn.textContent='Đang tạo câu...';$('zeroKeyStatus').textContent='Đang gửi toàn bộ từ, công thức và lượng từ cho ZeroKey...';$('sentenceResult').value='';if(progress){progress.hidden=false;progress.reset();progress.set(.12,true)}
   const controller=new AbortController();const timeout=window.setTimeout(()=>controller.abort(),60000);
   try{
-    const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},signal:controller.signal,body:JSON.stringify({model,messages:[{role:'system',content:'你是中文反射训练句子生成器。只输出简体中文句子或短文。'},{role:'user',content:buildZeroKeyPrompt()}],temperature:0.85,max_tokens:800,timeout_seconds:60,stream:false})});
-    const raw=await response.text();let body={};try{body=JSON.parse(raw)}catch{body={choices:[{message:{content:raw}}]}};
+    const direction=$('promptDirection')?.value||'vi-zh';
+    const systemPrompt=direction==='vi-zh'?'你是中文反射训练句子生成器。越南语到中文模式必须同时输出越南语题面和简体中文原句，严格使用 VIETNAMESE: 和 CHINESE: 两个标签。':'你是中文反射训练句子生成器。只输出简体中文句子或短文。';
+    const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},signal:controller.signal,body:JSON.stringify({model,messages:[{role:'system',content:systemPrompt},{role:'user',content:buildZeroKeyPrompt()}],temperature:0.85,max_tokens:800,timeout_seconds:60,stream:false})});
+    if(progress)progress.set(.62);const raw=await response.text();let body={};try{body=JSON.parse(raw)}catch{body={choices:[{message:{content:raw}}]}};
     if(!response.ok)throw new Error(body?.error?.message||body?.detail||('HTTP '+response.status));
     let content=body?.choices?.[0]?.message?.content||body?.choices?.[0]?.text||'';
     let text=Array.isArray(content)?content.map(x=>typeof x==='string'?x:(x?.text||'')).join(''):String(content||'');
     text=text.replace(/^\x60{3}(?:text|chinese)?\s*/i,'').replace(/\s*\x60{3}$/,'').trim();
     if(!text)throw new Error('ZeroKey không trả về nội dung tiếng Trung.');
-    $('sentenceResult').value=text;$('zeroKeyStatus').textContent='Đã tạo câu tiếng Trung bằng ZeroKey.';await autoSegmentGeneratedSentence(text);
+    const parsed=parseZeroKeyResponse(text,direction);
+    $('sentenceResult').value=parsed.display;if(progress){progress.set(1);window.setTimeout(()=>{progress.hidden=true;progress.reset()},900)}
+    $('zeroKeyStatus').textContent=direction==='vi-zh'?(parsed.bilingual?'Đã tạo đủ bản tiếng Việt và tiếng Trung bằng ZeroKey.':'ZeroKey chưa trả đủ cả bản tiếng Việt và tiếng Trung.'):'Đã tạo câu tiếng Trung bằng ZeroKey.';
+    void autoSegmentGeneratedSentence(parsed.chinese||text).catch(error=>{
+      const segmentStatus=$('inlineSegmentStatus');
+      if(segmentStatus)segmentStatus.textContent='Đã tạo câu; tách từ nền chưa sẵn sàng ('+(error?.message||'quá thời gian chờ')+'). Bạn vẫn có thể dùng câu vừa tạo.';
+    });
   }catch(error){
     const message=error?.name==='AbortError'?'ZeroKey quá thời gian chờ 60 giây. Hãy kiểm tra đăng nhập ChatGPT trong cửa sổ Chrome ZeroKey.':String(error?.message||error);
-    $('zeroKeyStatus').textContent=(message.includes('Failed to fetch')||message.includes('NetworkError'))?'Không kết nối được ZeroKey. Hãy kiểm tra server 127.0.0.1:8088 và trạng thái đăng nhập ChatGPT trong Chrome ZeroKey.':'Lỗi ZeroKey: '+message;
+    $('zeroKeyStatus').textContent=(message.includes('Failed to fetch')||message.includes('NetworkError'))?'Không kết nối được ZeroKey. Hãy kiểm tra server 127.0.0.1:8088 và trạng thái đăng nhập ChatGPT trong Chrome ZeroKey.':'Lỗi ZeroKey: '+message;if(progress){progress.reset();progress.hidden=true}
   }finally{window.clearTimeout(timeout);btn.disabled=false;btn.textContent='ZeroKey tạo câu'}
 }
 const hanziiToolState={segmentCache:new Map(),lookupCache:new Map()};
@@ -582,10 +645,11 @@ function deferUntilIdle(task){
 function segmentChineseRun(run){
   const key=String(run||'');let request=hanziiToolState.segmentCache.get(key);
   if(!request){
-    request=fetchToolJson(hanziiApiBase()+'/api/segment',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:key})}).then(data=>{
+    const controller=new AbortController();const timeout=window.setTimeout(()=>controller.abort(),15000);
+    request=fetchToolJson(hanziiApiBase()+'/api/segment',{method:'POST',headers:{'Content-Type':'application/json'},signal:controller.signal,body:JSON.stringify({text:key})}).then(data=>{
       const terms=Array.isArray(data?.terms)?data.terms:(data?.sentences||[]).flatMap(row=>row.terms||[]);
       return terms.map(x=>String(x||'').trim()).filter(Boolean);
-    });
+    }).finally(()=>window.clearTimeout(timeout));
     hanziiToolState.segmentCache.set(key,request);
   }
   return request.catch(error=>{hanziiToolState.segmentCache.delete(key);throw error});
@@ -631,7 +695,7 @@ function renderLearningLines(text,results,rootId){
 async function autoSegmentGeneratedSentence(text){
   const status=$('inlineSegmentStatus'),results=$('inlineSegmentResults'),dictionary=$('inlineHanziiResult');
   if(!status||!results||!dictionary)return;
-  dictionary.replaceChildren();status.textContent='Đang hiển thị chữ và tách từ nền...';
+  dictionary.replaceChildren();const hint=document.createElement('p');hint.className='status';hint.textContent='Bấm vào một từ hoặc cụm từ bên trái để tra Hanzii.';dictionary.append(hint);status.textContent='Đang hiển thị chữ và tách từ nền...';
   const tasks=renderLearningLines(text,results,'inlineHanziiResult');
   const batches=await Promise.all(tasks);const count=batches.flat().length;
   status.textContent='Đã hiển thị câu. Đã tách nền '+count+' từ; bấm vào cụm hoặc từng chữ để tra Hanzii.';
@@ -664,6 +728,11 @@ function setupHanziiInline(){
   if(!panel||!sentence||$('inlineSegmentation'))return;
   const mount=document.createElement('div');mount.id='inlineSegmentation';mount.className='hanzii-inline';
   mount.innerHTML='<h3>Tách từ và tra Hanzii</h3><p class="tip">Hiển thị từng chữ ngay lập tức, sau đó tách nền theo cơ chế Chinese Learning. Bấm phần viền để tra cả cụm; bấm từng chữ để tra riêng chữ đó.</p><p id="inlineSegmentStatus" class="status" aria-live="polite"></p><div id="inlineSegmentResults" class="segment-results chinese-learning-reader"></div><div id="inlineHanziiResult" class="hanzii-result"></div>';
+  const inlineHeading=mount.querySelector('h3'),inlineTip=mount.querySelector('.tip'),inlineStatus=mount.querySelector('#inlineSegmentStatus'),inlineResults=mount.querySelector('#inlineSegmentResults'),inlineDictionary=mount.querySelector('#inlineHanziiResult');
+  const inlineGrid=document.createElement('div');inlineGrid.className='hanzii-inline-grid';
+  const inlineMain=document.createElement('div');inlineMain.className='hanzii-inline-main';
+  const inlineSide=document.createElement('aside');inlineSide.className='hanzii-inline-side';
+  inlineMain.append(inlineHeading,inlineTip,inlineStatus,inlineResults);inlineSide.append(inlineDictionary);inlineGrid.append(inlineMain,inlineSide);mount.replaceChildren(inlineGrid);
   sentence.insertAdjacentElement('afterend',mount);
 }
 function setupHanziiTools(){
@@ -672,6 +741,12 @@ function setupHanziiTools(){
   const tab=document.createElement('button');tab.id='hanziiTab';tab.className='tab';tab.dataset.view='hanzii';tab.textContent='Tách từ & Hanzii';nav.append(tab);
   const view=document.createElement('section');view.id='hanzii';view.className='view hidden';
   view.innerHTML='<div class="panel hanzii-panel"><h2>Tách câu, tách từ và tra Hanzii</h2><p class="tip">Dán câu tiếng Trung. Chữ Hán sẽ hiện thành nút ngay; khi HanLP tách xong, cụm nhiều chữ có thể bấm cả cụm hoặc bấm từng chữ. Tra cứu lấy từ Hanzii.</p><div class="hanzii-toolbar"><textarea id="segmentInput" placeholder="Ví dụ: 今天我和同事一起检查设备，下午再开会。"></textarea><div class="hanzii-actions"><button id="segmentBtn" class="btn">Tách câu & tách từ</button><button id="clearSegmentBtn" class="btn secondary">Xóa</button></div></div><p id="segmentStatus" class="status" aria-live="polite"></p><div id="segmentResults" class="segment-results chinese-learning-reader"></div><div id="hanziiResult" class="hanzii-result"></div></div>';
+  const standalonePanel=view.querySelector('.hanzii-panel'),standaloneToolbar=view.querySelector('.hanzii-toolbar'),standaloneStatus=view.querySelector('#segmentStatus'),standaloneResults=view.querySelector('#segmentResults'),standaloneDictionary=view.querySelector('#hanziiResult');
+  const standaloneGrid=document.createElement('div');standaloneGrid.className='hanzii-inline-grid';
+  const standaloneMain=document.createElement('div');standaloneMain.className='hanzii-inline-main';
+  const standaloneSide=document.createElement('aside');standaloneSide.className='hanzii-inline-side';
+  const standaloneHint=document.createElement('p');standaloneHint.className='status';standaloneHint.textContent='Bấm vào một từ hoặc cụm từ bên trái để tra Hanzii.';standaloneDictionary.append(standaloneHint);
+  standaloneMain.append(standaloneStatus,standaloneResults);standaloneSide.append(standaloneDictionary);standaloneGrid.append(standaloneMain,standaloneSide);standaloneToolbar?.insertAdjacentElement('afterend',standaloneGrid);
   document.querySelector('main.app').append(view);
   $('segmentBtn').onclick=segmentInputText;
   $('clearSegmentBtn').onclick=()=>{$('segmentInput').value='';$('segmentResults').replaceChildren();$('hanziiResult').replaceChildren();$('segmentStatus').textContent=''};
@@ -679,7 +754,7 @@ function setupHanziiTools(){
 }
 async function segmentInputText(){
   const text=$('segmentInput').value.trim();if(!text){$('segmentStatus').textContent='Hãy nhập câu tiếng Trung trước.';return}
-  const btn=$('segmentBtn');btn.disabled=true;$('segmentStatus').textContent='Đang tách câu và tách từ nền...';$('hanziiResult').replaceChildren();
+  const btn=$('segmentBtn');btn.disabled=true;$('segmentStatus').textContent='Đang tách câu và tách từ nền...';$('hanziiResult').replaceChildren();const hint=document.createElement('p');hint.className='status';hint.textContent='Bấm vào một từ hoặc cụm từ bên trái để tra Hanzii.';$('hanziiResult').append(hint);
   try{const batches=await Promise.all(renderLearningLines(text,$('segmentResults'),'hanziiResult'));const count=batches.flat().length;$('segmentStatus').textContent='Đã tách nền '+count+' từ. Bấm phần viền của cụm hoặc từng chữ để tra Hanzii.'}
   catch(error){$('segmentStatus').textContent='Không tách được: '+(error.message||String(error))}
   finally{btn.disabled=false}
@@ -701,6 +776,7 @@ setupHanziiTools();
     const button = document.createElement('sakuga-button');
     button.id = old.id;
     button.textContent = old.textContent.trim();
+    ['aria-controls','aria-expanded','title'].forEach(name => { if (old.hasAttribute(name)) button.setAttribute(name, old.getAttribute(name)); });
     if (old.classList.contains('secondary')) button.setAttribute('variant', 'secondary');
     if (old.disabled) button.disabled = true;
     if (old.classList.contains('gold')) {
@@ -753,6 +829,37 @@ setupHanziiTools();
   let syncRows = [];
   let compoundRows = [];
   let topicCatalog = [];
+
+  function setupToolsView() {
+    const nav = document.querySelector('.tabs');
+    const app = document.querySelector('main.app');
+    if (!nav || !app || $id('tools')) return;
+    const tab = document.createElement('button');
+    tab.className = 'tab';
+    tab.dataset.view = 'tools';
+    tab.textContent = 'Công cụ';
+    nav.append(tab);
+    const view = document.createElement('section');
+    view.id = 'tools';
+    view.className = 'view hidden';
+    view.innerHTML = '<div class="panel tools-intro"><p class="sync-kicker">KHU VỰC QUẢN LÝ</p><h2>Công cụ & dữ liệu</h2><p class="tip">Các phần nâng cao đã được tách khỏi tab Bốc từ: quản lý Sync Hanzii, ghép chủ đề, xem danh sách từ và xem chi tiết công thức/lượng từ của lượt bốc.</p></div><div id="toolsContent"></div>';
+    app.append(view);
+  }
+
+  function moveAuxiliaryPanels() {
+    const host = $id('toolsContent');
+    if (!host) return;
+    const wordPanel = $id('wordRows')?.closest('.panel');
+    if (wordPanel && !wordPanel.querySelector('h2')) {
+      const heading = document.createElement('h2');
+      heading.textContent = 'Danh sách từ trong chủ đề';
+      wordPanel.prepend(heading);
+    }
+    for (const id of ['word-table-panel', 'topicMixer', 'drawExtras', 'syncHanziiPanel']) {
+      const panel = id === 'word-table-panel' ? wordPanel : $id(id);
+      if (panel && panel.parentElement !== host) host.append(panel);
+    }
+  }
 
   function prioritizeChallenge() {
     const draw = $id('draw');
@@ -826,6 +933,7 @@ setupHanziiTools();
   }
 
   function rememberSyncCredentials(email, password) {
+    if ($id('syncRememberCredentials')?.checked === false) return;
     localStorage.setItem('phanxa_hanzii_email', email || '');
     localStorage.setItem('phanxa_hanzii_password', password || '');
   }
@@ -873,8 +981,8 @@ setupHanziiTools();
     });
     host.replaceChildren();
     const addPage = (label, level, count) => {
-      const button = document.createElement('button');
-      button.type = 'button';
+      const button = document.createElement('sakuga-button');
+      button.setAttribute('variant', 'secondary');
       button.className = 'hsk-page';
       button.dataset.level = level == null ? 'all' : String(level);
       button.innerHTML = `<span>${label}</span><small>${count.toLocaleString('vi-VN')}</small>`;
@@ -884,13 +992,13 @@ setupHanziiTools();
         if (!min || !max) return;
         if (level == null) {
           min.value = '1';
-          max.value = '6';
+          max.value = '9';
         } else {
           min.value = String(level);
           max.value = level === 7 ? '9' : String(level);
         }
-        min.dispatchEvent(new Event('input', { bubbles: true }));
-        max.dispatchEvent(new Event('input', { bubbles: true }));
+        min.dispatchEvent(new Event('change', { bubbles: true }));
+        max.dispatchEvent(new Event('change', { bubbles: true }));
         renderSyncHskPages(syncRows);
       };
       host.append(button);
@@ -1092,14 +1200,12 @@ setupHanziiTools();
       if (meanings.children.length) item.append(meanings);
       const actions = document.createElement('div');
       actions.className = 'sync-dict-actions';
-      const read = document.createElement('button');
-      read.type = 'button';
-      read.className = 'btn secondary';
+      const read = document.createElement('sakuga-button');
+      read.setAttribute('variant', 'secondary');
       read.textContent = 'Đọc';
       read.onclick = () => { if (typeof speakChinese === 'function') speakChinese(word.word || ''); };
-      const add = document.createElement('button');
-      add.type = 'button';
-      add.className = 'btn secondary';
+      const add = document.createElement('sakuga-button');
+      add.setAttribute('variant', 'secondary');
       add.textContent = 'Thêm Sync';
       add.onclick = () => addSyncWord(word, add);
       actions.append(read, add);
@@ -1230,7 +1336,7 @@ setupHanziiTools();
     const panel = document.createElement('aside');
     panel.id = 'syncHanziiPanel';
     panel.className = 'panel sync-panel';
-    panel.innerHTML = `<div class="panel-heading"><div><div class="sync-kicker">Hanzii / category ${syncCategoryId}</div><h2>Sync Hanzii</h2></div><span id="syncCacheBadge" class="sync-badge">Đang kiểm tra</span></div><p class="tip">Lấy từ đúng theo category Hanzii của ChineseLearning. Sau khi sync, danh sách sẽ được đưa vào kho từ và có thể dùng ngay khi bốc bài.</p><div class="sync-form"><div class="field"><label for="syncHanziiEmail">Email Hanzii</label><input id="syncHanziiEmail" type="email" autocomplete="username" placeholder="you@example.com"></div><div class="field"><label for="syncHanziiPassword">Mật khẩu</label><input id="syncHanziiPassword" type="password" autocomplete="current-password" placeholder="Mật khẩu Hanzii"></div><div class="field"><label for="syncHanziiCategory">Category ID</label><input id="syncHanziiCategory" value="${syncCategoryId}" readonly></div></div><p class="sync-note">Email và mật khẩu được lưu cục bộ trong trình duyệt để lần sau không phải nhập lại.</p><div class="sync-actions"><button id="syncHanziiBtn" class="btn">Sync category ${syncCategoryId}</button><button id="reloadSyncBtn" class="btn secondary">Tải lại Sync</button><button id="analyzeSyncBtn" class="btn secondary">Phân loại theo Hanzii</button></div><p id="syncHanziiStatus" class="status" aria-live="polite"></p><div class="sync-strip"><div class="sync-strip-head"><strong>HSK Sync</strong><span id="syncCacheCount">0 từ</span></div><div id="syncHskPages" class="sync-hsk-pages"></div></div><div id="syncAnalysisSummary" class="sync-analysis"></div><div class="sync-tool"><div class="tool-title"><h3>Tra từ Hanzii</h3><span>Thêm trực tiếp vào category</span></div><div class="inline-search"><input id="syncDictionaryInput" placeholder="Nhập chữ Hán hoặc pinyin..." autocomplete="off"><button id="syncDictionaryBtn" class="btn secondary">Tra từ</button></div><div id="syncDictionaryResults" class="sync-dictionary-results"><div class="sync-empty">Nhập một từ để tra trên Hanzii.</div></div></div><div class="sync-tool"><div class="tool-title"><h3>Từ đang có trong Sync</h3><span>hiển thị tối đa 18 từ</span></div><div id="syncCacheList" class="sync-cache-list"></div></div>`;
+    panel.innerHTML = `<div class="panel-heading"><div><div class="sync-kicker">Hanzii / category ${syncCategoryId}</div><h2>Sync Hanzii</h2></div><span id="syncCacheBadge" class="sync-badge">Đang kiểm tra</span></div><p class="tip">Lấy từ đúng theo category Hanzii của ChineseLearning. Sau khi sync, danh sách sẽ được đưa vào kho từ và có thể dùng ngay khi bốc bài.</p><div class="sync-form"><div class="field"><label for="syncHanziiEmail">Email Hanzii</label><input id="syncHanziiEmail" type="email" autocomplete="username" placeholder="you@example.com"></div><div class="field"><label for="syncHanziiPassword">Mật khẩu</label><input id="syncHanziiPassword" type="password" autocomplete="current-password" placeholder="Mật khẩu Hanzii"></div><div class="field"><label for="syncHanziiCategory">Category ID</label><input id="syncHanziiCategory" value="${syncCategoryId}" readonly></div><sakuga-checkbox id="syncRememberCredentials" checked>Lưu email và mật khẩu trên máy này</sakuga-checkbox></div><p class="sync-note">Email và mật khẩu chỉ được lưu cục bộ khi ô trên đang bật.</p><div class="sync-actions"><button id="syncHanziiBtn" class="btn">Sync category ${syncCategoryId}</button><button id="reloadSyncBtn" class="btn secondary">Tải lại Sync</button><button id="analyzeSyncBtn" class="btn secondary">Phân loại theo Hanzii</button></div><p id="syncHanziiStatus" class="status" aria-live="polite"></p><div class="sync-strip"><div class="sync-strip-head"><strong>HSK Sync</strong><span id="syncCacheCount">0 từ</span></div><div id="syncHskPages" class="sync-hsk-pages"></div></div><div id="syncAnalysisSummary" class="sync-analysis"></div><div class="sync-tool"><div class="tool-title"><h3>Tra từ Hanzii</h3><span>Thêm trực tiếp vào category</span></div><div class="inline-search"><sakuga-input id="syncDictionaryInput" label="Tra từ Hanzii" placeholder="Nhập chữ Hán hoặc pinyin..." autocomplete="off" style="--sk-input-width:100%"></sakuga-input><button id="syncDictionaryBtn" class="btn secondary">Tra từ</button></div><div id="syncDictionaryResults" class="sync-dictionary-results"><div class="sync-empty">Nhập một từ để tra trên Hanzii.</div></div></div><div class="sync-tool"><div class="tool-title"><h3>Từ đang có trong Sync</h3><span>hiển thị tối đa 18 từ</span></div><div id="syncCacheList" class="sync-cache-list"></div></div>`;
     const compoundActions = panel.querySelector('.sync-actions');
     const compoundButton = document.createElement('button');
     compoundButton.id = 'generateCompoundBtn';
@@ -1252,6 +1358,15 @@ setupHanziiTools();
     else draw.append(panel);
     $id('syncHanziiEmail').value = localStorage.getItem('phanxa_hanzii_email') || '';
     $id('syncHanziiPassword').value = localStorage.getItem('phanxa_hanzii_password') || '';
+    const remember = $id('syncRememberCredentials');
+    if (remember) {
+      remember.checked = localStorage.getItem('phanxa_sync_remember') !== '0';
+      remember.addEventListener('change', () => {
+        localStorage.setItem('phanxa_sync_remember', remember.checked ? '1' : '0');
+        if (remember.checked) rememberSyncCredentials($id('syncHanziiEmail').value, $id('syncHanziiPassword').value);
+        else { localStorage.removeItem('phanxa_hanzii_email'); localStorage.removeItem('phanxa_hanzii_password'); }
+      });
+    }
     ['syncHanziiEmail', 'syncHanziiPassword'].forEach(id => {
       $id(id)?.addEventListener('input', () => rememberSyncCredentials($id('syncHanziiEmail').value, $id('syncHanziiPassword').value));
     });
@@ -1277,6 +1392,15 @@ setupHanziiTools();
     });
   }
 
+  function bindSakugaInputEvents() {
+    const search = $id('search');
+    const searchInput = search?.root?.querySelector('input');
+    if (searchInput && !searchInput.dataset.bankBound) {
+      searchInput.dataset.bankBound = 'true';
+      searchInput.addEventListener('input', () => { if (typeof renderBank === 'function') renderBank(); });
+    }
+  }
+
   function addToast() {
     if ($id('sakugaToast')) return;
     const toast = document.createElement('sakuga-toast');
@@ -1298,12 +1422,15 @@ setupHanziiTools();
   }
 
   function initSakugaLayout() {
+    setupToolsView();
     prioritizeChallenge();
     addSyncPanel();
+    bindSakugaInputEvents();
+    moveAuxiliaryPanels();
     upgradeNavigation();
     ['drawBtn','copyBtn','checkBtn','clearBtn','nextPracticeBtn','retryPracticeBtn',
       'zeroKeyBtn','saveTopicGroups','resetTopicGroups','clearTopicMix','segmentBtn',
-      'clearSegmentBtn','copySentenceBtn','syncHanziiBtn','reloadSyncBtn','analyzeSyncBtn','generateCompoundBtn','syncDictionaryBtn'].forEach(upgradeButton);
+      'clearSegmentBtn','copySentenceBtn','showZeroKeyPanel','syncHanziiBtn','reloadSyncBtn','analyzeSyncBtn','generateCompoundBtn','syncDictionaryBtn'].forEach(upgradeButton);
     addSakugaLayout();
     addToast();
   }

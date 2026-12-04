@@ -230,3 +230,25 @@ INFO:     127.0.0.1:53861 - "POST /v1/chat/completions HTTP/1.1" 200 OK
 [2m2026-12-02 17:54:31[0m [[32m[1minfo     [0m] [1mOpenAI chat completion completed[0m [[0m[1m[34mserver.routes[0m][0m [36mfinish_reason[0m=[35mstop[0m [36mhas_thought[0m=[35mFalse[0m [36mresponse_chars[0m=[35m599[0m [36mtool_calls_count[0m=[35m0[0m
 [2m2026-12-02 17:54:31[0m [[32m[1minfo     [0m] [1mHTTP request completed        [0m [[0m[1m[34mserver.app[0m][0m [36mclient_ip[0m=[35m127.0.0.1[0m [36mlatency_ms[0m=[35m14840.43[0m [36mmethod[0m=[35mPOST[0m [36mpath[0m=[35m/v1/chat/completions[0m [36mstatus_code[0m=[35m200[0m
 INFO:     127.0.0.1:60795 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[2m2026-12-02 18:20:53[0m [[32m[1minfo     [0m] [1mHTTP request completed        [0m [[0m[1m[34mserver.app[0m][0m [36mclient_ip[0m=[35m127.0.0.1[0m [36mlatency_ms[0m=[35m0.21[0m [36mmethod[0m=[35mOPTIONS[0m [36mpath[0m=[35m/v1/chat/completions[0m [36mstatus_code[0m=[35m200[0m
+INFO:     127.0.0.1:63643 - "OPTIONS /v1/chat/completions HTTP/1.1" 200 OK
+[2m2026-12-02 18:20:53[0m [[32m[1minfo     [0m] [1mProcessing OpenAI chat completion[0m [[0m[1m[34mserver.routes[0m][0m [36mis_new_chat[0m=[35mTrue[0m [36mmessages_count[0m=[35m2[0m [36mmodel[0m=[35mchatgpt[0m [36mthink[0m=[35mFalse[0m [36mtools_count[0m=[35m0[0m
+[2m2026-12-02 18:20:53[0m [[32m[1minfo     [0m] [1mResetting conversation before sending prompt...[0m [[0m[1m[34mchatgpt_provider[0m][0m
+[2m2026-12-02 18:20:56[0m [[32m[1minfo     [0m] [1mTyping prompt into composer...[0m [[0m[1m[34mchatgpt_provider[0m][0m
+[2m2026-12-02 18:20:59[0m [[32m[1minfo     [0m] [1mClicking send button: button[aria-label="Send"][0m [[0m[1m[34mchatgpt_provider[0m][0m
+[2m2026-12-02 18:21:01[0m [[32m[1minfo     [0m] [1mWaiting for generation to finish...[0m [[0m[1m[34mchatgpt_provider[0m][0m
+[2m2026-12-02 18:21:08[0m [[32m[1minfo     [0m] [1mGeneration activity check     [0m [[0m[1m[34mchatgpt_extractor[0m][0m [36mprevious_turns[0m=[35m0[0m [36mstarted[0m=[35mTrue[0m
+[2m2026-12-02 18:21:09[0m [[32m[1minfo     [0m] [1mGeneration confirmed complete [0m [[0m[1m[34mchatgpt_extractor[0m][0m [36mchars[0m=[35m738[0m [36mstable_count[0m=[35m2[0m
+[2m2026-12-02 18:21:09[0m [[32m[1minfo     [0m] [1mOpenAI chat completion completed[0m [[0m[1m[34mserver.routes[0m][0m [36mfinish_reason[0m=[35mstop[0m [36mhas_thought[0m=[35mFalse[0m [36mresponse_chars[0m=[35m738[0m [36mtool_calls_count[0m=[35m0[0m
+[2m2026-12-02 18:21:09[0m [[32m[1minfo     [0m] [1mHTTP request completed        [0m [[0m[1m[34mserver.app[0m][0m [36mclient_ip[0m=[35m127.0.0.1[0m [36mlatency_ms[0m=[35m16641.55[0m [36mmethod[0m=[35mPOST[0m [36mpath[0m=[35m/v1/chat/completions[0m [36mstatus_code[0m=[35m200[0m
+INFO:     127.0.0.1:63643 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[2m2026-12-02 18:24:45[0m [[32m[1minfo     [0m] [1mProcessing OpenAI chat completion[0m [[0m[1m[34mserver.routes[0m][0m [36mis_new_chat[0m=[35mTrue[0m [36mmessages_count[0m=[35m2[0m [36mmodel[0m=[35mchatgpt[0m [36mthink[0m=[35mFalse[0m [36mtools_count[0m=[35m0[0m
+[2m2026-12-02 18:24:45[0m [[32m[1minfo     [0m] [1mResetting conversation before sending prompt...[0m [[0m[1m[34mchatgpt_provider[0m][0m
+[2m2026-12-02 18:24:48[0m [[32m[1minfo     [0m] [1mTyping prompt into composer...[0m [[0m[1m[34mchatgpt_provider[0m][0m
+[2m2026-12-02 18:24:51[0m [[32m[1minfo     [0m] [1mClicking send button: button[aria-label="Send"][0m [[0m[1m[34mchatgpt_provider[0m][0m
+[2m2026-12-02 18:24:53[0m [[32m[1minfo     [0m] [1mWaiting for generation to finish...[0m [[0m[1m[34mchatgpt_provider[0m][0m
+[2m2026-12-02 18:25:03[0m [[32m[1minfo     [0m] [1mGeneration activity check     [0m [[0m[1m[34mchatgpt_extractor[0m][0m [36mprevious_turns[0m=[35m0[0m [36mstarted[0m=[35mTrue[0m
+[2m2026-12-02 18:25:04[0m [[32m[1minfo     [0m] [1mGeneration confirmed complete [0m [[0m[1m[34mchatgpt_extractor[0m][0m [36mchars[0m=[35m1125[0m [36mstable_count[0m=[35m2[0m
+[2m2026-12-02 18:25:04[0m [[32m[1minfo     [0m] [1mOpenAI chat completion completed[0m [[0m[1m[34mserver.routes[0m][0m [36mfinish_reason[0m=[35mstop[0m [36mhas_thought[0m=[35mFalse[0m [36mresponse_chars[0m=[35m1125[0m [36mtool_calls_count[0m=[35m0[0m
+[2m2026-12-02 18:25:04[0m [[32m[1minfo     [0m] [1mHTTP request completed        [0m [[0m[1m[34mserver.app[0m][0m [36mclient_ip[0m=[35m127.0.0.1[0m [36mlatency_ms[0m=[35m19606.89[0m [36mmethod[0m=[35mPOST[0m [36mpath[0m=[35m/v1/chat/completions[0m [36mstatus_code[0m=[35m200[0m
+INFO:     127.0.0.1:60550 - "POST /v1/chat/completions HTTP/1.1" 200 OK

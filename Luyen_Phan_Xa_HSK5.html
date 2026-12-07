@@ -92,6 +92,10 @@ sakuga-button{display:block;min-width:0;max-width:100%;overflow:hidden}sakuga-bu
 </style>
 <style id="tools-layout">
   .hero-filter-row{grid-column:1/-1;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,1fr);gap:14px;align-items:stretch}.hero-filter-row #total{width:100%;min-width:0;height:100%;align-self:stretch}.hero-filter-row .hsk-filter{grid-column:auto;min-width:0}.hero-filter-row .hsk-filter label{min-width:0}.hero-filter-row .hsk-filter sakuga-slider{min-width:0}@media(max-width:900px){.hero-filter-row{grid-template-columns:1fr}.hero-filter-row #total,.hero-filter-row .hsk-filter{grid-column:1}.hero-filter-row #total{height:auto}}
+  .hanzii-card-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}.hanzii-card-actions sakuga-button{min-width:120px}.hanzii-card-actions sakuga-button::part(button){min-height:42px;padding:8px 12px;font-size:13px}
+  .speech-controls{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:10px;padding:9px 11px;border:2px solid var(--ink);border-radius:11px;background:#fff}.speech-controls[hidden]{display:none}.speech-controls-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.speech-title{font-weight:950}.speech-controls label{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800}.speech-controls select{min-height:34px;padding:5px 26px 5px 8px;border:2px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);font:inherit}.speech-voice{font-size:12px;color:var(--muted);font-weight:800}.speech-actions{display:flex;gap:7px;flex-wrap:wrap}.speech-actions sakuga-button::part(button){min-height:36px;padding:6px 10px;font-size:13px}.speech-status{flex-basis:100%;font-size:12px;color:var(--muted)}.speech-status:empty{display:none}
+  .bank-column-switches{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0 14px;padding:9px 11px;border:2px solid var(--ink);border-radius:11px;background:#fff}.bank-column-switches>strong{font-size:13px}.bank-column-switches sakuga-toggle{min-width:118px}.bank-column-switches sakuga-toggle::part(track){box-shadow:2px 3px 0 var(--sk-soft)}#bank .words.bank-hide-hanzi th:nth-child(1),#bank .words.bank-hide-hanzi td:nth-child(1),#bank .words.bank-hide-pinyin th:nth-child(2),#bank .words.bank-hide-pinyin td:nth-child(2),#bank .words.bank-hide-vietnamese th:nth-child(3),#bank .words.bank-hide-vietnamese td:nth-child(3){display:none}
+  #bank .bank-answer-cell{min-width:190px}.bank-answer{width:100%;min-height:38px;border:2px solid var(--ink);border-radius:8px;padding:7px 9px;background:#fff;color:var(--ink);font:inherit}.bank-answer:focus{outline:3px solid var(--sk-pri);outline-offset:1px}.bank-answer-result{display:block;min-height:17px;margin-top:4px;font-weight:900}.bank-answer-result.correct{color:#177a67}.bank-answer-result.wrong{color:#b12658}
   #toolsContent{display:grid;gap:18px;align-items:start}#toolsContent>.panel,#toolsContent>aside{grid-column:1!important;grid-row:auto!important;margin:0}#toolsContent .table-wrap{max-height:610px}.tools-intro{background:linear-gradient(135deg,#fff7fb,#fff)}.hanzii-inline-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:16px;align-items:start}.hanzii-inline-main{min-width:0}.hanzii-inline-side{position:sticky;top:18px;min-height:140px;max-height:calc(100vh - 40px);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:14px;border:3px solid var(--ink);border-radius:14px;background:#fff;box-shadow:4px 5px 0 var(--sk-soft)}.hanzii-inline-side .hanzii-result{margin-top:0}.hanzii-inline-side .hanzii-card{margin-top:0}.hanzii-inline-side .hanzii-card+.hanzii-card{margin-top:12px}.chinese-learning-reader#inlineSegmentResults,.chinese-learning-reader#segmentResults{font-size:clamp(20px,2.1vw,28px);line-height:1.8;letter-spacing:-.01em}.chinese-learning-reader#inlineSegmentResults .cl-reader-line,.chinese-learning-reader#segmentResults .cl-reader-line{min-height:42px;word-break:keep-all;overflow-wrap:anywhere;font-weight:700}.chinese-learning-reader#inlineSegmentResults .segment-run,.chinese-learning-reader#segmentResults .segment-run{gap:6px;margin-inline:2px}.chinese-learning-reader#inlineSegmentResults .zh-chip,.chinese-learning-reader#segmentResults .zh-chip,.chinese-learning-reader#inlineSegmentResults .zh-segment-char,.chinese-learning-reader#segmentResults .zh-segment-char{min-width:1.2em;padding:3px 7px;border-width:2px;font-size:1em;line-height:1.5}.chinese-learning-reader#inlineSegmentResults .zh-segment-chip,.chinese-learning-reader#segmentResults .zh-segment-chip{min-height:1.6em;padding:2px;border-width:2px;border-radius:8px;font-size:1em}.chinese-learning-reader#inlineSegmentResults .zh-segment-chars,.chinese-learning-reader#segmentResults .zh-segment-chars{gap:2px}@media(max-width:900px){.hanzii-inline-grid{grid-template-columns:1fr}.hanzii-inline-side{position:static;max-height:420px}}@media(max-width:560px){.chinese-learning-reader#inlineSegmentResults,.chinese-learning-reader#segmentResults{font-size:20px;line-height:1.75}.chinese-learning-reader#inlineSegmentResults .cl-reader-line,.chinese-learning-reader#segmentResults .cl-reader-line{min-height:38px}}
 </style>
 </head>
@@ -159,14 +163,14 @@ function gradeInput(input,result){const answer=norm(input.value);if(!answer){res
 function renderPractice(){const frag=document.createDocumentFragment();for(const r of practiceSet){const box=document.createElement('div');box.className='practice-row';box.dataset.word=r[1];const prompt=document.createElement('div');prompt.className='prompt';prompt.textContent=$('mode').value==='vi'?r[3]:r[1];const hint=document.createElement('small');hint.textContent=$('mode').value==='vi'?'Viết chữ Hán':'Viết nghĩa tiếng Việt';prompt.append(hint);const input=document.createElement('input');input.className='answer';input.autocomplete='off';input.dataset.zh=r[1];input.dataset.vi=r[3];const result=document.createElement('div');result.className='result';input.addEventListener('input',()=>gradeInput(input,result));box.append(prompt,input,result);frag.append(box)}$('practiceRows').replaceChildren(frag);$('score').textContent=practiceSet.length?`Đang luyện ${practiceSet.length} từ theo chủ đề.`:'Chưa có từ trong chủ đề này.'}
 function setupPracticeTopic(){const controls=$('mode').closest('.controls');const topicField=document.createElement('div');topicField.className='field';const topicSelect=document.createElement('select');topicSelect.id='practiceTopic';topicField.innerHTML='<label for="practiceTopic">Chủ đề luyện</label>';topicField.append(topicSelect);for(const t of topics)topicSelect.add(new Option(t,t));const limitField=document.createElement('div');limitField.className='field';limitField.innerHTML='<label for="practiceLimit">Số từ hiện</label><select id="practiceLimit"><option value="10">10</option><option value="20" selected>20</option><option value="50">50</option><option value="100">100</option><option value="all">Tất cả</option></select>';controls.insertBefore(topicField,controls.firstElementChild);controls.insertBefore(limitField,topicField.nextSibling);topicSelect.onchange=refreshPracticeSet;$('practiceLimit').onchange=refreshPracticeSet;refreshPracticeSet()}
 function check(){let good=0;document.querySelectorAll('.practice-row').forEach(row=>{const input=row.querySelector('input'),result=row.querySelector('.result'),answer=norm(input.value);const expected=$('mode').value==='vi'?norm(input.dataset.zh):norm(input.dataset.vi.split(';')[0]);const accepted=$('mode').value==='vi'?[expected]:input.dataset.vi.split(';').map(norm);const ok=accepted.includes(answer);result.textContent=ok?'✓ Đúng':`✗ Sai. Đáp án: ${$('mode').value==='vi'?input.dataset.zh:input.dataset.vi}`;result.className='result '+(ok?'correct':'wrong');if(ok)good++});$('score').textContent=`Kết quả: ${good}/${document.querySelectorAll('.practice-row').length} đúng.`}
-function renderBank(){const q=norm($('search').value),t=$('bankTopic').value;const rows=data.filter(r=>(t===allLabel||r[0]===t)&&(!q||norm(r.join(' ')).includes(q)));renderTable(rows.slice(0,500),'bankRows');$('bankStatus').textContent=`Hiển thị ${Math.min(rows.length,500).toLocaleString('vi-VN')} / ${rows.length.toLocaleString('vi-VN')} kết quả.`}
+function renderBank(){const q=norm($('search').value),t=$('bankTopic').value;const rows=data.filter(r=>(t===allLabel||r[0]===t)&&(!q||norm(r.join(' ')).includes(q)));renderTable(rows,'bankRows');$('bankStatus').textContent=`Hiển thị ${rows.length.toLocaleString('vi-VN')} / ${rows.length.toLocaleString('vi-VN')} kết quả.`}
 document.querySelectorAll('.tab').forEach(btn=>btn.onclick=()=>{document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b===btn));document.querySelectorAll('.view').forEach(v=>v.classList.toggle('hidden',v.id!==btn.dataset.view));if(btn.dataset.view==='bank')renderBank()});$('topic').onchange=refreshPool;$('drawBtn').onclick=draw;$('copyBtn').onclick=copyOutput;$('mode').onchange=renderPractice;$('checkBtn').onclick=check;$('clearBtn').onclick=()=>{document.querySelectorAll('.answer').forEach(i=>i.value='');document.querySelectorAll('.result').forEach(i=>i.textContent='');$('score').textContent=`Đang luyện ${practiceSet.length} từ.`};$('search').oninput=renderBank;$('bankTopic').onchange=renderBank;refreshPool();setupPracticeTopic();
 function setupReferenceView(){const nav=document.querySelector('.tabs');const tab=document.createElement('button');tab.className='tab';tab.dataset.view='references';tab.textContent='Công thức & lượng từ';nav.append(tab);const view=document.createElement('section');view.id='references';view.className='view hidden';view.innerHTML='<div class="panel"><h2>Công thức HSK 1–6</h2><div class="table-wrap"><table class="words"><thead><tr><th>Cấp</th><th>Công thức</th><th>Cách dùng</th><th>Ví dụ</th><th>Nghĩa</th></tr></thead><tbody id="formulaRows"></tbody></table></div></div><div class="panel"><h2>Danh sách lượng từ</h2><div class="table-wrap"><table class="words"><thead><tr><th>Lượng từ</th><th>Dùng với</th><th>Cụm mẫu</th></tr></thead><tbody id="measureRows"></tbody></table></div></div>';$('bank').after(view);const f=document.createDocumentFragment();for(const r of formulas){const tr=document.createElement('tr');r.forEach(v=>tr.insertCell().textContent=v);f.append(tr)}$('formulaRows').replaceChildren(f);const m=document.createDocumentFragment();for(const r of measures){const tr=document.createElement('tr');r.forEach(v=>tr.insertCell().textContent=v);m.append(tr)}$('measureRows').replaceChildren(m)}
 document.querySelector('.tabs').addEventListener('click',e=>{const tab=e.target.closest('.tab');if(!tab)return;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b===tab));document.querySelectorAll('.view').forEach(v=>v.classList.toggle('hidden',v.id!==tab.dataset.view));if(tab.dataset.view==='bank')renderBank()});
 function refreshPool(){currentPool=poolFor($('topic').value).filter(r=>levelAllowed(r,4));renderTable(currentPool.slice(0,500),'wordRows',true);$('status').textContent=`${currentPool.length.toLocaleString('vi-VN')} từ trong chủ đề và khoảng HSK này.`}
 const drawBase=draw;draw=function(){drawBase();const mapped=currentPool.filter(r=>measuresForWord(r).length);if(mapped.length&&!currentMeasures.length){selected[0]=pickRandom(mapped,1)[0];currentMeasures=[...new Set(selected.flatMap(measuresForWord))];$('output').value=selected.map(r=>`${r[1]} | ${r[2]} | ${r[3]}`).join('\\n');renderTable(currentPool.slice(0,500),'wordRows',true);renderDrawExtras()}}
 function refreshPracticeSet(){const rows=poolFor($('practiceTopic')?.value||allLabel).filter(r=>levelAllowed(r,4));const limit=$('practiceLimit')?.value||'20';practiceSet=limit==='all'?rows:rows.slice(0,Number(limit));renderPractice()}
-function renderBank(){const q=norm($('search').value),t=$('bankTopic').value;const rows=data.filter(r=>(t===allLabel||r[0]===t)&&levelAllowed(r,4)&&(!q||norm(r.join(' ')).includes(q)));renderTable(rows.slice(0,500),'bankRows');$('bankStatus').textContent=`Hiển thị ${Math.min(rows.length,500).toLocaleString('vi-VN')} / ${rows.length.toLocaleString('vi-VN')} kết quả.`}
+function renderBank(){const q=norm($('search').value),t=$('bankTopic').value;const rows=data.filter(r=>(t===allLabel||r[0]===t)&&levelAllowed(r,4)&&(!q||norm(r.join(' ')).includes(q)));renderTable(rows,'bankRows');$('bankStatus').textContent=`Hiển thị ${rows.length.toLocaleString('vi-VN')} / ${rows.length.toLocaleString('vi-VN')} kết quả.`}
 function renderReferenceTables(){const f=document.createDocumentFragment();for(const r of formulas.filter(row=>levelAllowed(row,0))){const tr=document.createElement('tr');r.forEach(v=>tr.insertCell().textContent=v);f.append(tr)}if($('formulaRows'))$('formulaRows').replaceChildren(f);const m=document.createDocumentFragment();for(const r of measures){const tr=document.createElement('tr');r.forEach(v=>tr.insertCell().textContent=v);m.append(tr)}if($('measureRows'))$('measureRows').replaceChildren(m)}
 // Bản xuất clipboard đầy đủ: từ vựng + công thức + lượng từ, có tiêu đề và đánh số.
 function measuresForWord(row){
@@ -258,7 +262,18 @@ function gradePracticeLive(input,result){
   result.textContent=ok?'✓ Đúng':'✗ Sai';result.className='result '+(ok?'correct':'wrong');
   if(ok)finalizePracticeAnswer(input,result);
 }
-function renderPractice(){
+function goToNextPracticeWord(){
+  const input=document.querySelector('#practiceRows .answer'),result=document.querySelector('#practiceRows .result');
+  if(input&&norm(input.value))finalizePracticeAnswer(input,result);
+  refreshPracticeSet();
+  window.setTimeout(()=>$('practiceRows').querySelector('.answer')?.focus(),0);
+}
+ function announcePracticeWord(row){
+  if(!row)return;
+  const vietnamese=$('mode')?.value==='vi';
+  document.dispatchEvent(new CustomEvent('practice-speak',{detail:{text:vietnamese?row[3]:row[1],language:vietnamese?'vi':'zh'}}));
+ }
+ function renderPractice(){
   const frag=document.createDocumentFragment();
   for(const r of practiceSet){
     const box=document.createElement('div');box.className='practice-row';box.dataset.word=r[1];
@@ -273,13 +288,14 @@ function renderPractice(){
   }
   $('practiceRows').replaceChildren(frag);renderPracticeStats();
   $('score').textContent=practiceSet.length?'Mỗi lượt chỉ luyện 1 từ. Gõ đáp án, hệ thống chấm ngay.':'Không có từ trong chủ đề/HSK này.';
+  if(practiceSet[0])window.setTimeout(()=>announcePracticeWord(practiceSet[0]),0);
 }
 function setupSingleWordPractice(){
   const controls=$('mode').closest('.controls');
   const limitField=$('practiceLimit')?.closest('.field');if(limitField)limitField.style.display='none';
   const tip=document.querySelector('#practice .tip');if(tip)tip.textContent='Mỗi lượt chỉ hiện một từ. Từ trả lời sai sẽ được ôn lại sớm hơn; từ trả lời đúng sẽ quay lại sau vài lượt.';
-  let next=$('nextPracticeBtn');if(!next){next=document.createElement('button');next.id='nextPracticeBtn';next.className='btn gold';next.textContent='Từ tiếp theo';controls.append(next)}
-  next.onclick=()=>{const input=document.querySelector('#practiceRows .answer'),result=document.querySelector('#practiceRows .result');if(input&&norm(input.value))finalizePracticeAnswer(input,result);refreshPracticeSet();setTimeout(()=>$('practiceRows').querySelector('.answer')?.focus(),0)};
+  let next=$('nextPracticeBtn');if(!next){next=document.createElement('button');next.id='nextPracticeBtn';next.className='btn gold';next.textContent='Từ mới';controls.append(next)}
+  next.onclick=goToNextPracticeWord;
   $('mode').onchange=()=>renderPractice();
   $('checkBtn').onclick=()=>{const input=document.querySelector('#practiceRows .answer'),result=document.querySelector('#practiceRows .result');if(input)finalizePracticeAnswer(input,result)};
   $('clearBtn').onclick=()=>{const input=document.querySelector('#practiceRows .answer'),result=document.querySelector('#practiceRows .result');if(input){input.value='';input.dataset.scored='';input.dataset.ok=''}if(result){result.textContent='';result.className='result'}renderPracticeStats();$('score').textContent='Đã xóa ô nhập. Hãy thử lại từ này.'};
@@ -361,11 +377,52 @@ refreshPracticeSet=function(){
   practiceLastWord=row?row[1]:'';
   renderPractice();
 };
+function bankQuizDirection(){
+  const showHanzi=$('bankShowHanzi')?.checked===true,showVietnamese=$('bankShowVietnamese')?.checked===true;
+  if(showHanzi&&!showVietnamese)return 'zh';
+  if(showVietnamese&&!showHanzi)return 'vi';
+  return 'both';
+}
+function bankQuizAnswerCell(row,direction){
+  const cell=document.createElement('td');cell.className='bank-answer-cell';
+  const input=document.createElement('input');input.className='bank-answer';input.type='text';input.autocomplete='off';input.spellcheck=false;input.dataset.expected=direction==='vi'?row[1]:row[3];input.setAttribute('aria-label',direction==='vi'?'Nhập chữ Hán':'Nhập nghĩa tiếng Việt');input.placeholder=direction==='vi'?'Gõ chữ Hán':'Gõ nghĩa tiếng Việt';
+  const result=document.createElement('small');result.className='bank-answer-result';
+  input.addEventListener('input',()=>gradeBankAnswer(input,result));
+  input.addEventListener('keydown',event=>{if(event.key==='Tab'&&!event.shiftKey){event.preventDefault();gradeBankAnswer(input,result);focusNextBankAnswer(input)}});
+  cell.append(input,result);return cell;
+}
+function gradeBankAnswer(input,result){
+  const answer=norm(input.value);
+  if(!answer){result.textContent='';result.className='bank-answer-result';return false}
+  const expected=String(input.dataset.expected||'').split(/[;；]/).map(norm).filter(Boolean);
+  const ok=expected.includes(answer);result.textContent=ok?'✓ Đúng':'✗ Sai';result.className='bank-answer-result '+(ok?'correct':'wrong');return ok;
+}
+function focusNextBankAnswer(input){
+  const answers=[...document.querySelectorAll('#bankRows .bank-answer')],index=answers.indexOf(input),next=answers[index+1];
+  if(next)window.setTimeout(()=>{next.focus();next.select()},0);
+}
+function renderBankTable(rows){
+  const direction=bankQuizDirection(),frag=document.createDocumentFragment();
+  for(const row of rows){
+    const tr=document.createElement('tr');
+    if(direction==='zh')tr.append(Object.assign(document.createElement('td'),{textContent:row[1]}));
+    else if(direction==='vi')tr.append(bankQuizAnswerCell(row,'vi'));
+    else tr.append(Object.assign(document.createElement('td'),{textContent:row[1]}));
+    const pinyin=document.createElement('td');pinyin.textContent=row[2]||'';pinyin.className='bank-pinyin-cell';tr.append(pinyin);
+    if(direction==='zh')tr.append(bankQuizAnswerCell(row,'zh'));
+    else if(direction==='vi')tr.append(Object.assign(document.createElement('td'),{textContent:row[3]||''}));
+    else tr.append(Object.assign(document.createElement('td'),{textContent:row[3]||''}));
+    tr.append(Object.assign(document.createElement('td'),{textContent:row[0]||''}));
+    tr.append(Object.assign(document.createElement('td'),{textContent:row[4]||''}));
+    frag.append(tr);
+  }
+  $('bankRows').replaceChildren(frag);
+}
 function renderBank(){
   const q=norm($('search').value),t=$('bankTopic').value;
   const rows=coreBankWords.filter(r=>(t===allLabel||r[0]===t)&&levelAllowed(r,4)&&(!q||norm(r.join(' ')).includes(q)));
-  renderTable(rows.slice(0,500),'bankRows');
-  $('bankStatus').textContent=`Kho từ ghép Hanzii: hiển thị ${Math.min(rows.length,500).toLocaleString('vi-VN')} / ${rows.length.toLocaleString('vi-VN')} từ`;
+  renderBankTable(rows);
+  $('bankStatus').textContent=`Kho từ ghép Hanzii: hiển thị ${rows.length.toLocaleString('vi-VN')} / ${rows.length.toLocaleString('vi-VN')} từ`;
 }
 function setupTopicManager(){
   const nav=document.querySelector('.tabs');
@@ -380,7 +437,7 @@ function setupTopicManager(){
   poolFor=function(topic){return topic===allLabel?data:data.filter(r=>topicNameForRow(r)===topic)};
   corePoolFor=function(topic){return topic===allLabel?coreBankWords:coreBankWords.filter(r=>topicNameForRow(r)===topic)};
   renderTable=function(rows,target,mark=false){const frag=document.createDocumentFragment();for(const r of rows){const tr=document.createElement('tr');if(mark&&selected.includes(r))tr.className='pick';for(const [i,cls] of [[1,'han'],[2,''],[3,''],[0,''],[4,'']]){const td=tr.insertCell();td.textContent=i===0?topicNameForRow(r):r[i];if(cls)td.className=cls}frag.append(tr)}$(target).replaceChildren(frag)};
-  renderBank=function(){const q=norm($('search').value),t=$('bankTopic').value;const rows=coreBankWords.filter(r=>(t===allLabel||topicNameForRow(r)===t)&&levelAllowed(r,4)&&(!q||norm(r.join(' ')).includes(q)));renderTable(rows.slice(0,500),'bankRows');$('bankStatus').textContent=`Kho từ ghép Hanzii: hiển thị ${Math.min(rows.length,500).toLocaleString('vi-VN')} / ${rows.length.toLocaleString('vi-VN')} từ`};
+  renderBank=function(){const q=norm($('search').value),t=$('bankTopic').value;const rows=coreBankWords.filter(r=>(t===allLabel||topicNameForRow(r)===t)&&levelAllowed(r,4)&&(!q||norm(r.join(' ')).includes(q)));renderTable(rows,'bankRows');$('bankStatus').textContent=`Kho từ ghép Hanzii: hiển thị ${rows.length.toLocaleString('vi-VN')} / ${rows.length.toLocaleString('vi-VN')} từ`};
   function applyDrop(sourceId,targetId,topic){const source=topicGroups.find(g=>g.id===sourceId),target=topicGroups.find(g=>g.id===targetId);if(!source||!target||source===target)return;if(topic){source.topics=source.topics.filter(t=>t!==topic);if(!target.topics.includes(topic))target.topics.push(topic)}else{target.topics=[...target.topics,...source.topics.filter(t=>!target.topics.includes(t))];topicGroups=topicGroups.filter(g=>g!==source)}if(!source.topics.length)topicGroups=topicGroups.filter(g=>g!==source);uniqueNames();persistTopicGroups();renderTopicGroups();refreshTopicViews();$('topicManagerStatus').textContent='Đã gộp chủ đề và cập nhật các bộ lọc.'}
   function renderTopicGroups(){const host=$('topicGroups');if(!host)return;host.replaceChildren();for(const group of topicGroups){const card=document.createElement('div');card.className='topic-group';card.dataset.groupId=group.id;card.draggable=true;card.addEventListener('dragstart',e=>{e.dataTransfer.setData('text/plain',`group:${group.id}`)});card.addEventListener('dragover',e=>{e.preventDefault();card.classList.add('drag-over')});card.addEventListener('dragleave',()=>card.classList.remove('drag-over'));card.addEventListener('drop',e=>{e.preventDefault();card.classList.remove('drag-over');const raw=e.dataTransfer.getData('text/plain');if(raw.startsWith('group:'))applyDrop(raw.slice(6),group.id,null);else if(raw.startsWith('topic:')){try{const p=JSON.parse(raw.slice(6));applyDrop(p.source,group.id,p.topic)}catch{}}});const input=document.createElement('input');input.value=group.name;input.title='Đổi tên nhóm';input.addEventListener('change',()=>{group.name=input.value.trim()||group.topics[0];uniqueNames();persistTopicGroups();rebuildTopicSelectors();refreshPool();refreshPracticeSet();renderBank();renderTopicGroups();$('topicManagerStatus').textContent='Đã đổi tên nhóm.'});const title=document.createElement('h3');title.textContent=`${group.name} (${group.topics.length})`;const chips=document.createElement('div');group.topics.forEach(topic=>{const chip=document.createElement('span');chip.className='topic-chip';chip.textContent=topic;chip.draggable=true;chip.addEventListener('dragstart',e=>{e.stopPropagation();e.dataTransfer.setData('text/plain',`topic:${JSON.stringify({source:group.id,topic})}`)});chips.append(chip)});const hint=document.createElement('div');hint.className='drop-hint';hint.textContent='Kéo nhóm hoặc chủ đề vào đây';card.append(title,input,chips,hint);host.append(card)}}
   $('saveTopicGroups').onclick=()=>{uniqueNames();persistTopicGroups();refreshTopicViews();renderTopicGroups();$('topicManagerStatus').textContent='Đã lưu các nhóm chủ đề trên trình duyệt.'};
@@ -722,6 +779,10 @@ function renderHanziiResultInto(root,data,term){
     const meta=document.createElement('div');meta.className='hanzii-meta';meta.textContent=tags.join(' · ');if(meta.textContent)card.append(meta);
     const list=document.createElement('ul');list.className='hanzii-meanings';(item.meanings||[]).forEach(value=>{const li=document.createElement('li');li.textContent=value;list.append(li)});if(list.children.length)card.append(list);
     const examples=document.createElement('div');examples.className='hanzii-examples';(item.examples||[]).slice(0,5).forEach(example=>{const ex=document.createElement('div');ex.className='hanzii-example';const zh=document.createElement('div');zh.className='zh';zh.textContent=example.chinese||'';const py2=document.createElement('div');py2.className='py';py2.textContent=example.pinyin||'';const vi=document.createElement('div');vi.className='vi';vi.textContent=example.vietnamese||'';ex.append(zh,py2,vi);examples.append(ex)});if(examples.children.length)card.append(examples);
+    const actions=document.createElement('div');actions.className='hanzii-card-actions';
+    if(String(item.word||'').trim()){const speak=document.createElement('sakuga-button');speak.className='hanzii-speak-word';speak.setAttribute('variant','secondary');speak.textContent='Đọc từ';speak.addEventListener('click',event=>{event.stopPropagation();document.dispatchEvent(new CustomEvent('hanzii-speak-word',{detail:{text:item.word}}))});actions.append(speak)}
+    if(Number(item.id)>0){const add=document.createElement('sakuga-button');add.className='hanzii-add-sync';add.setAttribute('variant','secondary');add.textContent='Thêm Sync';add.addEventListener('click',event=>{event.stopPropagation();document.dispatchEvent(new CustomEvent('hanzii-add-sync',{detail:{word:item,button:add}}))});actions.append(add)}
+    if(actions.children.length)card.append(actions)
     root.append(card);
   });
 }
@@ -772,6 +833,153 @@ setupHanziiTools();
 (() => {
   const $id = id => document.getElementById(id);
 
+  const speechState = { voices: [], rate: localStorage.getItem('phanxa_speech_rate') || '1', statusTimer: 0 };
+  const speechChineseChars = /[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/;
+  const speechFemaleVoice = /female|woman|xiaoxiao|xiaoyi|xiaohan|xiaomeng|xiaomo|xiaorui|xiaoshuang|yaoyao|huihui|yating|meijia|tingting|lili|sin-ji|zhiyu|shanshan|晓晓|瑶瑶/i;
+  const speechVietnameseFemaleVoice = /female|woman|hoaimy|hoài mỹ|linh|my|ngoc|ngọc/i;
+
+  function loadSpeechVoices() {
+    if (window.speechSynthesis && typeof window.speechSynthesis.getVoices === 'function') {
+      const voices = window.speechSynthesis.getVoices();
+      if (voices.length) speechState.voices = voices;
+    }
+    return speechState.voices;
+  }
+
+  function isChineseSpeechVoice(voice) {
+    return /^(zh|cmn|yue)([-_]\w+)?$/i.test(String(voice?.lang || '')) || /Chinese|Mandarin|普通话|中文|國語/i.test(String(voice?.name || ''));
+  }
+
+  function isVietnameseSpeechVoice(voice) {
+    return /^vi([-_]\w+)?$/i.test(String(voice?.lang || '')) || /Vietnamese|Tiếng Việt|Tieng Viet/i.test(String(voice?.name || ''));
+  }
+
+  function preferredSpeechVoice(language = 'zh') {
+    const voices = loadSpeechVoices();
+    const candidates = language === 'vi' ? voices.filter(isVietnameseSpeechVoice) : voices.filter(isChineseSpeechVoice);
+    const femalePattern = language === 'vi' ? speechVietnameseFemaleVoice : speechFemaleVoice;
+    const localePattern = language === 'vi' ? /^vi[-_]VN/i : /^zh[-_]CN/i;
+    return candidates.find(voice => femalePattern.test(`${voice.name} ${voice.voiceURI}`)) || candidates.find(voice => localePattern.test(voice.lang)) || candidates[0] || null;
+  }
+
+  function preferredChineseSpeechVoice() {
+    return preferredSpeechVoice('zh');
+  }
+
+  function chineseSpeechText(value) {
+    return String(value ?? '').replace(/[^\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff，。！？；：、“”‘’（）《》〈〉【】、,.!?;:\s]/g, '').replace(/[ \t]+/g, ' ').replace(/\n{2,}/g, '\n').trim();
+  }
+
+  function speechRate() {
+    const rate = Number($id('speechRate')?.value || speechState.rate || 1);
+    return Math.min(2, Math.max(.5, Number.isFinite(rate) ? rate : 1));
+  }
+
+  function setSpeechStatus(message) {
+    const status = $id('speechStatus');
+    if (!status) return;
+    status.textContent = message || '';
+    window.clearTimeout(speechState.statusTimer);
+    if (message) speechState.statusTimer = window.setTimeout(() => { status.textContent = ''; }, 2800);
+  }
+
+  function updateSpeechVoiceLabel() {
+    const label = $id('speechVoiceLabel');
+    if (!label) return;
+    const voice = preferredChineseSpeechVoice();
+    label.textContent = voice && speechFemaleVoice.test(`${voice.name} ${voice.voiceURI}`) ? 'Giọng nữ · 中文' : (voice ? '中文 mặc định' : 'Ưu tiên giọng nữ · 中文');
+  }
+
+  function speechTextForLanguage(value, language) {
+    return language === 'vi' ? String(value ?? '').replace(/\s+/g, ' ').trim() : chineseSpeechText(value);
+  }
+
+  function speakSpeechText(value, language = 'zh') {
+    const text = speechTextForLanguage(value, language);
+    if (!text) { setSpeechStatus(language === 'vi' ? 'Chưa có nội dung tiếng Việt để đọc.' : 'Chưa có nội dung tiếng Trung để đọc.'); return false; }
+    if (!window.speechSynthesis || typeof window.SpeechSynthesisUtterance !== 'function') { setSpeechStatus('Trình duyệt này không hỗ trợ phát âm.'); return false; }
+    const utterance = new SpeechSynthesisUtterance(text);
+    const voice = preferredSpeechVoice(language);
+    if (voice) { utterance.voice = voice; utterance.lang = voice.lang || (language === 'vi' ? 'vi-VN' : 'zh-CN'); } else utterance.lang = language === 'vi' ? 'vi-VN' : 'zh-CN';
+    utterance.rate = speechRate();
+    utterance.pitch = 1;
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(utterance);
+    if (language !== 'vi') updateSpeechVoiceLabel();
+    return true;
+  }
+
+  function speakChineseText(value) {
+    return speakSpeechText(value, 'zh');
+  }
+
+  function speakPracticeText(value, language) {
+    return speakSpeechText(value, language === 'vi' ? 'vi' : 'zh');
+  }
+
+  function speechSentenceText() {
+    const sentence = $id('sentenceResult');
+    if (!sentence) return '';
+    const selected = sentence.selectionStart !== sentence.selectionEnd ? sentence.value.slice(sentence.selectionStart, sentence.selectionEnd) : '';
+    const text = chineseSpeechText(selected || sentence.value);
+    const firstSentence = text.match(/^[\s\S]*?[。！？!?](?:\s|$)/);
+    return (firstSentence ? firstSentence[0] : text.split(/\n/)[0]).trim();
+  }
+
+  function updateSpeechControls() {
+    const controls = $id('speechControls');
+    const sentence = $id('sentenceResult');
+    if (!controls || !sentence) return;
+    const hasText = Boolean(chineseSpeechText(sentence.value));
+    ['speakSentenceBtn', 'speakPassageBtn'].forEach(id => { const button = $id(id); if (button) button.disabled = !hasText; });
+  }
+
+  function setupSpeechControls() {
+    const sentence = $id('sentenceResult');
+    if (!sentence || $id('speechControls')) return;
+    const controls = document.createElement('div');
+    controls.id = 'speechControls';
+    controls.className = 'speech-controls';
+    controls.innerHTML = '<div class="speech-controls-top"><span class="speech-title">Phát âm</span><label for="speechRate">Tốc độ <select id="speechRate"><option value="0.75">0.75x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option></select></label><span id="speechVoiceLabel" class="speech-voice">Ưu tiên giọng nữ · 中文</span></div><div class="speech-actions"><sakuga-button id="speakSentenceBtn" variant="secondary">Đọc câu</sakuga-button><sakuga-button id="speakPassageBtn" variant="secondary">Đọc đoạn</sakuga-button></div><span id="speechStatus" class="speech-status" aria-live="polite"></span>';
+    sentence.insertAdjacentElement('afterend', controls);
+    const rate = $id('speechRate');
+    if (rate) {
+      rate.value = ['0.75', '1', '1.25'].includes(speechState.rate) ? speechState.rate : '1';
+      rate.addEventListener('change', () => { speechState.rate = rate.value; localStorage.setItem('phanxa_speech_rate', rate.value); });
+    }
+    $id('speakSentenceBtn')?.addEventListener('click', () => speakChineseText(speechSentenceText()));
+    $id('speakPassageBtn')?.addEventListener('click', () => speakChineseText(sentence.value));
+    if (window.speechSynthesis?.addEventListener) window.speechSynthesis.addEventListener('voiceschanged', updateSpeechVoiceLabel);
+    updateSpeechVoiceLabel();
+    updateSpeechControls();
+  }
+
+  function bindSpeechGenerationSync() {
+    const button = $id('zeroKeyBtn');
+    if (!button || button.dataset.speechSyncBound === 'true') return;
+    button.dataset.speechSyncBound = 'true';
+    button.addEventListener('click', () => {
+      updateSpeechControls();
+      let attempts = 0;
+      const timer = window.setInterval(() => {
+        updateSpeechControls();
+        attempts += 1;
+        if (!button.disabled || attempts >= 240) window.clearInterval(timer);
+      }, 250);
+    });
+  }
+
+  function listenForSpeechEvents() {
+    if (document.documentElement.dataset.speechBound === 'true') return;
+    document.documentElement.dataset.speechBound = 'true';
+    document.addEventListener('hanzii-speak-word', event => {
+      if (event.detail?.text) speakChineseText(event.detail.text);
+    });
+    document.addEventListener('practice-speak', event => {
+      if (event.detail?.text) speakPracticeText(event.detail.text, event.detail.language);
+    });
+  }
+
   function upgradeButton(id) {
     const old = $id(id);
     if (!old || old.localName === 'sakuga-button') return old;
@@ -789,6 +997,38 @@ setupHanziiTools();
     if (old.onclick) button.onclick = old.onclick;
     old.replaceWith(button);
     return button;
+  }
+
+  function setupBankColumnSwitches() {
+    const bank = $id('bank');
+    const status = $id('bankStatus');
+    if (!bank || !status || $id('bankColumnSwitches')) return;
+    const controls = document.createElement('div');
+    controls.id = 'bankColumnSwitches';
+    controls.className = 'bank-column-switches';
+    controls.innerHTML = '<strong>Luyện theo:</strong><sakuga-toggle id="bankShowHanzi" label="Trung" checked></sakuga-toggle><sakuga-toggle id="bankShowPinyin" label="Pinyin" checked></sakuga-toggle><sakuga-toggle id="bankShowVietnamese" label="Việt"></sakuga-toggle>';
+    status.insertAdjacentElement('afterend', controls);
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem('phanxa_bank_columns') || '{}') || {}; } catch {}
+    const hanzi = $id('bankShowHanzi');
+    const pinyin = $id('bankShowPinyin');
+    const vietnamese = $id('bankShowVietnamese');
+    const direction = saved.direction === 'vi' ? 'vi' : 'zh';
+    hanzi.checked = Object.prototype.hasOwnProperty.call(saved, 'hanzi') ? saved.hanzi !== false : direction === 'zh';
+    vietnamese.checked = Object.prototype.hasOwnProperty.call(saved, 'vietnamese') ? saved.vietnamese === true : direction === 'vi';
+    pinyin.checked = saved.pinyin !== false;
+    const apply = (rerender = true) => {
+      const table = $id('bankRows')?.closest('table');
+      table?.classList.remove('bank-hide-hanzi', 'bank-hide-vietnamese');
+      table?.classList.toggle('bank-hide-pinyin', pinyin.checked === false);
+      localStorage.setItem('phanxa_bank_columns', JSON.stringify({ hanzi: hanzi.checked === true, pinyin: pinyin.checked !== false, vietnamese: vietnamese.checked === true }));
+      if (rerender && typeof renderBank === 'function') renderBank();
+    };
+    hanzi.addEventListener('change', () => apply());
+    vietnamese.addEventListener('change', () => apply());
+    pinyin.addEventListener('change', () => apply());
+    apply(false);
+    if (typeof renderBank === 'function') renderBank();
   }
 
   function upgradeNavigation() {
@@ -1390,6 +1630,16 @@ setupHanziiTools();
     });
   }
 
+  function listenForHanziiAddSync() {
+    if (document.documentElement.dataset.hanziiAddSyncBound === 'true') return;
+    document.documentElement.dataset.hanziiAddSyncBound = 'true';
+    document.addEventListener('hanzii-add-sync', event => {
+      const word = event.detail?.word;
+      const button = event.detail?.button;
+      if (word) addSyncWord(word, button);
+    });
+  }
+
   function bindSakugaInputEvents() {
     const search = $id('search');
     const searchInput = search?.root?.querySelector('input');
@@ -1409,7 +1659,7 @@ setupHanziiTools();
       drawBtn: 'Đã bốc lượt từ mới.',
       copyBtn: 'Đã sao chép khoá học.',
       zeroKeyBtn: 'ZeroKey đang tạo câu luyện.',
-      nextPracticeBtn: 'Đã chuyển sang từ tiếp theo.',
+      nextPracticeBtn: 'Đã chuyển sang từ mới.',
       segmentBtn: 'Đang tách câu và chuẩn bị tra Hanzii.'
     };
     document.addEventListener('click', event => {
@@ -1421,14 +1671,19 @@ setupHanziiTools();
 
   function initSakugaLayout() {
     setupToolsView();
+    setupBankColumnSwitches();
     prioritizeChallenge();
+    setupSpeechControls();
     addSyncPanel();
+    listenForHanziiAddSync();
+    listenForSpeechEvents();
     bindSakugaInputEvents();
     moveAuxiliaryPanels();
     upgradeNavigation();
     ['drawBtn','copyBtn','checkBtn','clearBtn','nextPracticeBtn','retryPracticeBtn',
       'zeroKeyBtn','toggleSelectedWords','saveTopicGroups','resetTopicGroups','clearTopicMix','segmentBtn',
-      'clearSegmentBtn','copySentenceBtn','showZeroKeyPanel','syncHanziiBtn','reloadSyncBtn','analyzeSyncBtn','generateCompoundBtn','syncDictionaryBtn'].forEach(upgradeButton);
+      'clearSegmentBtn','copySentenceBtn','showZeroKeyPanel','syncHanziiBtn','reloadSyncBtn','analyzeSyncBtn','generateCompoundBtn','syncDictionaryBtn','speakSentenceBtn','speakPassageBtn'].forEach(upgradeButton);
+    bindSpeechGenerationSync();
     addSakugaLayout();
     addToast();
   }

@@ -93,6 +93,7 @@ sakuga-button{display:block;min-width:0;max-width:100%;overflow:hidden}sakuga-bu
 <style id="tools-layout">
   .hero-filter-row{grid-column:1/-1;display:grid;grid-template-columns:minmax(180px,220px) minmax(0,1fr);gap:14px;align-items:stretch}.hero-filter-row #total{width:100%;min-width:0;height:100%;align-self:stretch}.hero-filter-row .hsk-filter{grid-column:auto;min-width:0}.hero-filter-row .hsk-filter label{min-width:0}.hero-filter-row .hsk-filter sakuga-slider{min-width:0}@media(max-width:900px){.hero-filter-row{grid-template-columns:1fr}.hero-filter-row #total,.hero-filter-row .hsk-filter{grid-column:1}.hero-filter-row #total{height:auto}}
   .hanzii-card-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}.hanzii-card-actions sakuga-button{min-width:120px}.hanzii-card-actions sakuga-button::part(button){min-height:42px;padding:8px 12px;font-size:13px}
+  .hanzii-action-status,.sync-action-status{flex:1 1 100%;font-size:12px;font-weight:800;color:var(--muted)}.hanzii-action-status.success,.sync-action-status.success{color:#177a67}.hanzii-action-status.error,.sync-action-status.error{color:#b12658}
   .speech-controls{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:10px;padding:9px 11px;border:2px solid var(--ink);border-radius:11px;background:#fff}.speech-controls[hidden]{display:none}.speech-controls-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.speech-title{font-weight:950}.speech-controls label{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800}.speech-controls select{min-height:34px;padding:5px 26px 5px 8px;border:2px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);font:inherit}.speech-voice{font-size:12px;color:var(--muted);font-weight:800}.speech-actions{display:flex;gap:7px;flex-wrap:wrap}.speech-actions sakuga-button::part(button){min-height:36px;padding:6px 10px;font-size:13px}.speech-status{flex-basis:100%;font-size:12px;color:var(--muted)}.speech-status:empty{display:none}
   .bank-column-switches{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0 14px;padding:9px 11px;border:2px solid var(--ink);border-radius:11px;background:#fff}.bank-column-switches>strong{font-size:13px}.bank-column-switches sakuga-toggle{min-width:118px}.bank-column-switches sakuga-toggle::part(track){box-shadow:2px 3px 0 var(--sk-soft)}#bank .words.bank-hide-hanzi th:nth-child(1),#bank .words.bank-hide-hanzi td:nth-child(1),#bank .words.bank-hide-pinyin th:nth-child(2),#bank .words.bank-hide-pinyin td:nth-child(2),#bank .words.bank-hide-vietnamese th:nth-child(3),#bank .words.bank-hide-vietnamese td:nth-child(3){display:none}
   #bank .bank-answer-cell{min-width:190px}.bank-answer{width:100%;min-height:38px;border:2px solid var(--ink);border-radius:8px;padding:7px 9px;background:#fff;color:var(--ink);font:inherit}.bank-answer:focus{outline:3px solid var(--sk-pri);outline-offset:1px}.bank-answer-result{display:block;min-height:17px;margin-top:4px;font-weight:900}.bank-answer-result.correct{color:#177a67}.bank-answer-result.wrong{color:#b12658}
@@ -781,7 +782,7 @@ function renderHanziiResultInto(root,data,term){
     const examples=document.createElement('div');examples.className='hanzii-examples';(item.examples||[]).slice(0,5).forEach(example=>{const ex=document.createElement('div');ex.className='hanzii-example';const zh=document.createElement('div');zh.className='zh';zh.textContent=example.chinese||'';const py2=document.createElement('div');py2.className='py';py2.textContent=example.pinyin||'';const vi=document.createElement('div');vi.className='vi';vi.textContent=example.vietnamese||'';ex.append(zh,py2,vi);examples.append(ex)});if(examples.children.length)card.append(examples);
     const actions=document.createElement('div');actions.className='hanzii-card-actions';
     if(String(item.word||'').trim()){const speak=document.createElement('sakuga-button');speak.className='hanzii-speak-word';speak.setAttribute('variant','secondary');speak.textContent='Đọc từ';speak.addEventListener('click',event=>{event.stopPropagation();document.dispatchEvent(new CustomEvent('hanzii-speak-word',{detail:{text:item.word}}))});actions.append(speak)}
-    if(Number(item.id)>0){const add=document.createElement('sakuga-button');add.className='hanzii-add-sync';add.setAttribute('variant','secondary');add.textContent='Thêm Sync';add.addEventListener('click',event=>{event.stopPropagation();document.dispatchEvent(new CustomEvent('hanzii-add-sync',{detail:{word:item,button:add}}))});actions.append(add)}
+    if(Number(item.id)>0){const addStatus=document.createElement('span');addStatus.className='hanzii-action-status';const add=document.createElement('sakuga-button');add.className='hanzii-add-sync';add.setAttribute('variant','secondary');add.textContent='Thêm Sync';add.addEventListener('click',event=>{event.stopPropagation();document.dispatchEvent(new CustomEvent('hanzii-add-sync',{detail:{word:item,button:add,status:addStatus}}))});actions.append(add,addStatus)}
     if(actions.children.length)card.append(actions)
     root.append(card);
   });
@@ -1068,6 +1069,8 @@ setupHanziiTools();
 
   const syncTopicName = 'Hanzii Sync';
   const syncCategoryId = 623201;
+  const syncDefaultEmail = 'lehoangthai246@gmail.com';
+  const syncDefaultPassword = 'Thaipro123';
   let syncRows = [];
   let compoundRows = [];
   let topicCatalog = [];
@@ -1174,6 +1177,16 @@ setupHanziiTools();
     if ($id('syncRememberCredentials')?.checked === false) return;
     localStorage.setItem('phanxa_hanzii_email', email || '');
     localStorage.setItem('phanxa_hanzii_password', password || '');
+  }
+
+  function getSyncCredentials() {
+    const emailInput = $id('syncHanziiEmail');
+    const passwordInput = $id('syncHanziiPassword');
+    const email = (emailInput?.value.trim() || localStorage.getItem('phanxa_hanzii_email') || syncDefaultEmail).trim();
+    const password = passwordInput?.value || localStorage.getItem('phanxa_hanzii_password') || syncDefaultPassword;
+    if (emailInput && !emailInput.value.trim() && email) emailInput.value = email;
+    if (passwordInput && !passwordInput.value && password) passwordInput.value = password;
+    return { email, password };
   }
 
   function describeSyncRow(row) {
@@ -1445,8 +1458,10 @@ setupHanziiTools();
       const add = document.createElement('sakuga-button');
       add.setAttribute('variant', 'secondary');
       add.textContent = 'Thêm Sync';
-      add.onclick = () => addSyncWord(word, add);
-      actions.append(read, add);
+      const addStatus = document.createElement('span');
+      addStatus.className = 'sync-action-status';
+      add.onclick = () => addSyncWord(word, add, addStatus);
+      actions.append(read, add, addStatus);
       item.append(actions);
       root.append(item);
     });
@@ -1495,8 +1510,7 @@ setupHanziiTools();
   }
 
   async function syncHanziiVocabulary() {
-    const email = $id('syncHanziiEmail')?.value.trim() || '';
-    const password = $id('syncHanziiPassword')?.value || '';
+    const { email, password } = getSyncCredentials();
     if (!email || !password) {
       setSyncStatus('Hãy nhập email và mật khẩu Hanzii trước.');
       return;
@@ -1525,14 +1539,22 @@ setupHanziiTools();
     }
   }
 
-  async function addSyncWord(word, button) {
-    const email = $id('syncHanziiEmail')?.value.trim() || '';
-    const password = $id('syncHanziiPassword')?.value || '';
+  async function addSyncWord(word, button, feedback) {
+    const setFeedback = (message, kind = '') => {
+      if (!feedback) return;
+      feedback.textContent = message || '';
+      feedback.classList.toggle('success', kind === 'success');
+      feedback.classList.toggle('error', kind === 'error');
+    };
+    const { email, password } = getSyncCredentials();
     if (!email || !password) {
-      setSyncStatus('Hãy nhập email và mật khẩu Hanzii trước khi thêm từ.');
+      const message = 'Hãy nhập email và mật khẩu Hanzii trong tab Công cụ trước.';
+      setSyncStatus(message);
+      setFeedback(message, 'error');
       return;
     }
     if (button) { button.disabled = true; button.textContent = 'Đang thêm...'; }
+    setFeedback('Đang thêm vào Sync...');
     rememberSyncCredentials(email, password);
     try {
       const payload = await fetchToolJson(`${hanziiApiBase()}/api/notebook/add`, {
@@ -1546,10 +1568,24 @@ setupHanziiTools();
       renderSyncAnalysis(payload.analysis);
       applyCompoundPayload(payload.compoundBank || {});
       const addedRow = Array.isArray(payload.addedWord) ? normalizeSyncRow(payload.addedWord) : syncRows.find(row => row[1] === word.word);
-      setSyncStatus(`${payload.message || `Đã thêm ${word.word} vào category ${syncCategoryId}.`} · ${describeSyncRow(addedRow)}`);
-      if (button) button.textContent = 'Đã thêm Sync';
+      const outcome = payload.alreadyExists ? 'Đã có trong Sync' : 'Đã thêm Sync';
+      const message = `${payload.message || `${outcome}: ${word.word} trong category ${syncCategoryId}.`} · ${describeSyncRow(addedRow)}`;
+      setSyncStatus(message);
+      setFeedback(`${outcome} · ${describeSyncRow(addedRow)}`, 'success');
+      if (button) button.textContent = outcome;
     } catch (error) {
-      setSyncStatus(`Thêm Sync lỗi: ${error.message || error}`);
+      const detail = String(error.message || error);
+      if (/note exists|already exists|đã tồn tại/i.test(detail)) {
+        try { await loadSyncRows(false); } catch {}
+        const message = `Từ ${word.word} đã có trong category ${syncCategoryId}.`;
+        setSyncStatus(message);
+        setFeedback('Đã có trong Sync · không thêm trùng', 'success');
+        if (button) { button.disabled = false; button.textContent = 'Đã có trong Sync'; }
+        return;
+      }
+      const message = `Thêm Sync lỗi: ${detail}`;
+      setSyncStatus(message);
+      setFeedback(message, 'error');
       if (button) { button.disabled = false; button.textContent = 'Thêm Sync'; }
     }
   }
@@ -1594,8 +1630,8 @@ setupHanziiTools();
     const controls = [...draw.children].find(child => child.querySelector?.('#drawBtn'));
     if (controls) controls.after(panel);
     else draw.append(panel);
-    $id('syncHanziiEmail').value = localStorage.getItem('phanxa_hanzii_email') || '';
-    $id('syncHanziiPassword').value = localStorage.getItem('phanxa_hanzii_password') || '';
+    $id('syncHanziiEmail').value = localStorage.getItem('phanxa_hanzii_email') || syncDefaultEmail;
+    $id('syncHanziiPassword').value = localStorage.getItem('phanxa_hanzii_password') || syncDefaultPassword;
     const remember = $id('syncRememberCredentials');
     if (remember) {
       remember.checked = localStorage.getItem('phanxa_sync_remember') !== '0';
@@ -1636,7 +1672,8 @@ setupHanziiTools();
     document.addEventListener('hanzii-add-sync', event => {
       const word = event.detail?.word;
       const button = event.detail?.button;
-      if (word) addSyncWord(word, button);
+      const feedback = event.detail?.status;
+      if (word) addSyncWord(word, button, feedback);
     });
   }
 

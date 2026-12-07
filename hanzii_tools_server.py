@@ -109,7 +109,37 @@ def _hanzii_auth_headers(token: str, bearer: bool = False) -> dict[str, str]:
     return headers
 
 
-def _hanzii_error(status_code: int, fallback: str) -> HTTPException:
+def _extract_hanzii_message(body: str) -> str:
+    if not body:
+        return ""
+    try:
+        payload = json.loads(body)
+    except json.JSONDecodeError:
+        payload = body
+
+    def find_message(value: Any) -> str:
+        if isinstance(value, dict):
+            for key in ("message", "msg", "error"):
+                candidate = value.get(key)
+                if isinstance(candidate, str) and candidate.strip():
+                    return candidate.strip()
+            for child in value.values():
+                found = find_message(child)
+                if found:
+                    return found
+        elif isinstance(value, list):
+            for child in value:
+                found = find_message(child)
+                if found:
+                    return found
+        return ""
+
+    message = find_message(payload) or (payload if isinstance(payload, str) else "")
+    message = str(message).strip()
+    return message if len(message) <= 220 else message[:220] + "..."
+
+
+def _hanzii_error(status_code: int, fallback: str, body: str = "") -> HTTPException:
     if status_code == 401:
         detail = "Phiên Hanzii hết hạn hoặc email/mật khẩu không đúng."
     elif status_code == 403:
@@ -120,7 +150,11 @@ def _hanzii_error(status_code: int, fallback: str) -> HTTPException:
         detail = "Hanzii đang giới hạn tần suất. Hãy thử lại sau."
     else:
         detail = f"{fallback} Mã lỗi {status_code}."
-    return HTTPException(status_code=502 if status_code not in (401, 403, 404, 429) else status_code, detail=detail)
+    body_message = _extract_hanzii_message(body)
+    if body_message and body_message.casefold() not in detail.casefold():
+        detail = f"{detail} Hanzii: {body_message}"
+    response_status = status_code if status_code in (400, 401, 403, 404, 429) else 502
+    return HTTPException(status_code=response_status, detail=detail)
 
 
 def _category_notebooks(payload: Any) -> list[dict[str, Any]]:
@@ -412,7 +446,7 @@ async def _hanzii_login(email: str, password: str) -> str:
     except httpx.HTTPError as exc:
         raise HTTPException(status_code=502, detail=f"Không kết nối được Hanzii: {exc}") from exc
     if not response.is_success:
-        raise _hanzii_error(response.status_code, "Đăng nhập Hanzii thất bại.")
+        raise _hanzii_error(response.status_code, "Đăng nhập Hanzii thất bại.", response.text)
     try:
         body = response.json()
     except ValueError as exc:
@@ -447,7 +481,7 @@ async def _hanzii_authenticated_json(
     except httpx.HTTPError as exc:
         raise HTTPException(status_code=502, detail=f"Không kết nối được Hanzii: {exc}") from exc
     if not response.is_success:
-        raise _hanzii_error(response.status_code, "Hanzii từ chối yêu cầu.")
+        raise _hanzii_error(response.status_code, "Hanzii từ chối yêu cầu.", response.text)
     try:
         return response.json()
     except ValueError:
@@ -1214,20 +1248,28 @@ async def add_notebook_word(payload: dict[str, Any] = Body(default={})) -> dict[
     else:
         meaning = _text(meanings)
     token = await _hanzii_login(email, password)
-    await _hanzii_authenticated_json(
-        "POST",
-        HANZII_NOTEBOOK_CREATE_URL,
-        token,
-        {
-            "note": "",
-            "category_id": category_id,
-            "n_word": word_text,
-            "word_id": word_id,
-            "type": "word",
-            "pinyin": _text(word.get("pinyin")),
-            "mean": meaning,
-        },
-    )
+    already_exists = False
+    try:
+        await _hanzii_authenticated_json(
+            "POST",
+            HANZII_NOTEBOOK_CREATE_URL,
+            token,
+            {
+                "note": "",
+                "category_id": category_id,
+                "n_word": word_text,
+                "word_id": word_id,
+                "type": "word",
+                "pinyin": _text(word.get("pinyin")),
+                "mean": meaning,
+            },
+        )
+    except HTTPException as exc:
+        detail = str(exc.detail or "").casefold()
+        if exc.status_code == 400 and any(marker in detail for marker in ("note exists", "already exists", "đã tồn tại")):
+            already_exists = True
+        else:
+            raise
     category = await _hanzii_authenticated_json(
         "GET",
         HANZII_CATEGORY_URL + str(category_id),
@@ -1236,7 +1278,13 @@ async def add_notebook_word(payload: dict[str, Any] = Body(default={})) -> dict[
     _save_sync_cache(category_id, category)
     metadata = await _enrich_sync_metadata(category_id, category)
     rows = _sync_rows(category, metadata)
-    response = _sync_response(category_id, rows, f"Đã thêm {word_text} vào category {category_id}.")
+    message = (
+        f"Từ {word_text} đã có trong category {category_id}."
+        if already_exists
+        else f"Đã thêm {word_text} vào category {category_id}."
+    )
+    response = _sync_response(category_id, rows, message)
+    response["alreadyExists"] = already_exists
     response["addedWord"] = next((row for row in rows if row[1] == word_text), None)
     compound_cache = await _generate_compound_bank(category_id, category)
     response["compoundBank"] = _compound_response(

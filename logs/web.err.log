@@ -169,3 +169,82 @@
 127.0.0.1 - - [07/Dec/2026 16:42:16] "GET /sakuga/rating.js HTTP/1.1" 200 -
 127.0.0.1 - - [07/Dec/2026 16:42:16] "GET /sakuga/tooltip.js HTTP/1.1" 200 -
 127.0.0.1 - - [07/Dec/2026 17:58:36] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:09:16] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 18:20:20] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 09:54:39] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 09:54:39] "GET /sakuga/button.js HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 09:54:39] "GET /sakuga/tabs.js HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 09:54:39] "GET /sakuga/toast.js HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 09:54:39] "GET /sakuga/toggle.js HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 09:54:39] "GET /sakuga/slider.js HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 09:54:39] "GET /sakuga/checkbox.js HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 09:54:39] "GET /sakuga/radio.js HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 09:54:39] "GET /sakuga/input.js HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 09:54:39] "GET /sakuga/progress.js HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 09:54:39] "GET /sakuga/rating.js HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 09:54:39] "GET /sakuga/tooltip.js HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 10:40:33] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 10:50:15] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:49:42] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:53:03] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 16:53:03] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 16:53:03] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 16:53:03] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 304 -
+127.0.0.1 - - [08/Dec/2026 16:53:05] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:53:05] "GET /sakuga/button.js HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:53:05] "GET /sakuga/tabs.js HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:53:05] "GET /sakuga/toggle.js HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:53:05] "GET /sakuga/toast.js HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:53:05] "GET /sakuga/slider.js HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:53:05] "GET /sakuga/checkbox.js HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:53:05] "GET /sakuga/radio.js HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:53:05] "GET /sakuga/progress.js HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:53:05] "GET /sakuga/input.js HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:53:05] "GET /sakuga/rating.js HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:53:05] "GET /sakuga/tooltip.js HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:59:42] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54058)
+Traceback (most recent call last):
+  File "D:\Python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\Lib\http\server.py", line 1422, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\Lib\http\server.py", line 732, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "D:\Python\Lib\http\server.py", line 496, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Python\Lib\http\server.py", line 484, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "D:\Python\Lib\http\server.py", line 739, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\Python\Lib\http\server.py", line 942, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\Lib\shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "D:\Python\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine
+----------------------------------------
+127.0.0.1 - - [08/Dec/2026 16:59:54] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:59:54] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 16:59:55] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 17:49:57] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 17:55:11] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 18:02:39] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 18:08:19] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 18:17:23] "GET /Luyen_Phan_Xa_HSK5.html HTTP/1.1" 200 -

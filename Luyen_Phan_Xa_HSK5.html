@@ -97,6 +97,8 @@ sakuga-button{display:block;min-width:0;max-width:100%;overflow:hidden}sakuga-bu
   .speech-controls{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:10px;padding:9px 11px;border:2px solid var(--ink);border-radius:11px;background:#fff}.speech-controls[hidden]{display:none}.speech-controls-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.speech-title{font-weight:950}.speech-controls label{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800}.speech-controls select{min-height:34px;padding:5px 26px 5px 8px;border:2px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);font:inherit}.speech-voice{font-size:12px;color:var(--muted);font-weight:800}.speech-actions{display:flex;gap:7px;flex-wrap:wrap}.speech-actions sakuga-button::part(button){min-height:36px;padding:6px 10px;font-size:13px}.speech-status{flex-basis:100%;font-size:12px;color:var(--muted)}.speech-status:empty{display:none}
   .bank-column-switches{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0 14px;padding:9px 11px;border:2px solid var(--ink);border-radius:11px;background:#fff}.bank-column-switches>strong{font-size:13px}.bank-column-switches sakuga-toggle{min-width:118px}.bank-column-switches sakuga-toggle::part(track){box-shadow:2px 3px 0 var(--sk-soft)}#bank .words.bank-hide-hanzi th:nth-child(1),#bank .words.bank-hide-hanzi td:nth-child(1),#bank .words.bank-hide-pinyin th:nth-child(2),#bank .words.bank-hide-pinyin td:nth-child(2),#bank .words.bank-hide-vietnamese th:nth-child(3),#bank .words.bank-hide-vietnamese td:nth-child(3){display:none}
   #bank .bank-answer-cell{min-width:190px}.bank-answer{width:100%;min-height:38px;border:2px solid var(--ink);border-radius:8px;padding:7px 9px;background:#fff;color:var(--ink);font:inherit}.bank-answer:focus{outline:3px solid var(--sk-pri);outline-offset:1px}.bank-answer-result{display:block;min-height:17px;margin-top:4px;font-weight:900}.bank-answer-result.correct{color:#177a67}.bank-answer-result.wrong{color:#b12658}
+  .flashcard-toolbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:10px;align-items:end;margin:12px 0}.flashcard-toolbar .field{min-width:0}.flashcard-toolbar .btn{height:100%;min-height:42px}.flashcard-status-row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.flashcard-stage{display:grid;place-items:center;min-height:390px;margin-top:12px;padding:18px;border:3px solid var(--ink);border-radius:18px;background:linear-gradient(135deg,#fff7fb,#f7fcfb);box-shadow:6px 7px 0 var(--ink)}.flashcard-card{width:min(620px,100%);min-height:300px;border:3px solid var(--ink);border-radius:20px;background:#fff;box-shadow:6px 7px 0 var(--sk-soft);padding:26px;display:grid;place-items:center;text-align:center;cursor:pointer}.flashcard-card:focus-visible{outline:4px solid var(--sk-acc);outline-offset:4px}.flashcard-card[disabled]{cursor:default;opacity:.75}.flashcard-kicker{font-size:12px;color:var(--muted);font-weight:900;letter-spacing:.12em;text-transform:uppercase}.flashcard-hanzi{display:block;font-size:clamp(64px,9vw,112px);line-height:1.05;color:var(--teal2);font-weight:950;letter-spacing:.04em}.flashcard-pinyin{display:block;font-size:clamp(20px,3vw,30px);color:var(--teal);font-weight:900}.flashcard-meaning{display:block;max-width:560px;font-size:18px;line-height:1.5;font-weight:800}.flashcard-meta{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:13px;font-weight:800}.flashcard-back[hidden],.flashcard-grades[hidden]{display:none}.flashcard-prompt{color:var(--muted);font-weight:800}.flashcard-actions,.flashcard-grades{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:14px}.flashcard-grades .btn{min-width:90px}.flashcard-grade-again{background:#ffe3e8}.flashcard-grade-hard{background:#fff1cd}.flashcard-grade-good{background:#e2f6ec}.flashcard-grade-easy{background:#e4efff}@media(max-width:760px){.flashcard-toolbar{grid-template-columns:1fr 1fr}.flashcard-toolbar .btn{grid-column:1/-1}.flashcard-stage{padding:12px}.flashcard-card{min-height:270px;padding:20px}}
+  .flashcard-card{position:relative;overflow:hidden;touch-action:pan-y;user-select:none;transition:transform .18s ease,opacity .18s ease}.flashcard-card.is-dragging{transition:none}.flashcard-card::before,.flashcard-card::after{position:absolute;top:18px;z-index:2;opacity:0;pointer-events:none;font-size:13px;font-weight:950;letter-spacing:.06em;transition:opacity .1s ease}.flashcard-card::before{content:'← HỌC LẠI';left:18px;color:#b12658}.flashcard-card::after{content:'TỐT →';right:18px;color:#177a67}.flashcard-card[data-swipe='again']::before,.flashcard-card[data-swipe='good']::after{opacity:1}.flashcard-card.is-swipe-again{border-color:#b12658}.flashcard-card.is-swipe-good{border-color:#177a67}
   #toolsContent{display:grid;gap:18px;align-items:start}#toolsContent>.panel,#toolsContent>aside{grid-column:1!important;grid-row:auto!important;margin:0}#toolsContent .table-wrap{max-height:610px}.tools-intro{background:linear-gradient(135deg,#fff7fb,#fff)}.hanzii-inline-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:16px;align-items:start}.hanzii-inline-main{min-width:0}.hanzii-inline-side{position:sticky;top:18px;min-height:140px;max-height:calc(100vh - 40px);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:14px;border:3px solid var(--ink);border-radius:14px;background:#fff;box-shadow:4px 5px 0 var(--sk-soft)}.hanzii-inline-side .hanzii-result{margin-top:0}.hanzii-inline-side .hanzii-card{margin-top:0}.hanzii-inline-side .hanzii-card+.hanzii-card{margin-top:12px}.chinese-learning-reader#inlineSegmentResults,.chinese-learning-reader#segmentResults{font-size:clamp(20px,2.1vw,28px);line-height:1.8;letter-spacing:-.01em}.chinese-learning-reader#inlineSegmentResults .cl-reader-line,.chinese-learning-reader#segmentResults .cl-reader-line{min-height:42px;word-break:keep-all;overflow-wrap:anywhere;font-weight:700}.chinese-learning-reader#inlineSegmentResults .segment-run,.chinese-learning-reader#segmentResults .segment-run{gap:6px;margin-inline:2px}.chinese-learning-reader#inlineSegmentResults .zh-chip,.chinese-learning-reader#segmentResults .zh-chip,.chinese-learning-reader#inlineSegmentResults .zh-segment-char,.chinese-learning-reader#segmentResults .zh-segment-char{min-width:1.2em;padding:3px 7px;border-width:2px;font-size:1em;line-height:1.5}.chinese-learning-reader#inlineSegmentResults .zh-segment-chip,.chinese-learning-reader#segmentResults .zh-segment-chip{min-height:1.6em;padding:2px;border-width:2px;border-radius:8px;font-size:1em}.chinese-learning-reader#inlineSegmentResults .zh-segment-chars,.chinese-learning-reader#segmentResults .zh-segment-chars{gap:2px}@media(max-width:900px){.hanzii-inline-grid{grid-template-columns:1fr}.hanzii-inline-side{position:static;max-height:420px}}@media(max-width:560px){.chinese-learning-reader#inlineSegmentResults,.chinese-learning-reader#segmentResults{font-size:20px;line-height:1.75}.chinese-learning-reader#inlineSegmentResults .cl-reader-line,.chinese-learning-reader#segmentResults .cl-reader-line{min-height:38px}}
 </style>
 </head>
@@ -147,7 +149,7 @@ for(const t of topics){$('topic').add(new Option(t,t));$('bankTopic').add(new Op
 $('total').textContent=`${data.length.toLocaleString('vi-VN')} từ`;
 function norm(v){return String(v??'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s.,;:!?，。；：！？()[\]{}"']/g,'')}
 function poolFor(topic){return topic===allLabel?data:data.filter(r=>r[0]===topic)}
-function renderTable(rows,target,mark=false){const frag=document.createDocumentFragment();for(const r of rows){const tr=document.createElement('tr');if(mark&&selected.includes(r))tr.className='pick';for(const [i,cls] of [[1,'han'],[2,''],[3,''],[0,''],[4,'']]){const td=tr.insertCell();td.textContent=r[i];if(cls)td.className=cls}frag.append(tr)}$(target).replaceChildren(frag)}
+function renderTable(rows,target,mark=false){const frag=document.createDocumentFragment();for(const r of rows){const tr=document.createElement('tr');if(mark&&selected.includes(r))tr.className='pick';for(const [i,cls] of [[1,'han'],[2,''],[3,''],[0,''],[4,'']]){const td=tr.insertCell();if(i===1){td.append(makeHanziiWordButton(r[1]));bindRadicalBreakdownHover(td,r[1])}else td.textContent=r[i];if(cls)td.className=cls}frag.append(tr)}$(target).replaceChildren(frag)}
 function refreshPool(){currentPool=poolFor($('topic').value);renderTable(currentPool.slice(0,500),'wordRows',true);$('status').textContent=`${currentPool.length.toLocaleString('vi-VN')} từ trong chủ đề này.`}
 function draw(){const available=currentPool.filter(r=>!recent.includes(r[1]));const source=available.length>=7?available:currentPool;let n=$('count').value==='random'?7+Math.floor(Math.random()*4):Number($('count').value);n=Math.min(n,source.length);for(let i=source.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[source[i],source[j]]=[source[j],source[i]]}selected=source.slice(0,n);recent=[...selected.map(r=>r[1]),...recent.filter(k=>!selected.some(r=>r[1]===k))].slice(0,30);localStorage.setItem('phanxa_recent',JSON.stringify(recent));$('output').value=selected.map(r=>`${r[1]} | ${r[2]} | ${r[3]}`).join('\n');$('status').textContent=`Đã bốc ${n} từ. Các từ được tô đỏ và đã sẵn sàng để luyện.`;renderTable(currentPool.slice(0,500),'wordRows',true);renderPractice()}
 async function copyOutput(){if(!$('output').value){$('status').textContent='Chưa có lượt từ để sao chép.';return}try{await navigator.clipboard.writeText($('output').value);$('status').textContent='Đã sao chép danh sách từ vào clipboard.'}catch{$('output').focus();$('output').select();document.execCommand('copy');$('status').textContent='Đã chọn nội dung. Nhấn Ctrl+C nếu trình duyệt yêu cầu.'}}
@@ -278,8 +280,10 @@ function goToNextPracticeWord(){
   const frag=document.createDocumentFragment();
   for(const r of practiceSet){
     const box=document.createElement('div');box.className='practice-row';box.dataset.word=r[1];
-    const prompt=document.createElement('div');prompt.className='prompt';prompt.textContent=$('mode').value==='vi'?r[3]:r[1];
-    const hint=document.createElement('small');hint.textContent=$('mode').value==='vi'?'Viết chữ Hán':'Viết nghĩa tiếng Việt';prompt.append(hint);
+    const prompt=document.createElement('div');prompt.className='prompt';
+    const practiceInVietnamese=$('mode').value==='vi';
+    if(practiceInVietnamese)prompt.textContent=r[3];else prompt.append(makeHanziiWordButton(r[1]));
+    const hint=document.createElement('small');hint.textContent=practiceInVietnamese?'Viết chữ Hán':'Viết nghĩa tiếng Việt';prompt.append(hint);bindRadicalBreakdownHover(prompt,r[1]);
     const input=document.createElement('input');input.className='answer';input.autocomplete='off';input.dataset.zh=r[1];input.dataset.vi=r[3];
     const result=document.createElement('div');result.className='result';
     input.addEventListener('input',()=>gradePracticeLive(input,result));
@@ -406,15 +410,17 @@ function renderBankTable(rows){
   const direction=bankQuizDirection(),frag=document.createDocumentFragment();
   for(const row of rows){
     const tr=document.createElement('tr');
-    if(direction==='zh')tr.append(Object.assign(document.createElement('td'),{textContent:row[1]}));
+    const hanziCell=document.createElement('td');hanziCell.append(makeHanziiWordButton(row[1]));
+    if(direction==='zh')tr.append(hanziCell);
     else if(direction==='vi')tr.append(bankQuizAnswerCell(row,'vi'));
-    else tr.append(Object.assign(document.createElement('td'),{textContent:row[1]}));
+    else tr.append(hanziCell);
     const pinyin=document.createElement('td');pinyin.textContent=row[2]||'';pinyin.className='bank-pinyin-cell';tr.append(pinyin);
     if(direction==='zh')tr.append(bankQuizAnswerCell(row,'zh'));
     else if(direction==='vi')tr.append(Object.assign(document.createElement('td'),{textContent:row[3]||''}));
     else tr.append(Object.assign(document.createElement('td'),{textContent:row[3]||''}));
     tr.append(Object.assign(document.createElement('td'),{textContent:row[0]||''}));
     tr.append(Object.assign(document.createElement('td'),{textContent:row[4]||''}));
+    bindRadicalBreakdownHover(direction==='vi'?tr.children[2]:tr.children[0],row[1]);
     frag.append(tr);
   }
   $('bankRows').replaceChildren(frag);
@@ -423,7 +429,9 @@ function renderBank(){
   const q=norm($('search').value),t=$('bankTopic').value;
   const rows=coreBankWords.filter(r=>(t===allLabel||r[0]===t)&&levelAllowed(r,4)&&(!q||norm(r.join(' ')).includes(q)));
   renderBankTable(rows);
-  $('bankStatus').textContent=`Kho từ ghép Hanzii: hiển thị ${rows.length.toLocaleString('vi-VN')} / ${rows.length.toLocaleString('vi-VN')} từ`;
+  const compoundCount=coreBankWords.filter(r=>String(r[5]||'')==='Từ ghép').length;
+  const singleCount=coreBankWords.filter(r=>String(r[5]||'')==='Từ đơn').length;
+  $('bankStatus').textContent=`Kho Hanzii phổ biến: ${compoundCount.toLocaleString('vi-VN')} từ ghép + ${singleCount.toLocaleString('vi-VN')} từ đơn · đang hiển thị ${rows.length.toLocaleString('vi-VN')} từ`;
 }
 function setupTopicManager(){
   const nav=document.querySelector('.tabs');
@@ -665,11 +673,19 @@ async function generateChineseSentence(){
     $('zeroKeyStatus').textContent=(message.includes('Failed to fetch')||message.includes('NetworkError'))?'Không kết nối được ZeroKey. Hãy kiểm tra server 127.0.0.1:8088.':'Lỗi ZeroKey: '+message;if(progress){progress.reset();progress.hidden=true}
   }finally{window.clearTimeout(timeout);btn.disabled=false;btn.textContent='ZeroKey tạo câu'}
 }
-const hanziiToolState={segmentCache:new Map(),lookupCache:new Map()};
+const hanziiToolState={segmentCache:new Map(),lookupCache:new Map(),radicalCache:new Map()};
+const radicalHoverState={target:null,rootId:'',hideTimer:0,requestId:0,overPopup:false,pinned:false};
 function injectChineseLearningStyles(){
   if($('chineseLearningStyles'))return;
   const style=document.createElement('style');style.id='chineseLearningStyles';
   style.textContent=".zerokey-card{border:1px solid #b9dcd5;background:#f7fcfb}.zerokey-row{display:grid;grid-template-columns:minmax(260px,1fr) 180px;gap:10px;margin:10px 0}.zerokey-card textarea{width:100%;min-height:150px;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:12px;font:16px/1.8 ui-sans-serif,system-ui;color:var(--ink);background:#fff}.zerokey-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.chinese-learning-reader{display:block;margin-top:12px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff;line-height:2.2}.cl-reader-line{min-height:36px;white-space:pre-wrap}.segment-run{display:inline-flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 2px;vertical-align:middle}.zh-chip,.zh-segment-char{border:1px solid #b9dcd5;background:#fff;border-radius:8px;color:var(--teal2);padding:2px 7px;cursor:pointer;font:inherit;font-weight:800;line-height:1.6}.zh-chip:hover,.zh-chip.active,.zh-segment-char:hover,.zh-segment-char.active{background:var(--mint);border-color:var(--teal);color:var(--teal2)}.zh-segment-chip{display:inline-flex;align-items:center;min-height:31px;padding:2px;border:2px solid #9fb4c4;border-radius:7px;background:#f8fbfc;cursor:pointer;box-shadow:0 1px 1px #17324412}.zh-segment-chip:hover,.zh-segment-chip.active{border-color:var(--teal);background:var(--mint)}.zh-segment-chars{display:inline-flex;gap:2px;align-items:center}.zh-segment-chip:focus-visible,.zh-chip:focus-visible,.zh-segment-char:focus-visible{outline:3px solid #f4c86b;outline-offset:2px}.hanzii-inline{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}.hanzii-inline h3{margin:0 0 4px;color:var(--teal2)}.segment-results{display:block;margin-top:12px}.hanzii-result{margin-top:14px}.hanzii-card{border:1px solid #b9dcd5;background:#f7fcfb;border-radius:14px;padding:14px;margin-top:10px}.hanzii-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.hanzii-word{font-size:28px;font-weight:900;color:var(--teal2)}.hanzii-pinyin{font-size:17px;color:var(--teal);font-weight:800}.hanzii-meta{color:var(--muted);margin-top:4px}.hanzii-meanings{margin:10px 0 0;padding-left:20px}.hanzii-examples{display:grid;gap:8px;margin-top:10px}.hanzii-example{padding:8px 10px;border-left:3px solid var(--gold);background:#fff}.hanzii-example .zh{font-weight:800}.hanzii-example .vi,.hanzii-example .py{color:var(--muted);font-size:13px}.hanzii-toolbar{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:start}.hanzii-toolbar textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;padding:11px;font:16px/1.7 ui-sans-serif,system-ui;resize:vertical}.hanzii-actions{display:flex;gap:8px;flex-wrap:wrap}@media(max-width:780px){.zerokey-row{grid-template-columns:1fr}.hanzii-toolbar{grid-template-columns:1fr}.hanzii-actions .btn{flex:1}}";
+  document.head.append(style);
+}
+function injectPopularBreakdownStyles(){
+  if($('popularBreakdownStyles'))return;
+  const style=document.createElement('style');style.id='popularBreakdownStyles';
+  style.textContent='.popular-breakdown-target{cursor:help}.popular-breakdown-popover{display:flex;align-items:center;gap:5px;flex-wrap:wrap;width:max-content;max-width:min(360px,90vw);margin-top:6px;padding:6px 8px;border:1px solid #9fcfc7;border-radius:9px;background:#f7fcfb;color:var(--teal2);font:700 12px/1.35 ui-sans-serif,system-ui;box-shadow:0 4px 14px #1732441c;z-index:5}.popular-breakdown-popover[hidden]{display:none}.popular-breakdown-popover.is-loading{color:var(--muted);font-weight:600}.popular-breakdown-label{color:var(--muted);font-weight:700}.popular-breakdown-chip{display:inline-flex;align-items:center;padding:2px 7px;border:1px solid #b9dcd5;border-radius:7px;background:#fff;color:var(--teal2);font:inherit;font-weight:900;cursor:pointer}.popular-breakdown-chip:hover{background:var(--mint);border-color:var(--teal)}.popular-breakdown-target:focus-visible{outline:2px solid #f4c86b;outline-offset:3px}.hanzii-word-link{display:inline-flex;align-items:center;flex-direction:row;min-width:max-content;white-space:nowrap;writing-mode:horizontal-tb;text-orientation:mixed;border:1px solid #b9dcd5;border-radius:8px;background:#fff;color:var(--teal2);padding:2px 7px;font:inherit;font-weight:900;line-height:1.4;cursor:pointer}.hanzii-word-link:hover,.hanzii-word-link:focus-visible{background:var(--mint);border-color:var(--teal);outline:2px solid #f4c86b;outline-offset:1px}.flashcard-word-link{border:0;background:transparent;color:inherit;padding:0;font:inherit;font-weight:inherit;letter-spacing:inherit;line-height:inherit}.universal-hanzii-panel{position:fixed;right:18px;top:78px;width:min(430px,calc(100vw - 36px));max-height:calc(100vh - 96px);overflow:auto;z-index:80;padding:12px;border:3px solid var(--ink);border-radius:14px;background:#fff;box-shadow:6px 7px 0 var(--sk-soft)}.universal-hanzii-panel[hidden]{display:none}.universal-hanzii-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px;color:var(--teal2)}.universal-hanzii-close{width:32px;height:32px;border:2px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);font-size:20px;line-height:1;cursor:pointer}.universal-hanzii-close:hover{background:var(--mint)}.universal-hanzii-result>.status{margin:4px 0}.universal-hanzii-result .hanzii-card{margin-top:8px}@media(max-width:560px){.universal-hanzii-panel{right:10px;top:64px;width:calc(100vw - 20px);max-height:calc(100vh - 76px)}}';
+  style.textContent+='.radical-breakdown-target{cursor:help}.radical-breakdown-popover{position:fixed;display:block;width:max-content;max-width:min(430px,90vw);margin:0;padding:0;border:1px solid #9fcfc7;border-radius:9px;background:#f7fcfb;color:var(--teal2);font:700 12px/1.35 ui-sans-serif,system-ui;box-shadow:0 4px 14px #17324435;z-index:90;pointer-events:auto}.radical-breakdown-popover[hidden]{display:none}.radical-breakdown-popover.is-loading{color:var(--muted);font-weight:600}.radical-hover-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:6px 8px;border-bottom:1px solid #cfe3df}.radical-hover-close{width:22px;height:22px;border:1px solid #9fcfc7;border-radius:5px;background:#fff;color:var(--teal2);font:900 16px/1 ui-sans-serif,system-ui;cursor:pointer}.radical-hover-close:hover{background:var(--mint)}.radical-hover-body{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:7px 8px}.radical-breakdown-label{color:var(--muted);font-weight:800}.radical-breakdown-row{display:inline-flex;align-items:center;gap:4px;padding:2px 4px;border:1px solid #d8e5e5;border-radius:7px;background:#fff}.radical-breakdown-character,.radical-breakdown-part{border:1px solid #b9dcd5;border-radius:6px;background:#fff;color:var(--teal2);padding:2px 6px;font:inherit;font-weight:900;line-height:1.3;cursor:pointer}.radical-breakdown-character{background:var(--mint)}.radical-breakdown-character:hover,.radical-breakdown-part:hover{border-color:var(--teal);background:#e8f6f1}.radical-breakdown-separator{color:var(--muted);font-weight:900}.radical-breakdown-empty{color:var(--muted);font-weight:600}.radical-breakdown-target:focus-visible{outline:2px solid #f4c86b;outline-offset:3px}';
   document.head.append(style);
 }
 function hanziiApiBase(){return (localStorage.getItem('phanxa_hanzii_api_base')||'http://127.0.0.1:8000').replace(/\/$/,'')}
@@ -714,8 +730,98 @@ function segmentChineseRun(run){
   }
   return request.catch(error=>{hanziiToolState.segmentCache.delete(key);throw error});
 }
+const hanziiPopularityConfig={minSearch:50,maxRank:50000,maxCandidates:32};
+function popularityNumber(value){
+  if(value===null||value===undefined||String(value).trim()==='')return null;
+  const number=Number(String(value).replace(/[\s,，]/g,''));
+  return Number.isFinite(number)?number:null;
+}
+function isHanziiPopular(searchValue,rankValue){
+  const search=popularityNumber(searchValue),rank=popularityNumber(rankValue);
+  if(search!==null&&rank!==null)return search>=hanziiPopularityConfig.minSearch&&rank<=hanziiPopularityConfig.maxRank;
+  return (search!==null&&search>=hanziiPopularityConfig.minSearch)||(rank!==null&&rank<=hanziiPopularityConfig.maxRank);
+}
+function isHanziiPopularRow(row){return Array.isArray(row)&&isHanziiPopular(row[8],row[9])}
+function cjkCharacters(value){return Array.from(String(value||'')).filter(isCjkChar)}
+async function getRadicalBreakdown(text){
+  const key=cjkCharacters(text).join('');if(!key)return {word:'',characters:[]};
+  const cached=hanziiToolState.radicalCache.get(key);if(cached)return cached;
+  const controller=new AbortController(),timeout=window.setTimeout(()=>controller.abort(),10000);
+  const request=fetchToolJson(hanziiApiBase()+'/api/radicals?term='+encodeURIComponent(key),{signal:controller.signal}).finally(()=>window.clearTimeout(timeout));
+  hanziiToolState.radicalCache.set(key,request);return request.catch(error=>{hanziiToolState.radicalCache.delete(key);throw error});
+}
+function renderRadicalPopover(popover,breakdown,rootId=''){
+  const body=popover.querySelector('.radical-hover-body')||popover;popover.classList.remove('is-loading');body.replaceChildren();
+  const characters=Array.isArray(breakdown?.characters)?breakdown.characters:[];
+  if(!characters.length){body.textContent='Chưa có dữ liệu thành phần chữ trên Hanzii.';return}
+  const label=document.createElement('span');label.className='radical-breakdown-label';label.textContent='Thành phần chữ:';body.append(label);
+  const componentButton=(value,className)=>{
+    if(rootId){const button=chineseChip(value,rootId);button.classList.add(className);return button}
+    return makeHanziiWordButton(value,className);
+  };
+  characters.forEach(item=>{
+    const row=document.createElement('span');row.className='radical-breakdown-row';
+    const character=String(item?.character||'').trim();if(!character)return;
+    const characterButton=componentButton(character,'radical-breakdown-character');row.append(characterButton);
+    const radicals=[...new Set(Array.isArray(item?.radicals)?item.radicals.map(value=>String(value||'').trim()).filter(Boolean):[])].filter(value=>value!==character).slice(0,8);
+    if(!radicals.length){const empty=document.createElement('small');empty.className='radical-breakdown-empty';empty.textContent='Không có bộ phận phụ';row.append(empty)}
+    else radicals.forEach(radical=>{const separator=document.createElement('span');separator.className='radical-breakdown-separator';separator.textContent='→';row.append(separator,componentButton(radical,'radical-breakdown-part'))});
+    body.append(row);
+  });
+}
+function ensureRadicalHoverPopover(){
+  let popover=$('radicalHoverPopover');if(popover)return popover;
+  popover=document.createElement('div');popover.id='radicalHoverPopover';popover.className='radical-breakdown-popover';popover.hidden=true;popover.setAttribute('role','tooltip');
+  const head=document.createElement('div');head.className='radical-hover-head';const title=document.createElement('strong');title.textContent='Thành phần chữ Hanzii';const close=document.createElement('button');close.type='button';close.className='radical-hover-close';close.setAttribute('aria-label','Đóng thành phần chữ');close.textContent='×';head.append(title,close);
+  const body=document.createElement('div');body.className='radical-hover-body';popover.append(head,body);
+  close.addEventListener('click',event=>{event.stopPropagation();radicalHoverState.pinned=false;radicalHoverState.overPopup=false;popover.hidden=true;radicalHoverState.target=null});
+  popover.addEventListener('mouseenter',()=>{radicalHoverState.overPopup=true;window.clearTimeout(radicalHoverState.hideTimer)});
+  popover.addEventListener('mouseleave',()=>{radicalHoverState.overPopup=false;scheduleRadicalHoverHide(radicalHoverState.target)});
+  popover.addEventListener('click',()=>{radicalHoverState.pinned=true;window.clearTimeout(radicalHoverState.hideTimer)},true);
+  document.addEventListener('pointerdown',event=>{if(!radicalHoverState.pinned||popover.hidden)return;if(!popover.contains(event.target)&&!radicalHoverState.target?.contains(event.target)){radicalHoverState.pinned=false;popover.hidden=true;radicalHoverState.target=null}});
+  document.body.append(popover);return popover;
+}
+function positionRadicalHoverPopover(target,popover){
+  if(!target||!popover||popover.hidden)return;
+  const rect=target.getBoundingClientRect();
+  popover.style.left='0px';popover.style.top='0px';
+  const size=popover.getBoundingClientRect(),gap=8;
+  if(target.closest?.('#bank')){
+    let left=rect.right+gap;
+    if(left+size.width>window.innerWidth-10)left=rect.left-size.width-gap;
+    left=Math.min(Math.max(10,left),Math.max(10,window.innerWidth-size.width-10));
+    const top=Math.min(Math.max(10,rect.top),Math.max(10,window.innerHeight-size.height-10));
+    popover.style.left=`${Math.round(left)}px`;popover.style.top=`${Math.round(top)}px`;return;
+  }
+  let left=Math.min(Math.max(10,rect.left),Math.max(10,window.innerWidth-size.width-10));
+  let top=rect.bottom+gap;
+  if(top+size.height>window.innerHeight-10)top=Math.max(10,rect.top-size.height-gap);
+  if(left+size.width>window.innerWidth-10)left=Math.max(10,window.innerWidth-size.width-10);
+  popover.style.left=`${Math.round(left)}px`;popover.style.top=`${Math.round(top)}px`;
+}
+function scheduleRadicalHoverHide(target){
+  window.clearTimeout(radicalHoverState.hideTimer);if(!target)return;
+  radicalHoverState.hideTimer=window.setTimeout(()=>{
+    if(radicalHoverState.pinned||radicalHoverState.overPopup||radicalHoverState.target!==target)return;
+    const popover=$('radicalHoverPopover');if(popover)popover.hidden=true;radicalHoverState.target=null;
+  },700);
+}
+function bindRadicalBreakdownHover(target,text,rootId=''){
+  if(!target||!text||typeof getRadicalBreakdown!=='function')return;
+  target.dataset.radicalBreakdownText=String(text);if(target.dataset.radicalBreakdownBound==='true')return;
+  target.dataset.radicalBreakdownBound='true';target.classList.add('radical-breakdown-target');target.title='Di chuột để xem thành phần chữ theo Hanzii';
+  const show=async()=>{
+    const popover=ensureRadicalHoverPopover();const body=popover.querySelector('.radical-hover-body');window.clearTimeout(radicalHoverState.hideTimer);const id=++radicalHoverState.requestId;
+    radicalHoverState.target=target;radicalHoverState.rootId=rootId;radicalHoverState.pinned=false;popover.hidden=false;popover.classList.add('is-loading');if(body)body.textContent='Đang tách thành phần chữ…';positionRadicalHoverPopover(target,popover);
+    try{const breakdown=await getRadicalBreakdown(target.dataset.radicalBreakdownText||'');if(id!==radicalHoverState.requestId||radicalHoverState.target!==target)return;renderRadicalPopover(popover,breakdown,radicalHoverState.rootId);positionRadicalHoverPopover(target,popover)}catch{if(id===radicalHoverState.requestId){popover.classList.remove('is-loading');if(body)body.textContent='Chưa tải được thành phần chữ Hanzii.';positionRadicalHoverPopover(target,popover)}}
+  };
+  target.addEventListener('mouseenter',show);target.addEventListener('mouseleave',()=>scheduleRadicalHoverHide(target));target.addEventListener('focusin',show);target.addEventListener('focusout',()=>scheduleRadicalHoverHide(target));
+}
+function chineseRadicalChip(term,rootId){
+  const holder=document.createElement('span');holder.className='radical-token-holder';holder.append(chineseChip(term,rootId));bindRadicalBreakdownHover(holder,term,rootId);return holder;
+}
 function chineseChip(term,rootId){
-  const button=document.createElement('button');button.type='button';button.className='zh-chip';button.textContent=term;button.title='Bấm để tra Hanzii: '+term;button.onclick=()=>lookupHanziiTerm(term,button,rootId);return button;
+  const button=document.createElement('button');button.type='button';button.className='zh-chip';button.textContent=term;button.title='Bấm để tra Hanzii: '+term;button.onclick=event=>{event.stopPropagation();lookupHanziiTerm(term,button,rootId)};return button;
 }
 function chineseTokenGroup(term,rootId){
   const group=document.createElement('span');group.className='zh-segment-chip';group.tabIndex=0;group.setAttribute('role','button');group.title='Bấm phần viền để tra cả cụm: '+term;
@@ -727,13 +833,14 @@ function chineseTokenGroup(term,rootId){
   return group;
 }
 function renderChineseRunFallback(holder,run,rootId){
-  for(const char of Array.from(run))holder.append(chineseChip(char,rootId));
+  for(const char of Array.from(run))holder.append(chineseRadicalChip(char,rootId));
 }
 function renderSegmentedTokens(holder,terms,rootId){
   for(const term of terms){
     if(!isLookupToken(term)){holder.append(document.createTextNode(term));continue}
     const value=String(term);
-    holder.append(Array.from(value).length>1?chineseTokenGroup(value,rootId):chineseChip(value,rootId));
+    if(Array.from(value).length>1){const group=chineseTokenGroup(value,rootId);bindRadicalBreakdownHover(group,value,rootId);holder.append(group)}
+    else holder.append(chineseRadicalChip(value,rootId));
   }
 }
 function renderChineseRun(parent,run,rootId){
@@ -787,11 +894,31 @@ function renderHanziiResultInto(root,data,term){
     root.append(card);
   });
 }
+function ensureUniversalHanziiLookup(){
+  let panel=$('universalHanziiPanel'),root=$('universalHanziiResult');
+  if(panel&&root)return {panel,root};
+  panel=document.createElement('aside');panel.id='universalHanziiPanel';panel.className='universal-hanzii-panel';panel.hidden=true;
+  panel.innerHTML='<div class="universal-hanzii-heading"><strong>Tra Hanzii</strong><button type="button" class="universal-hanzii-close" aria-label="Đóng tra Hanzii">×</button></div><div id="universalHanziiResult" class="universal-hanzii-result"></div>';
+  document.body.append(panel);root=panel.querySelector('#universalHanziiResult');
+  const hint=document.createElement('p');hint.className='status';hint.textContent='Bấm một từ ở bất kỳ mục nào để xem Hanzii.';root.append(hint);
+  panel.querySelector('.universal-hanzii-close').addEventListener('click',()=>{panel.hidden=true});
+  return {panel,root};
+}
+function lookupUniversalHanziiTerm(term,button){
+  const value=String(term||'').trim();if(!value)return;
+  const {panel,root}=ensureUniversalHanziiLookup();panel.hidden=false;
+  lookupHanziiTerm(value,button,root.id);
+}
+function makeHanziiWordButton(term,className='hanzii-word-link'){
+  const button=document.createElement('button');button.type='button';button.className=className;button.textContent=term;button.title='Bấm để tra Hanzii: '+term;
+  button.addEventListener('click',event=>{event.stopPropagation();lookupUniversalHanziiTerm(term,button)});
+  return button;
+}
 function setupHanziiInline(){
   const panel=$('zeroKeyPanel'),sentence=$('sentenceResult');
   if(!panel||!sentence||$('inlineSegmentation'))return;
   const mount=document.createElement('div');mount.id='inlineSegmentation';mount.className='hanzii-inline';
-  mount.innerHTML='<h3>Tách từ và tra Hanzii</h3><p class="tip">Hiển thị từng chữ ngay lập tức, sau đó tách nền theo cơ chế Chinese Learning. Bấm phần viền để tra cả cụm; bấm từng chữ để tra riêng chữ đó.</p><p id="inlineSegmentStatus" class="status" aria-live="polite"></p><div id="inlineSegmentResults" class="segment-results chinese-learning-reader"></div><div id="inlineHanziiResult" class="hanzii-result"></div>';
+  mount.innerHTML='<h3>Tách từ và tra Hanzii</h3><p class="tip">Hiển thị từng chữ ngay lập tức, sau đó tách nền theo cơ chế Chinese Learning. Hover vào chữ/cụm để xem thành phần chữ Hanzii; bấm phần viền để tra cả cụm hoặc bấm từng bộ phận để tra riêng.</p><p id="inlineSegmentStatus" class="status" aria-live="polite"></p><div id="inlineSegmentResults" class="segment-results chinese-learning-reader"></div><div id="inlineHanziiResult" class="hanzii-result"></div>';
   const inlineHeading=mount.querySelector('h3'),inlineTip=mount.querySelector('.tip'),inlineStatus=mount.querySelector('#inlineSegmentStatus'),inlineResults=mount.querySelector('#inlineSegmentResults'),inlineDictionary=mount.querySelector('#inlineHanziiResult');
   const inlineGrid=document.createElement('div');inlineGrid.className='hanzii-inline-grid';
   const inlineMain=document.createElement('div');inlineMain.className='hanzii-inline-main';
@@ -804,7 +931,7 @@ function setupHanziiTools(){
   injectChineseLearningStyles();
   const tab=document.createElement('button');tab.id='hanziiTab';tab.className='tab';tab.dataset.view='hanzii';tab.textContent='Tách từ & Hanzii';nav.append(tab);
   const view=document.createElement('section');view.id='hanzii';view.className='view hidden';
-  view.innerHTML='<div class="panel hanzii-panel"><h2>Tách câu, tách từ và tra Hanzii</h2><p class="tip">Dán câu tiếng Trung. Chữ Hán sẽ hiện thành nút ngay; khi HanLP tách xong, cụm nhiều chữ có thể bấm cả cụm hoặc bấm từng chữ. Tra cứu lấy từ Hanzii.</p><div class="hanzii-toolbar"><textarea id="segmentInput" placeholder="Ví dụ: 今天我和同事一起检查设备，下午再开会。"></textarea><div class="hanzii-actions"><button id="segmentBtn" class="btn">Tách câu & tách từ</button><button id="clearSegmentBtn" class="btn secondary">Xóa</button></div></div><p id="segmentStatus" class="status" aria-live="polite"></p><div id="segmentResults" class="segment-results chinese-learning-reader"></div><div id="hanziiResult" class="hanzii-result"></div></div>';
+  view.innerHTML='<div class="panel hanzii-panel"><h2>Tách câu, tách từ và tra Hanzii</h2><p class="tip">Dán câu tiếng Trung. Chữ Hán sẽ hiện thành nút ngay; hover vào chữ/cụm để xem thành phần chữ Hanzii, bấm để tra cả cụm hoặc từng bộ phận.</p><div class="hanzii-toolbar"><textarea id="segmentInput" placeholder="Ví dụ: 今天我和同事一起检查设备，下午再开会。"></textarea><div class="hanzii-actions"><button id="segmentBtn" class="btn">Tách câu & tách từ</button><button id="clearSegmentBtn" class="btn secondary">Xóa</button></div></div><p id="segmentStatus" class="status" aria-live="polite"></p><div id="segmentResults" class="segment-results chinese-learning-reader"></div><div id="hanziiResult" class="hanzii-result"></div></div>';
   const standalonePanel=view.querySelector('.hanzii-panel'),standaloneToolbar=view.querySelector('.hanzii-toolbar'),standaloneStatus=view.querySelector('#segmentStatus'),standaloneResults=view.querySelector('#segmentResults'),standaloneDictionary=view.querySelector('#hanziiResult');
   const standaloneGrid=document.createElement('div');standaloneGrid.className='hanzii-inline-grid';
   const standaloneMain=document.createElement('div');standaloneMain.className='hanzii-inline-main';
@@ -829,12 +956,13 @@ injectChineseLearningStyles();
 setupZeroKeyGenerator();
 setupHanziiInline();
 setupHanziiTools();
+injectPopularBreakdownStyles();
 </script>
 <script>
 (() => {
   const $id = id => document.getElementById(id);
 
-  const speechState = { voices: [], rate: localStorage.getItem('phanxa_speech_rate') || '1', statusTimer: 0 };
+  const speechState = { voices: [], rate: localStorage.getItem('phanxa_speech_rate') || '1', statusTimer: 0, queueId: 0 };
   const speechChineseChars = /[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/;
   const speechFemaleVoice = /female|woman|xiaoxiao|xiaoyi|xiaohan|xiaomeng|xiaomo|xiaorui|xiaoshuang|yaoyao|huihui|yating|meijia|tingting|lili|sin-ji|zhiyu|shanshan|晓晓|瑶瑶/i;
   const speechVietnameseFemaleVoice = /female|woman|hoaimy|hoài mỹ|linh|my|ngoc|ngọc/i;
@@ -904,8 +1032,59 @@ setupHanziiTools();
     if (voice) { utterance.voice = voice; utterance.lang = voice.lang || (language === 'vi' ? 'vi-VN' : 'zh-CN'); } else utterance.lang = language === 'vi' ? 'vi-VN' : 'zh-CN';
     utterance.rate = speechRate();
     utterance.pitch = 1;
+    speechState.queueId += 1;
     window.speechSynthesis.cancel();
     window.speechSynthesis.speak(utterance);
+    if (language !== 'vi') updateSpeechVoiceLabel();
+    return true;
+  }
+
+  function splitSpeechSentences(value, language = 'zh') {
+    const text = speechTextForLanguage(value, language);
+    if (!text) return [];
+    const sentences = [];
+    let current = '';
+    for (const char of text) {
+      current += char;
+      if (/[。.!?！？]/.test(char)) {
+        if (current.trim()) sentences.push(current.trim());
+        current = '';
+      }
+    }
+    if (current.trim()) sentences.push(current.trim());
+    return sentences;
+  }
+
+  function speakSpeechPassage(value, language = 'zh') {
+    const sentences = splitSpeechSentences(value, language);
+    if (!sentences.length) {
+      setSpeechStatus(language === 'vi' ? 'Chưa có nội dung tiếng Việt để đọc.' : 'Chưa có nội dung tiếng Trung để đọc.');
+      return false;
+    }
+    if (!window.speechSynthesis || typeof window.SpeechSynthesisUtterance !== 'function') {
+      setSpeechStatus('Trình duyệt này không hỗ trợ phát âm.');
+      return false;
+    }
+    const queueId = ++speechState.queueId;
+    const voice = preferredSpeechVoice(language);
+    let index = 0;
+    window.speechSynthesis.cancel();
+    const speakNext = () => {
+      if (queueId !== speechState.queueId) return;
+      if (index >= sentences.length) {
+        setSpeechStatus(`Đã đọc ${sentences.length} câu.`);
+        return;
+      }
+      const utterance = new SpeechSynthesisUtterance(sentences[index++]);
+      if (voice) { utterance.voice = voice; utterance.lang = voice.lang || (language === 'vi' ? 'vi-VN' : 'zh-CN'); } else utterance.lang = language === 'vi' ? 'vi-VN' : 'zh-CN';
+      utterance.rate = speechRate();
+      utterance.pitch = 1;
+      utterance.onend = () => { if (queueId === speechState.queueId) window.setTimeout(speakNext, 120); };
+      utterance.onerror = () => { if (queueId === speechState.queueId) setSpeechStatus('Không đọc được đoạn văn.'); };
+      window.speechSynthesis.speak(utterance);
+    };
+    setSpeechStatus(`Đang đọc ${sentences.length} câu...`);
+    speakNext();
     if (language !== 'vi') updateSpeechVoiceLabel();
     return true;
   }
@@ -949,7 +1128,7 @@ setupHanziiTools();
       rate.addEventListener('change', () => { speechState.rate = rate.value; localStorage.setItem('phanxa_speech_rate', rate.value); });
     }
     $id('speakSentenceBtn')?.addEventListener('click', () => speakChineseText(speechSentenceText()));
-    $id('speakPassageBtn')?.addEventListener('click', () => speakChineseText(sentence.value));
+    $id('speakPassageBtn')?.addEventListener('click', () => speakSpeechPassage(sentence.value, 'zh'));
     if (window.speechSynthesis?.addEventListener) window.speechSynthesis.addEventListener('voiceschanged', updateSpeechVoiceLabel);
     updateSpeechVoiceLabel();
     updateSpeechControls();
@@ -1067,6 +1246,347 @@ setupHanziiTools();
     showView(entries[selectedIndex]?.view || 'draw');
   }
 
+  const flashcardStorageKey = 'phanxa_flashcard_srs_v1';
+  const flashcardState = { progress: {} };
+  try {
+    const saved = JSON.parse(localStorage.getItem(flashcardStorageKey) || '{}');
+    if (saved && saved.progress && typeof saved.progress === 'object') flashcardState.progress = saved.progress;
+  } catch {}
+  let flashcardDeck = [];
+  let flashcardIndex = 0;
+  let flashcardRevealed = false;
+  const flashcardSwipe = { pointerId: null, startX: 0, startY: 0, dx: 0, horizontal: false, dragged: false };
+  let flashcardSwipeBusy = false;
+  let flashcardSuppressClick = false;
+
+  function resetFlashcardSwipe(card = $id('flashcardCard')) {
+    if (card) {
+      card.style.transform = '';
+      card.style.opacity = '';
+      card.removeAttribute('data-swipe');
+      card.classList.remove('is-dragging', 'is-swipe-good', 'is-swipe-again');
+    }
+    flashcardSwipe.pointerId = null;
+    flashcardSwipe.startX = 0;
+    flashcardSwipe.startY = 0;
+    flashcardSwipe.dx = 0;
+    flashcardSwipe.horizontal = false;
+    flashcardSwipe.dragged = false;
+  }
+
+  function suppressFlashcardClick() {
+    flashcardSuppressClick = true;
+    window.setTimeout(() => { flashcardSuppressClick = false; }, 500);
+  }
+
+  function saveFlashcardState() {
+    localStorage.setItem(flashcardStorageKey, JSON.stringify({ version: 1, progress: flashcardState.progress }));
+  }
+
+  function flashcardRows() {
+    if (typeof coreBankWords !== 'undefined' && Array.isArray(coreBankWords) && coreBankWords.length) return coreBankWords;
+    return typeof data !== 'undefined' && Array.isArray(data) ? data : [];
+  }
+
+  function flashcardTopic(row) {
+    return typeof topicNameForRow === 'function' ? topicNameForRow(row) : String(row[0] || '');
+  }
+
+  function flashcardWithinHsk(row) {
+    if (typeof levelAllowed === 'function') return levelAllowed(row, 4);
+    const level = typeof levelValue === 'function' ? levelValue(row[4]) : Number(String(row[4] || '').match(/\d+/)?.[0] || 0);
+    const min = Number($id('hskMin')?.value || 1);
+    const max = Number($id('hskMax')?.value || 9);
+    return level >= min && level <= max;
+  }
+
+  function flashcardRecord(row) {
+    return flashcardState.progress[String(row?.[1] || '')] || null;
+  }
+
+  function shuffleFlashcards(rows) {
+    const result = rows.slice();
+    for (let i = result.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [result[i], result[j]] = [result[j], result[i]];
+    }
+    return result;
+  }
+
+  function flashcardFilteredRows(includeMode = true) {
+    const topic = $id('flashcardTopic')?.value || allLabel;
+    const mode = $id('flashcardMode')?.value || 'due';
+    const now = Date.now();
+    return flashcardRows().filter(row => {
+      if (!row || !String(row[1] || '').trim()) return false;
+      if (topic !== allLabel && flashcardTopic(row) !== topic) return false;
+      if (!flashcardWithinHsk(row)) return false;
+      if (!includeMode || mode === 'all') return true;
+      const record = flashcardRecord(row);
+      const isNew = !record || !Number(record.reviews || 0);
+      if (mode === 'new') return isNew;
+      return isNew || Number(record.dueAt || 0) <= now;
+    });
+  }
+
+  function updateFlashcardTopics() {
+    const select = $id('flashcardTopic');
+    if (!select) return;
+    const previous = select.value || allLabel;
+    const values = [allLabel, ...new Set(flashcardRows().map(flashcardTopic).filter(Boolean))];
+    select.replaceChildren(...values.map(value => new Option(value, value)));
+    select.value = values.includes(previous) ? previous : allLabel;
+  }
+
+  function updateFlashcardStats() {
+    const badge = $id('flashcardStats');
+    if (!badge) return;
+    const rows = flashcardFilteredRows(false);
+    const now = Date.now();
+    const due = rows.filter(row => {
+      const record = flashcardRecord(row);
+      return !record || !Number(record.reviews || 0) || Number(record.dueAt || 0) <= now;
+    }).length;
+    const studied = rows.filter(row => Number(flashcardRecord(row)?.reviews || 0) > 0).length;
+    badge.textContent = `${rows.length.toLocaleString('vi-VN')} thẻ · ${due.toLocaleString('vi-VN')} đến hạn · ${studied.toLocaleString('vi-VN')} đã học`;
+  }
+
+  function renderFlashcardCard() {
+    const row = flashcardDeck[flashcardIndex];
+    const card = $id('flashcardCard');
+    const hanzi = $id('flashcardHanzi');
+    const pinyin = $id('flashcardPinyin');
+    const meaning = $id('flashcardMeaning');
+    const meta = $id('flashcardMeta');
+    const back = $id('flashcardBack');
+    const prompt = $id('flashcardPrompt');
+    const flip = $id('flashcardFlip');
+    const listen = $id('flashcardListen');
+    const next = $id('flashcardNext');
+    const grades = $id('flashcardGrades');
+    const progress = $id('flashcardProgress');
+    if (!card || !hanzi || !back || !prompt || !flip || !listen || !grades) return;
+    resetFlashcardSwipe(card);
+    if (!row) {
+      hanzi.textContent = 'Hết thẻ';
+      pinyin.textContent = '';
+      meaning.textContent = '';
+      meta.textContent = '';
+      prompt.textContent = flashcardRows().length ? 'Đổi bộ lọc hoặc bấm Bắt đầu lại.' : 'Kho từ chưa có dữ liệu.';
+      back.hidden = true;
+      grades.hidden = true;
+      flip.disabled = true;
+      listen.disabled = true;
+      if (next) next.disabled = true;
+      card.setAttribute('aria-disabled', 'true');
+      if (progress) progress.textContent = '0/0';
+      return;
+    }
+    const record = flashcardRecord(row);
+    hanzi.replaceChildren(makeHanziiWordButton(row[1] || '—', 'hanzii-word-link flashcard-word-link'));
+    pinyin.textContent = row[2] || '';
+    meaning.textContent = row[3] || 'Chưa có nghĩa tiếng Việt.';
+    meta.textContent = [flashcardTopic(row), record ? `Lần ${record.reviews || 0}` : 'Mới'].filter(Boolean).join(' · ');
+    back.hidden = !flashcardRevealed;
+    grades.hidden = !flashcardRevealed;
+    prompt.textContent = flashcardRevealed ? 'Đáp án · kéo phải: Tốt · kéo trái: Học lại' : 'Chạm để lộ đáp án · hoặc bấm “Từ mới” để bỏ qua';
+    flip.textContent = flashcardRevealed ? 'Ẩn đáp án' : 'Lật thẻ';
+    flip.disabled = false;
+    listen.disabled = false;
+    if (next) next.disabled = false;
+    card.removeAttribute('aria-disabled');
+    card.setAttribute('aria-label', `Flashcard ${row[1]}`);
+    bindRadicalBreakdownHover(hanzi, row[1]);
+    if (progress) progress.textContent = `${flashcardIndex + 1}/${flashcardDeck.length}`;
+  }
+
+  function startFlashcardSession() {
+    updateFlashcardTopics();
+    flashcardDeck = shuffleFlashcards(flashcardFilteredRows(true));
+    flashcardIndex = 0;
+    flashcardRevealed = false;
+    renderFlashcardCard();
+    updateFlashcardStats();
+    const status = $id('flashcardStatus');
+    if (status) status.textContent = flashcardDeck.length ? `Đã nạp ${flashcardDeck.length.toLocaleString('vi-VN')} thẻ.` : 'Không có thẻ phù hợp với bộ lọc.';
+  }
+
+  function toggleFlashcard() {
+    if (flashcardSwipeBusy) return;
+    const row = flashcardDeck[flashcardIndex];
+    if (!row) return;
+    const revealing = !flashcardRevealed;
+    flashcardRevealed = !flashcardRevealed;
+    renderFlashcardCard();
+    if (revealing && typeof speakChineseText === 'function') window.setTimeout(() => {
+      if (flashcardDeck[flashcardIndex] === row && flashcardRevealed) speakChineseText(row[1]);
+    }, 0);
+  }
+
+  function nextFlashcardWithoutAnswer() {
+    if (!flashcardDeck[flashcardIndex] || flashcardSwipeBusy) return;
+    flashcardIndex += 1;
+    if (flashcardIndex >= flashcardDeck.length) {
+      flashcardDeck = shuffleFlashcards(flashcardFilteredRows(true));
+      flashcardIndex = 0;
+    }
+    flashcardRevealed = false;
+    renderFlashcardCard();
+    updateFlashcardStats();
+    const status = $id('flashcardStatus');
+    if (status) status.textContent = 'Đã bỏ qua, chuyển sang từ mới. Chưa ghi nhận đánh giá.';
+  }
+
+  function gradeFlashcard(grade) {
+    const row = flashcardDeck[flashcardIndex];
+    if (!row || !flashcardRevealed || flashcardSwipeBusy) return;
+    const previous = flashcardRecord(row) || {};
+    const reviews = Number(previous.reviews || 0) + 1;
+    const previousInterval = Number(previous.intervalDays || 0);
+    let intervalDays;
+    if (grade === 'again') intervalDays = 5 / (24 * 60);
+    else if (grade === 'hard') intervalDays = previousInterval ? Math.max(1, previousInterval * 1.35) : 1;
+    else if (grade === 'easy') intervalDays = previousInterval ? Math.max(4, previousInterval * 3.5) : 4;
+    else intervalDays = previousInterval ? Math.max(3, previousInterval * 2.2) : 3;
+    flashcardState.progress[row[1]] = { reviews, intervalDays, dueAt: Date.now() + intervalDays * 86400000, lastGrade: grade, lastReviewed: Date.now() };
+    saveFlashcardState();
+    flashcardIndex += 1;
+    if (flashcardIndex >= flashcardDeck.length) {
+      flashcardDeck = shuffleFlashcards(flashcardFilteredRows(true));
+      flashcardIndex = 0;
+    }
+    flashcardRevealed = false;
+    renderFlashcardCard();
+    updateFlashcardStats();
+    const status = $id('flashcardStatus');
+    if (status) status.textContent = grade === 'again' ? 'Đã ghi lại: cần ôn lại sau 5 phút.' : 'Đã lưu kết quả và chuyển sang thẻ tiếp theo.';
+  }
+
+  function commitFlashcardSwipe(direction) {
+    const card = $id('flashcardCard');
+    if (!card || !flashcardDeck[flashcardIndex] || flashcardSwipeBusy) return;
+    if (!flashcardRevealed) {
+      resetFlashcardSwipe(card);
+      nextFlashcardWithoutAnswer();
+      return;
+    }
+    const isGood = direction === 'good';
+    flashcardSwipeBusy = true;
+    card.dataset.swipe = isGood ? 'good' : 'again';
+    card.classList.add(isGood ? 'is-swipe-good' : 'is-swipe-again');
+    card.style.transform = `translateX(${isGood ? 120 : -120}%) rotate(${isGood ? 9 : -9}deg)`;
+    card.style.opacity = '0';
+    window.setTimeout(() => {
+      resetFlashcardSwipe(card);
+      flashcardSwipeBusy = false;
+      gradeFlashcard(isGood ? 'good' : 'again');
+    }, 180);
+  }
+
+  function setupFlashcardSwipe(card) {
+    if (!card || card.dataset.swipeBound === 'true') return;
+    card.dataset.swipeBound = 'true';
+    const release = event => {
+      try { card.releasePointerCapture(event.pointerId); } catch {}
+    };
+    card.addEventListener('pointerdown', event => {
+      if (flashcardSwipeBusy || !flashcardDeck[flashcardIndex] || (event.pointerType === 'mouse' && event.button !== 0)) return;
+      flashcardSwipe.pointerId = event.pointerId;
+      flashcardSwipe.startX = event.clientX;
+      flashcardSwipe.startY = event.clientY;
+      flashcardSwipe.dx = 0;
+      flashcardSwipe.horizontal = false;
+      flashcardSwipe.dragged = false;
+      try { card.setPointerCapture(event.pointerId); } catch {}
+    });
+    card.addEventListener('pointermove', event => {
+      if (event.pointerId !== flashcardSwipe.pointerId) return;
+      const dx = event.clientX - flashcardSwipe.startX;
+      const dy = event.clientY - flashcardSwipe.startY;
+      if (!flashcardSwipe.horizontal) {
+        if (Math.max(Math.abs(dx), Math.abs(dy)) < 8) return;
+        if (Math.abs(dy) > Math.abs(dx)) {
+          release(event);
+          resetFlashcardSwipe(card);
+          return;
+        }
+        flashcardSwipe.horizontal = true;
+      }
+      flashcardSwipe.dx = dx;
+      flashcardSwipe.dragged = Math.abs(dx) >= 12;
+      event.preventDefault();
+      card.classList.add('is-dragging');
+      card.dataset.swipe = dx >= 0 ? 'good' : 'again';
+      card.style.transform = `translateX(${dx}px) rotate(${Math.max(-12, Math.min(12, dx / 18))}deg)`;
+      card.style.opacity = String(Math.max(.55, 1 - Math.abs(dx) / 600));
+    }, { passive: false });
+    const finish = event => {
+      if (event.pointerId !== flashcardSwipe.pointerId) return;
+      const dx = flashcardSwipe.dx;
+      const horizontal = flashcardSwipe.horizontal;
+      const dragged = flashcardSwipe.dragged;
+      release(event);
+      if (!horizontal) {
+        resetFlashcardSwipe(card);
+        return;
+      }
+      if (dragged) suppressFlashcardClick();
+      if (Math.abs(dx) < Math.max(80, card.clientWidth * .22)) {
+        resetFlashcardSwipe(card);
+        return;
+      }
+      commitFlashcardSwipe(dx > 0 ? 'good' : 'again');
+    };
+    card.addEventListener('pointerup', finish);
+    card.addEventListener('pointercancel', event => {
+      if (event.pointerId === flashcardSwipe.pointerId) {
+        release(event);
+        resetFlashcardSwipe(card);
+      }
+    });
+  }
+
+  function setupFlashcardView() {
+    const nav = document.querySelector('.tabs');
+    const app = document.querySelector('main.app');
+    if (!nav || !app || $id('flashcard')) return;
+    const tab = document.createElement('button');
+    tab.className = 'tab';
+    tab.dataset.view = 'flashcard';
+    tab.textContent = 'Flashcard';
+    nav.append(tab);
+    const view = document.createElement('section');
+    view.id = 'flashcard';
+    view.className = 'view hidden';
+    view.innerHTML = `<div class="panel flashcard-panel"><div class="panel-heading"><div><div class="sync-kicker">ÔN TẬP CÓ LẶP LẠI</div><h2>Flashcard Hanzii</h2></div><span id="flashcardStats" class="sync-badge">0 thẻ</span></div><div class="flashcard-toolbar"><div class="field"><label for="flashcardTopic">Chủ đề</label><select id="flashcardTopic"></select></div><div class="field"><label for="flashcardHsk">HSK</label><select id="flashcardHsk"><option value="all">Tất cả HSK</option><option value="1">HSK 1</option><option value="2">HSK 2</option><option value="3">HSK 3</option><option value="4">HSK 4</option><option value="5">HSK 5</option><option value="6">HSK 6</option><option value="7">HSK 7–9</option></select></div><div class="field"><label for="flashcardMode">Phạm vi</label><select id="flashcardMode"><option value="due">Đến hạn + mới</option><option value="new">Chỉ từ mới</option><option value="all">Tất cả thẻ</option></select></div><button id="flashcardStart" class="btn">Bắt đầu</button></div><div class="flashcard-status-row"><p id="flashcardStatus" class="status" aria-live="polite"></p><p id="flashcardProgress" class="status">0/0</p></div><div class="flashcard-stage"><div id="flashcardCard" class="flashcard-card" role="button" tabindex="0" aria-label="Flashcard"><span class="flashcard-kicker">Chữ Hán</span><strong id="flashcardHanzi" class="flashcard-hanzi">—</strong><span id="flashcardPrompt" class="flashcard-prompt">Nhấn Bắt đầu để nạp thẻ</span><div id="flashcardBack" class="flashcard-back" hidden><span id="flashcardPinyin" class="flashcard-pinyin"></span><span id="flashcardMeaning" class="flashcard-meaning"></span><span id="flashcardMeta" class="flashcard-meta"></span></div></div></div><div class="flashcard-actions"><button id="flashcardFlip" class="btn">Lật thẻ</button><button id="flashcardNext" class="btn secondary">Từ mới</button><button id="flashcardListen" class="btn secondary">Nghe</button></div><div id="flashcardGrades" class="flashcard-grades" hidden><button class="btn flashcard-grade-again" data-grade="again">Lại</button><button class="btn flashcard-grade-hard" data-grade="hard">Khó</button><button class="btn flashcard-grade-good" data-grade="good">Tốt</button><button class="btn flashcard-grade-easy" data-grade="easy">Dễ</button></div></div>`;
+    app.append(view);
+    $id('flashcardHsk')?.closest('.field')?.remove();
+    updateFlashcardTopics();
+    $id('flashcardStart').onclick = startFlashcardSession;
+    $id('flashcardFlip').onclick = toggleFlashcard;
+    $id('flashcardNext').onclick = nextFlashcardWithoutAnswer;
+    $id('flashcardListen').onclick = () => { const row = flashcardDeck[flashcardIndex]; if (row && typeof speakChineseText === 'function') speakChineseText(row[1]); };
+    $id('flashcardGrades').querySelectorAll('[data-grade]').forEach(button => { button.onclick = () => gradeFlashcard(button.dataset.grade); });
+    const flashcardCard = $id('flashcardCard');
+    setupFlashcardSwipe(flashcardCard);
+    flashcardCard.addEventListener('click', () => {
+      if (flashcardSuppressClick) { flashcardSuppressClick = false; return; }
+      toggleFlashcard();
+    });
+    flashcardCard.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); toggleFlashcard(); } });
+    ['flashcardTopic', 'flashcardMode'].forEach(id => $id(id)?.addEventListener('change', startFlashcardSession));
+    ['hskMin', 'hskMax'].forEach(id => $id(id)?.addEventListener('change', startFlashcardSession));
+    document.addEventListener('keydown', event => {
+      if ($id('flashcard')?.classList.contains('hidden') || /INPUT|SELECT|TEXTAREA/.test(event.target?.tagName || '')) return;
+      if (event.key === ' ') { event.preventDefault(); toggleFlashcard(); }
+      if (event.key === '1') gradeFlashcard('again');
+      if (event.key === '2') gradeFlashcard('hard');
+      if (event.key === '3') gradeFlashcard('good');
+      if (event.key === '4') gradeFlashcard('easy');
+    });
+    startFlashcardSession();
+  }
+
   const syncTopicName = 'Hanzii Sync';
   const syncCategoryId = 623201;
   const syncDefaultEmail = 'lehoangthai246@gmail.com';
@@ -1135,24 +1655,30 @@ setupHanziiTools();
   }
 
   function replaceCompoundBank(rows) {
-    const incoming = (Array.isArray(rows) ? rows : []).map(normalizeSyncRow).filter(Boolean);
+    const incoming = (Array.isArray(rows) ? rows : []).map(normalizeSyncRow).filter(row => row && isHanziiPopularRow(row));
     const unique = new Map();
     incoming.forEach(row => unique.set(row[1], row));
     compoundRows = [...unique.values()];
     const singleWords = syncRows
       .map(normalizeSyncRow)
-      .filter(row => row && /^[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]$/.test(row[1]));
+      .filter(row => row && /^[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]$/.test(row[1]) && isHanziiPopularRow(row));
+    const vocabularyRows = [...compoundRows, ...singleWords];
     const drawRows = new Map();
-    [...compoundRows, ...singleWords].forEach(row => drawRows.set(row[1], row));
+    [...compoundRows, ...syncRows.map(normalizeSyncRow).filter(Boolean)].forEach(row => drawRows.set(row[1], row));
     data.splice(0, data.length, ...drawRows.values());
     try {
-      if (typeof coreBankWords !== 'undefined') coreBankWords.splice(0, coreBankWords.length, ...compoundRows);
+      if (typeof coreBankWords !== 'undefined') coreBankWords.splice(0, coreBankWords.length, ...vocabularyRows);
     } catch {}
     if ($id('total')) $id('total').textContent = `${data.length.toLocaleString('vi-VN')} từ`;
     ensureSyncTopicOptions();
     try { refreshPool(); } catch {}
     try { refreshPracticeSet(); } catch {}
     try { renderBank(); } catch {}
+    try {
+      updateFlashcardTopics();
+      updateFlashcardStats();
+      if (!flashcardDeck.length && flashcardRows().length) startFlashcardSession();
+    } catch {}
     return compoundRows.length;
   }
 
@@ -1213,8 +1739,7 @@ setupHanziiTools();
     rows.slice(0, 18).forEach(row => {
       const item = document.createElement('div');
       item.className = 'sync-cache-item';
-      const word = document.createElement('b');
-      word.textContent = row[1];
+      const word = makeHanziiWordButton(row[1], 'hanzii-word-link sync-cache-word');
       const detail = document.createElement('span');
       detail.textContent = [row[2], row[4], row[5], row[0]].filter(Boolean).join(' · ');
       item.append(word, detail);
@@ -1429,9 +1954,7 @@ setupHanziiTools();
       item.className = 'sync-dict-item';
       const head = document.createElement('div');
       head.className = 'sync-dict-head';
-      const title = document.createElement('span');
-      title.className = 'sync-dict-word';
-      title.textContent = word.word || '';
+      const title = makeHanziiWordButton(word.word || '', 'hanzii-word-link sync-dict-word');
       const pinyin = document.createElement('span');
       pinyin.className = 'sync-dict-pinyin';
       pinyin.textContent = word.pinyin || '';
@@ -1707,6 +2230,7 @@ setupHanziiTools();
   }
 
   function initSakugaLayout() {
+    setupFlashcardView();
     setupToolsView();
     setupBankColumnSwitches();
     prioritizeChallenge();

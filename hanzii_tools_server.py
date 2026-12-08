@@ -32,6 +32,7 @@ HANZII_LOGIN_URL = "https://api.hanzii.net/api/account/login"
 HANZII_CATEGORY_URL = "https://api.hanzii.net/api/category/"
 HANZII_NOTEBOOK_CREATE_URL = "https://api.hanzii.net/api/notebooks/create"
 HANZII_TOPICS_URL = "https://hanzii.net/db/topics/vi.json"
+HANZII_RADICAL_DICT_URL = "https://hanzii.net/db/radicalDict.json"
 SYNC_CATEGORY_ID = 623201
 COMPOUND_MIN_SEARCH_POPULARITY = 50
 COMPOUND_MAX_RANK = 50000
@@ -50,6 +51,8 @@ def _resolve_sync_dir() -> Path:
 
 SYNC_DIR = _resolve_sync_dir()
 TOPIC_LABELS: dict[str, str] = {}
+RADICAL_BY_KANJI: dict[str, list[str]] | None = None
+RADICAL_CACHE_LOCK = asyncio.Lock()
 HANZII_KEY = r"kbJUUv4Hm2v9c+bwo5n<z5sdWinAdbYoxrMeZyechU$a<%/\VKN-cA3<9L>>hsDjW2gz7zfDV~/eMjahDwN?Ak=gca>Wg9=5ZHRN"
 HANZII_AES_KEY = hashlib.sha256(HANZII_KEY.encode("utf-8")).digest()
 SENTENCE_RE = re.compile(r"(?<=[\u3002\uff01\uff1f!?;\uff1b])")
@@ -67,6 +70,52 @@ def _values(value: Any) -> list[Any]:
 
 def _text(value: Any) -> str:
     return str(value or "").strip()
+
+
+def _is_cjk_character(value: str) -> bool:
+    code = ord(value) if value else 0
+    return 0x3400 <= code <= 0x4DBF or 0x4E00 <= code <= 0x9FFF or 0xF900 <= code <= 0xFAFF
+
+
+def _cjk_characters(value: Any) -> list[str]:
+    return [character for character in _text(value) if _is_cjk_character(character)]
+
+
+async def _hanzii_radical_breakdown(term: str) -> dict[str, Any]:
+    global RADICAL_BY_KANJI
+    normalized = "".join(_cjk_characters(term))
+    if not normalized:
+        return {"word": "", "characters": []}
+
+    if RADICAL_BY_KANJI is None:
+        async with RADICAL_CACHE_LOCK:
+            if RADICAL_BY_KANJI is None:
+                async with httpx.AsyncClient(
+                    timeout=20,
+                    headers=_hanzii_common_headers(),
+                    trust_env=False,
+                ) as client:
+                    response = await client.get(HANZII_RADICAL_DICT_URL)
+                    response.raise_for_status()
+                    payload = response.json()
+                raw = payload.get("byKanji") if isinstance(payload, dict) else {}
+                if not isinstance(raw, dict):
+                    raise HTTPException(status_code=502, detail="Hanzii không trả về dữ liệu bộ phận chữ.")
+                RADICAL_BY_KANJI = {
+                    str(character): [
+                        _text(component)
+                        for component in components
+                        if _text(component)
+                    ]
+                    for character, components in raw.items()
+                    if isinstance(components, list)
+                }
+
+    characters = []
+    for character in normalized:
+        parts = (RADICAL_BY_KANJI or {}).get(character) or [character]
+        characters.append({"character": character, "radicals": list(dict.fromkeys(parts))})
+    return {"word": normalized, "characters": characters}
 
 
 def _first(obj: dict[str, Any], *names: str) -> Any:
@@ -820,7 +869,14 @@ async def _enrich_sync_metadata(
     pending = [
         word
         for word in words
-        if force or metadata.get(_word_key(word), {}).get("status") != "ok"
+        if (
+            force
+            or metadata.get(_word_key(word), {}).get("status") != "ok"
+            or (
+                _popularity_search(metadata.get(_word_key(word), {}).get("popularity")) is None
+                and _popularity_rank(metadata.get(_word_key(word), {}).get("rank")) is None
+            )
+        )
     ]
     if not pending:
         return metadata
@@ -1355,6 +1411,11 @@ async def hanzii_search(term: str = Query(default="")) -> dict[str, Any]:
     if not keyword:
         return {"found": False, "query": "", "results": []}
     return await _hanzii_search(keyword)
+
+
+@app.get("/api/radicals")
+async def radicals(term: str = Query(default="")) -> dict[str, Any]:
+    return await _hanzii_radical_breakdown(term)
 
 
 @app.get("/api/dictionary")

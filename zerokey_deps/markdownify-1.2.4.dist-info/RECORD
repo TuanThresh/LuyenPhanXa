@@ -1,4 +1,4 @@
-../../bin/markdownify.exe,sha256=sWWnSdx2iiXp2BnF-CoV3KFZGzvKbV7QLIOP32Ru7TI,108319
+../../bin/markdownify.exe,sha256=D6cAKZHMdOG9XIAr3GPU2j8imepNm-x_eoX4hYEK2j8,108422
 markdownify-1.2.4.dist-info/INSTALLER,sha256=zuuue4knoyJ-UwPPXg8fezS7VCrXJQrAP7zeNuwvFQg,4
 markdownify-1.2.4.dist-info/METADATA,sha256=9-V10CYDClLamABfLsPfLlYscZlhSpvTaSpLgVniRws,10122
 markdownify-1.2.4.dist-info/RECORD,,
@@ -9,7 +9,7 @@ markdownify-1.2.4.dist-info/licenses/LICENSE,sha256=-ui0LbFC2r8DsMXElYMaXRG5ZJ6t
 markdownify-1.2.4.dist-info/top_level.txt,sha256=ha49KLoQ4fPt5iDTnA8CAB5DHiASLB6D8buPqzzLqgo,12
 markdownify/__init__.py,sha256=-QNHLG-SeB5xi251iharx5HmjTv9IeOZ56jgmN7ch0c,30536
 markdownify/__init__.pyi,sha256=rC2upAdBTRwJ-oAxvDtVds2P3VHEhkEVGlrvMLWPjuU,2149
-markdownify/__pycache__/__init__.cpython-314.pyc,,
-markdownify/__pycache__/main.cpython-314.pyc,,
+markdownify/__pycache__/__init__.cpython-310.pyc,,
+markdownify/__pycache__/main.cpython-310.pyc,,
 markdownify/main.py,sha256=0-wRXd65Dr3nwKezcPMMTb_upP6aoMw38mc0CIZTlXk,4530
 markdownify/py.typed,sha256=AbpHGcgLb-kRsJGnwFEktk7uzpZOCcBY74-YBdrKVGs,1

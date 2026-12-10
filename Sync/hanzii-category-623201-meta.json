@@ -1,0 +1,8318 @@
+{
+  "课": {
+    "status": "ok",
+    "word": "课",
+    "hskLevel": "1",
+    "topicId": "16",
+    "topicLabel": "Giáo dục",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7540,
+      "notebook": 1268
+    },
+    "rank": 347,
+    "source": "Hanzii"
+  },
+  "露": {
+    "status": "ok",
+    "word": "露",
+    "hskLevel": "6",
+    "topicId": "46",
+    "topicLabel": "Khí hậu",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1815,
+      "notebook": 377
+    },
+    "rank": 2956,
+    "source": "Hanzii"
+  },
+  "许": {
+    "status": "ok",
+    "word": "许",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4688,
+      "notebook": 407
+    },
+    "rank": 917,
+    "source": "Hanzii"
+  },
+  "空": {
+    "status": "ok",
+    "word": "空",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4981,
+      "notebook": 876
+    },
+    "rank": 843,
+    "source": "Hanzii"
+  },
+  "红": {
+    "status": "ok",
+    "word": "红",
+    "hskLevel": "2",
+    "topicId": "25, 33, 58, 69",
+    "topicLabel": "Màu sắc và hình dạng · Chính trị · Cảm xúc · Ngoại hình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3775,
+      "notebook": 941
+    },
+    "rank": 1287,
+    "source": "Hanzii"
+  },
+  "最": {
+    "status": "ok",
+    "word": "最",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 11282,
+      "notebook": 1892
+    },
+    "rank": 105,
+    "source": "Hanzii"
+  },
+  "近": {
+    "status": "ok",
+    "word": "近",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5223,
+      "notebook": 1454
+    },
+    "rank": 772,
+    "source": "Hanzii"
+  },
+  "开": {
+    "status": "ok",
+    "word": "开",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6442,
+      "notebook": 1547
+    },
+    "rank": 501,
+    "source": "Hanzii"
+  },
+  "打": {
+    "status": "ok",
+    "word": "打",
+    "hskLevel": "1",
+    "topicId": "2",
+    "topicLabel": "Âm nhạc",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8682,
+      "notebook": 1255
+    },
+    "rank": 256,
+    "source": "Hanzii"
+  },
+  "喜": {
+    "status": "ok",
+    "word": "喜",
+    "hskLevel": "",
+    "topicId": "58",
+    "topicLabel": "Cảm xúc",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3355,
+      "notebook": 308
+    },
+    "rank": 1495,
+    "source": "Hanzii"
+  },
+  "欢": {
+    "status": "ok",
+    "word": "欢",
+    "hskLevel": "",
+    "topicId": "58",
+    "topicLabel": "Cảm xúc",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2363,
+      "notebook": 237
+    },
+    "rank": 2279,
+    "source": "Hanzii"
+  },
+  "球": {
+    "status": "ok",
+    "word": "球",
+    "hskLevel": "1",
+    "topicId": "6, 47, 52",
+    "topicLabel": "Thể thao · Trò chơi và đồ chơi · Cơ thể",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3453,
+      "notebook": 520
+    },
+    "rank": 1432,
+    "source": "Hanzii"
+  },
+  "玩": {
+    "status": "ok",
+    "word": "玩",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6491,
+      "notebook": 1213
+    },
+    "rank": 489,
+    "source": "Hanzii"
+  },
+  "找": {
+    "status": "ok",
+    "word": "找",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 10398,
+      "notebook": 2309
+    },
+    "rank": 135,
+    "source": "Hanzii"
+  },
+  "动": {
+    "status": "ok",
+    "word": "动",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3131,
+      "notebook": 439
+    },
+    "rank": 1625,
+    "source": "Hanzii"
+  },
+  "物": {
+    "status": "ok",
+    "word": "物",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1864,
+      "notebook": 180
+    },
+    "rank": 2892,
+    "source": "Hanzii"
+  },
+  "园": {
+    "status": "ok",
+    "word": "园",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1171,
+      "notebook": 136
+    },
+    "rank": 4478,
+    "source": "Hanzii"
+  },
+  "主": {
+    "status": "ok",
+    "word": "主",
+    "hskLevel": "7-9",
+    "topicId": "51",
+    "topicLabel": "Con người và xã hội",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2836,
+      "notebook": 201
+    },
+    "rank": 1866,
+    "source": "Hanzii"
+  },
+  "次": {
+    "status": "ok",
+    "word": "次",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9438,
+      "notebook": 1513
+    },
+    "rank": 183,
+    "source": "Hanzii"
+  },
+  "音": {
+    "status": "ok",
+    "word": "音",
+    "hskLevel": "",
+    "topicId": "72",
+    "topicLabel": "Giải trí truyền thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2423,
+      "notebook": 355
+    },
+    "rank": 2221,
+    "source": "Hanzii"
+  },
+  "意": {
+    "status": "ok",
+    "word": "意",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2603,
+      "notebook": 199
+    },
+    "rank": 2051,
+    "source": "Hanzii"
+  },
+  "候": {
+    "status": "ok",
+    "word": "候",
+    "hskLevel": "",
+    "topicId": "44",
+    "topicLabel": "Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2212,
+      "notebook": 168
+    },
+    "rank": 2441,
+    "source": "Hanzii"
+  },
+  "电": {
+    "status": "ok",
+    "word": "电",
+    "hskLevel": "1",
+    "topicId": "26, 28, 35",
+    "topicLabel": "Môi trường · Vật lý và hóa học · Kỹ thuật",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3361,
+      "notebook": 660
+    },
+    "rank": 1483,
+    "source": "Hanzii"
+  },
+  "话": {
+    "status": "ok",
+    "word": "话",
+    "hskLevel": "1",
+    "topicId": "7, 11",
+    "topicLabel": "Trao đổi thảo luận · Ngôn ngữ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5045,
+      "notebook": 655
+    },
+    "rank": 823,
+    "source": "Hanzii"
+  },
+  "问": {
+    "status": "ok",
+    "word": "问",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7003,
+      "notebook": 1769
+    },
+    "rank": 411,
+    "source": "Hanzii"
+  },
+  "当": {
+    "status": "ok",
+    "word": "当",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9526,
+      "notebook": 1827
+    },
+    "rank": 178,
+    "source": "Hanzii"
+  },
+  "犬": {
+    "status": "ok",
+    "word": "犬",
+    "hskLevel": "",
+    "topicId": "48, 54",
+    "topicLabel": "Động vật · Khó khăn và thất bại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1688,
+      "notebook": 422
+    },
+    "rank": 3183,
+    "source": "Hanzii"
+  },
+  "然": {
+    "status": "ok",
+    "word": "然",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2621,
+      "notebook": 159
+    },
+    "rank": 2033,
+    "source": "Hanzii"
+  },
+  "期": {
+    "status": "ok",
+    "word": "期",
+    "hskLevel": "3",
+    "topicId": "16, 44",
+    "topicLabel": "Giáo dục · Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3081,
+      "notebook": 329
+    },
+    "rank": 1659,
+    "source": "Hanzii"
+  },
+  "边": {
+    "status": "ok",
+    "word": "边",
+    "hskLevel": "2",
+    "topicId": "6, 13",
+    "topicLabel": "Thể thao · Ý kiến và tranh luận",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3955,
+      "notebook": 602
+    },
+    "rank": 1206,
+    "source": "Hanzii"
+  },
+  "海": {
+    "status": "ok",
+    "word": "海",
+    "hskLevel": "2",
+    "topicId": "21, 40",
+    "topicLabel": "Địa lý · Vận tải đường thủy",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2835,
+      "notebook": 401
+    },
+    "rank": 1870,
+    "source": "Hanzii"
+  },
+  "每": {
+    "status": "ok",
+    "word": "每",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5962,
+      "notebook": 1331
+    },
+    "rank": 584,
+    "source": "Hanzii"
+  },
+  "待": {
+    "status": "ok",
+    "word": "待",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5278,
+      "notebook": 813
+    },
+    "rank": 754,
+    "source": "Hanzii"
+  },
+  "寺": {
+    "status": "ok",
+    "word": "寺",
+    "hskLevel": "6",
+    "topicId": "35",
+    "topicLabel": "Kỹ thuật",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1400,
+      "notebook": 191
+    },
+    "rank": 3803,
+    "source": "Hanzii"
+  },
+  "老": {
+    "status": "ok",
+    "word": "老",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5528,
+      "notebook": 1192
+    },
+    "rank": 700,
+    "source": "Hanzii"
+  },
+  "古": {
+    "status": "ok",
+    "word": "古",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1711,
+      "notebook": 196
+    },
+    "rank": 3134,
+    "source": "Hanzii"
+  },
+  "熊": {
+    "status": "ok",
+    "word": "熊",
+    "hskLevel": "5",
+    "topicId": "48",
+    "topicLabel": "Động vật",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1523,
+      "notebook": 241
+    },
+    "rank": 3524,
+    "source": "Hanzii"
+  },
+  "能": {
+    "status": "ok",
+    "word": "能",
+    "hskLevel": "1",
+    "topicId": "12, 32, 57",
+    "topicLabel": "Lời khuyên · Hoài nghi và khẳng định · Quyền hạn và nghĩa vụ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8740,
+      "notebook": 1661
+    },
+    "rank": 250,
+    "source": "Hanzii"
+  },
+  "也": {
+    "status": "ok",
+    "word": "也",
+    "hskLevel": "1",
+    "topicId": "3, 68",
+    "topicLabel": "Sở thích · Các môn thể thao khác",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 10203,
+      "notebook": 2240
+    },
+    "rank": 140,
+    "source": "Hanzii"
+  },
+  "见": {
+    "status": "ok",
+    "word": "见",
+    "hskLevel": "1",
+    "topicId": "13",
+    "topicLabel": "Ý kiến và tranh luận",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7711,
+      "notebook": 1834
+    },
+    "rank": 330,
+    "source": "Hanzii"
+  },
+  "门": {
+    "status": "ok",
+    "word": "门",
+    "hskLevel": "1",
+    "topicId": "70",
+    "topicLabel": "Gia đình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4209,
+      "notebook": 1497
+    },
+    "rank": 1110,
+    "source": "Hanzii"
+  },
+  "口": {
+    "status": "ok",
+    "word": "口",
+    "hskLevel": "1",
+    "topicId": "21, 52",
+    "topicLabel": "Địa lý · Cơ thể",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6254,
+      "notebook": 2162
+    },
+    "rank": 531,
+    "source": "Hanzii"
+  },
+  "样": {
+    "status": "ok",
+    "word": "样",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4065,
+      "notebook": 464
+    },
+    "rank": 1159,
+    "source": "Hanzii"
+  },
+  "始": {
+    "status": "ok",
+    "word": "始",
+    "hskLevel": "",
+    "topicId": "44",
+    "topicLabel": "Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1728,
+      "notebook": 136
+    },
+    "rank": 3107,
+    "source": "Hanzii"
+  },
+  "周": {
+    "status": "ok",
+    "word": "周",
+    "hskLevel": "2",
+    "topicId": "44",
+    "topicLabel": "Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5611,
+      "notebook": 641
+    },
+    "rank": 673,
+    "source": "Hanzii"
+  },
+  "午": {
+    "status": "ok",
+    "word": "午",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2984,
+      "notebook": 738
+    },
+    "rank": 1750,
+    "source": "Hanzii"
+  },
+  "还": {
+    "status": "ok",
+    "word": "还",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 15016,
+      "notebook": 2743
+    },
+    "rank": 25,
+    "source": "Hanzii"
+  },
+  "教": {
+    "status": "ok",
+    "word": "教",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9373,
+      "notebook": 1579
+    },
+    "rank": 188,
+    "source": "Hanzii"
+  },
+  "关": {
+    "status": "ok",
+    "word": "关",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7345,
+      "notebook": 1428
+    },
+    "rank": 369,
+    "source": "Hanzii"
+  },
+  "完": {
+    "status": "ok",
+    "word": "完",
+    "hskLevel": "2",
+    "topicId": "44",
+    "topicLabel": "Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7021,
+      "notebook": 1299
+    },
+    "rank": 409,
+    "source": "Hanzii"
+  },
+  "节": {
+    "status": "ok",
+    "word": "节",
+    "hskLevel": "2",
+    "topicId": "2, 71",
+    "topicLabel": "Âm nhạc · Tôn giáo và lễ hội",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4758,
+      "notebook": 937
+    },
+    "rank": 904,
+    "source": "Hanzii"
+  },
+  "记": {
+    "status": "ok",
+    "word": "记",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4938,
+      "notebook": 706
+    },
+    "rank": 856,
+    "source": "Hanzii"
+  },
+  "视": {
+    "status": "ok",
+    "word": "视",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2271,
+      "notebook": 214
+    },
+    "rank": 2370,
+    "source": "Hanzii"
+  },
+  "迟": {
+    "status": "ok",
+    "word": "迟",
+    "hskLevel": "5",
+    "topicId": "44",
+    "topicLabel": "Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1981,
+      "notebook": 261
+    },
+    "rank": 2737,
+    "source": "Hanzii"
+  },
+  "板": {
+    "status": "ok",
+    "word": "板",
+    "hskLevel": "3",
+    "topicId": "24",
+    "topicLabel": "Chăm sóc sức khỏe",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2287,
+      "notebook": 233
+    },
+    "rank": 2355,
+    "source": "Hanzii"
+  },
+  "桌": {
+    "status": "ok",
+    "word": "桌",
+    "hskLevel": "",
+    "topicId": "67, 70",
+    "topicLabel": "Sự nghiệp · Gia đình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2508,
+      "notebook": 232
+    },
+    "rank": 2158,
+    "source": "Hanzii"
+  },
+  "对": {
+    "status": "ok",
+    "word": "对",
+    "hskLevel": "1",
+    "topicId": "7, 13, 41, 59",
+    "topicLabel": "Trao đổi thảo luận · Ý kiến và tranh luận · Pháp luật và công lý · Vấn đề xã hội",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 13309,
+      "notebook": 2700
+    },
+    "rank": 52,
+    "source": "Hanzii"
+  },
+  "得": {
+    "status": "ok",
+    "word": "得",
+    "hskLevel": "2",
+    "topicId": "12, 57",
+    "topicLabel": "Lời khuyên · Quyền hạn và nghĩa vụ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 17236,
+      "notebook": 2178
+    },
+    "rank": 13,
+    "source": "Hanzii"
+  },
+  "太": {
+    "status": "ok",
+    "word": "太",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6579,
+      "notebook": 1848
+    },
+    "rank": 475,
+    "source": "Hanzii"
+  },
+  "堵": {
+    "status": "ok",
+    "word": "堵",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2257,
+      "notebook": 461
+    },
+    "rank": 2386,
+    "source": "Hanzii"
+  },
+  "者": {
+    "status": "ok",
+    "word": "者",
+    "hskLevel": "3",
+    "topicId": "11",
+    "topicLabel": "Ngôn ngữ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4807,
+      "notebook": 459
+    },
+    "rank": 892,
+    "source": "Hanzii"
+  },
+  "别": {
+    "status": "ok",
+    "word": "别",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7306,
+      "notebook": 1395
+    },
+    "rank": 375,
+    "source": "Hanzii"
+  },
+  "走": {
+    "status": "ok",
+    "word": "走",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8556,
+      "notebook": 1912
+    },
+    "rank": 267,
+    "source": "Hanzii"
+  },
+  "知": {
+    "status": "ok",
+    "word": "知",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2659,
+      "notebook": 218
+    },
+    "rank": 1997,
+    "source": "Hanzii"
+  },
+  "道": {
+    "status": "ok",
+    "word": "道",
+    "hskLevel": "2",
+    "topicId": "76",
+    "topicLabel": "Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5839,
+      "notebook": 703
+    },
+    "rank": 621,
+    "source": "Hanzii"
+  },
+  "再": {
+    "status": "ok",
+    "word": "再",
+    "hskLevel": "1",
+    "topicId": "13, 7",
+    "topicLabel": "Ý kiến và tranh luận · Trao đổi thảo luận",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 13488,
+      "notebook": 2034
+    },
+    "rank": 46,
+    "source": "Hanzii"
+  },
+  "干": {
+    "status": "ok",
+    "word": "干",
+    "hskLevel": "1",
+    "topicId": "63",
+    "topicLabel": "Thực vật",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8717,
+      "notebook": 1320
+    },
+    "rank": 253,
+    "source": "Hanzii"
+  },
+  "昨": {
+    "status": "ok",
+    "word": "昨",
+    "hskLevel": "",
+    "topicId": "44",
+    "topicLabel": "Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2043,
+      "notebook": 281
+    },
+    "rank": 2646,
+    "source": "Hanzii"
+  },
+  "才": {
+    "status": "ok",
+    "word": "才",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9288,
+      "notebook": 1338
+    },
+    "rank": 201,
+    "source": "Hanzii"
+  },
+  "从": {
+    "status": "ok",
+    "word": "从",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8393,
+      "notebook": 1429
+    },
+    "rank": 276,
+    "source": "Hanzii"
+  },
+  "新": {
+    "status": "ok",
+    "word": "新",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 12712,
+      "notebook": 2244
+    },
+    "rank": 64,
+    "source": "Hanzii"
+  },
+  "加": {
+    "status": "ok",
+    "word": "加",
+    "hskLevel": "2",
+    "topicId": "9, 16",
+    "topicLabel": "Toán học · Giáo dục",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3728,
+      "notebook": 697
+    },
+    "rank": 1312,
+    "source": "Hanzii"
+  },
+  "带": {
+    "status": "ok",
+    "word": "带",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 11452,
+      "notebook": 2238
+    },
+    "rank": 102,
+    "source": "Hanzii"
+  },
+  "半": {
+    "status": "ok",
+    "word": "半",
+    "hskLevel": "1",
+    "topicId": "6, 9, 44",
+    "topicLabel": "Thể thao · Toán học · Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6762,
+      "notebook": 1840
+    },
+    "rank": 448,
+    "source": "Hanzii"
+  },
+  "前": {
+    "status": "ok",
+    "word": "前",
+    "hskLevel": "1",
+    "topicId": "21, 44",
+    "topicLabel": "Địa lý · Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6331,
+      "notebook": 1098
+    },
+    "rank": 520,
+    "source": "Hanzii"
+  },
+  "差": {
+    "status": "ok",
+    "word": "差",
+    "hskLevel": "1",
+    "topicId": "13",
+    "topicLabel": "Ý kiến và tranh luận",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 11180,
+      "notebook": 2076
+    },
+    "rank": 107,
+    "source": "Hanzii"
+  },
+  "司": {
+    "status": "ok",
+    "word": "司",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1872,
+      "notebook": 119
+    },
+    "rank": 2885,
+    "source": "Hanzii"
+  },
+  "经": {
+    "status": "ok",
+    "word": "经",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4490,
+      "notebook": 208
+    },
+    "rank": 986,
+    "source": "Hanzii"
+  },
+  "理": {
+    "status": "ok",
+    "word": "理",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2972,
+      "notebook": 299
+    },
+    "rank": 1759,
+    "source": "Hanzii"
+  },
+  "脑": {
+    "status": "ok",
+    "word": "脑",
+    "hskLevel": "",
+    "topicId": "37, 52, 53",
+    "topicLabel": "Sức khỏe tâm thần · Cơ thể · Sinh học",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1511,
+      "notebook": 201
+    },
+    "rank": 3545,
+    "source": "Hanzii"
+  },
+  "和": {
+    "status": "ok",
+    "word": "和",
+    "hskLevel": "1",
+    "topicId": "9, 27",
+    "topicLabel": "Toán học · Tiền tệ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 14859,
+      "notebook": 2223
+    },
+    "rank": 27,
+    "source": "Hanzii"
+  },
+  "礼": {
+    "status": "ok",
+    "word": "礼",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1346,
+      "notebook": 115
+    },
+    "rank": 3933,
+    "source": "Hanzii"
+  },
+  "讨": {
+    "status": "ok",
+    "word": "讨",
+    "hskLevel": "7-9",
+    "topicId": "7, 13",
+    "topicLabel": "Trao đổi thảo luận · Ý kiến và tranh luận",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1436,
+      "notebook": 120
+    },
+    "rank": 3716,
+    "source": "Hanzii"
+  },
+  "论": {
+    "status": "ok",
+    "word": "论",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 840,
+      "notebook": 85
+    },
+    "rank": 5881,
+    "source": "Hanzii"
+  },
+  "做": {
+    "status": "ok",
+    "word": "做",
+    "hskLevel": "1",
+    "topicId": "2",
+    "topicLabel": "Âm nhạc",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 13996,
+      "notebook": 2297
+    },
+    "rank": 43,
+    "source": "Hanzii"
+  },
+  "菜": {
+    "status": "ok",
+    "word": "菜",
+    "hskLevel": "1",
+    "topicId": "34, 66",
+    "topicLabel": "Thực phẩm · Nông nghiệp",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 15389,
+      "notebook": 2181
+    },
+    "rank": 20,
+    "source": "Hanzii"
+  },
+  "可": {
+    "status": "ok",
+    "word": "可",
+    "hskLevel": "5",
+    "topicId": "44",
+    "topicLabel": "Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6223,
+      "notebook": 597
+    },
+    "rank": 539,
+    "source": "Hanzii"
+  },
+  "厨": {
+    "status": "ok",
+    "word": "厨",
+    "hskLevel": "",
+    "topicId": "20, 70",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Gia đình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1031,
+      "notebook": 77
+    },
+    "rank": 4964,
+    "source": "Hanzii"
+  },
+  "师": {
+    "status": "ok",
+    "word": "师",
+    "hskLevel": "",
+    "topicId": "18",
+    "topicLabel": "Chiến tranh và xung đột",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2558,
+      "notebook": 339
+    },
+    "rank": 2101,
+    "source": "Hanzii"
+  },
+  "牛": {
+    "status": "ok",
+    "word": "牛",
+    "hskLevel": "3",
+    "topicId": "48",
+    "topicLabel": "Động vật",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3678,
+      "notebook": 840
+    },
+    "rank": 1333,
+    "source": "Hanzii"
+  },
+  "排": {
+    "status": "ok",
+    "word": "排",
+    "hskLevel": "2",
+    "topicId": "18",
+    "topicLabel": "Chiến tranh và xung đột",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3492,
+      "notebook": 498
+    },
+    "rank": 1421,
+    "source": "Hanzii"
+  },
+  "特": {
+    "status": "ok",
+    "word": "特",
+    "hskLevel": "6",
+    "topicId": "20, 56",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Mua sắm",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2648,
+      "notebook": 209
+    },
+    "rank": 2009,
+    "source": "Hanzii"
+  },
+  "另": {
+    "status": "ok",
+    "word": "另",
+    "hskLevel": "6",
+    "topicId": "51",
+    "topicLabel": "Con người và xã hội",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3193,
+      "notebook": 476
+    },
+    "rank": 1579,
+    "source": "Hanzii"
+  },
+  "市": {
+    "status": "ok",
+    "word": "市",
+    "hskLevel": "2",
+    "topicId": "27",
+    "topicLabel": "Tiền tệ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2434,
+      "notebook": 388
+    },
+    "rank": 2211,
+    "source": "Hanzii"
+  },
+  "就": {
+    "status": "ok",
+    "word": "就",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 20954,
+      "notebook": 2480
+    },
+    "rank": 2,
+    "source": "Hanzii"
+  },
+  "邓": {
+    "status": "ok",
+    "word": "邓",
+    "hskLevel": "",
+    "topicId": "51",
+    "topicLabel": "Con người và xã hội",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 707,
+      "notebook": 60
+    },
+    "rank": 6727,
+    "source": "Hanzii"
+  },
+  "台": {
+    "status": "ok",
+    "word": "台",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5801,
+      "notebook": 994
+    },
+    "rank": 629,
+    "source": "Hanzii"
+  },
+  "餐": {
+    "status": "ok",
+    "word": "餐",
+    "hskLevel": "6",
+    "topicId": "20, 34, 66",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Thực phẩm · Nông nghiệp",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3570,
+      "notebook": 369
+    },
+    "rank": 1382,
+    "source": "Hanzii"
+  },
+  "厅": {
+    "status": "ok",
+    "word": "厅",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1380,
+      "notebook": 234
+    },
+    "rank": 3855,
+    "source": "Hanzii"
+  },
+  "星": {
+    "status": "ok",
+    "word": "星",
+    "hskLevel": "",
+    "topicId": "5, 19, 25, 30, 72",
+    "topicLabel": "Không gian · Kỳ nghỉ · Màu sắc và hình dạng · Tin tức truyền hình và phát thanh · Giải trí truyền thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2927,
+      "notebook": 382
+    },
+    "rank": 1798,
+    "source": "Hanzii"
+  },
+  "钟": {
+    "status": "ok",
+    "word": "钟",
+    "hskLevel": "3",
+    "topicId": "35, 76",
+    "topicLabel": "Kỹ thuật · Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3495,
+      "notebook": 489
+    },
+    "rank": 1420,
+    "source": "Hanzii"
+  },
+  "该": {
+    "status": "ok",
+    "word": "该",
+    "hskLevel": "2",
+    "topicId": "12, 13, 32",
+    "topicLabel": "Lời khuyên · Ý kiến và tranh luận · Hoài nghi và khẳng định",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5479,
+      "notebook": 865
+    },
+    "rank": 709,
+    "source": "Hanzii"
+  },
+  "定": {
+    "status": "ok",
+    "word": "定",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2703,
+      "notebook": 253
+    },
+    "rank": 1962,
+    "source": "Hanzii"
+  },
+  "床": {
+    "status": "ok",
+    "word": "床",
+    "hskLevel": "1",
+    "topicId": "21, 70",
+    "topicLabel": "Địa lý · Gia đình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5084,
+      "notebook": 1278
+    },
+    "rank": 810,
+    "source": "Hanzii"
+  },
+  "睡": {
+    "status": "ok",
+    "word": "睡",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5840,
+      "notebook": 553
+    },
+    "rank": 619,
+    "source": "Hanzii"
+  },
+  "已": {
+    "status": "ok",
+    "word": "已",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2721,
+      "notebook": 239
+    },
+    "rank": 1951,
+    "source": "Hanzii"
+  },
+  "房": {
+    "status": "ok",
+    "word": "房",
+    "hskLevel": "",
+    "topicId": "1, 16, 70, 72",
+    "topicLabel": "Kiến trúc · Giáo dục · Gia đình · Giải trí truyền thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2880,
+      "notebook": 245
+    },
+    "rank": 1832,
+    "source": "Hanzii"
+  },
+  "间": {
+    "status": "ok",
+    "word": "间",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3825,
+      "notebook": 481
+    },
+    "rank": 1259,
+    "source": "Hanzii"
+  },
+  "脏": {
+    "status": "ok",
+    "word": "脏",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5755,
+      "notebook": 1656
+    },
+    "rank": 639,
+    "source": "Hanzii"
+  },
+  "扫": {
+    "status": "ok",
+    "word": "扫",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1542,
+      "notebook": 295
+    },
+    "rank": 3483,
+    "source": "Hanzii"
+  },
+  "彐": {
+    "status": "ok",
+    "word": "彐",
+    "hskLevel": "",
+    "topicId": "11, 38",
+    "topicLabel": "Ngôn ngữ · Văn học và viết lách",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 617,
+      "notebook": 107
+    },
+    "rank": 7451,
+    "source": "Hanzii"
+  },
+  "地": {
+    "status": "ok",
+    "word": "地",
+    "hskLevel": "1",
+    "topicId": "21, 35, 40, 42, 66",
+    "topicLabel": "Địa lý · Kỹ thuật · Vận tải đường thủy · Giai đoạn cuộc đời · Nông nghiệp",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 10011,
+      "notebook": 1004
+    },
+    "rank": 152,
+    "source": "Hanzii"
+  },
+  "居": {
+    "status": "ok",
+    "word": "居",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1855,
+      "notebook": 131
+    },
+    "rank": 2903,
+    "source": "Hanzii"
+  },
+  "住": {
+    "status": "ok",
+    "word": "住",
+    "hskLevel": "1",
+    "topicId": "2, 30, 35, 77",
+    "topicLabel": "Âm nhạc · Tin tức truyền hình và phát thanh · Kỹ thuật · Điện thoại, email, internet",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 11620,
+      "notebook": 1895
+    },
+    "rank": 94,
+    "source": "Hanzii"
+  },
+  "陪": {
+    "status": "ok",
+    "word": "陪",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7594,
+      "notebook": 1907
+    },
+    "rank": 343,
+    "source": "Hanzii"
+  },
+  "题": {
+    "status": "ok",
+    "word": "题",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4020,
+      "notebook": 794
+    },
+    "rank": 1182,
+    "source": "Hanzii"
+  },
+  "页": {
+    "status": "ok",
+    "word": "页",
+    "hskLevel": "1",
+    "topicId": "16, 31, 38, 77",
+    "topicLabel": "Giáo dục · Lịch sử · Văn học và viết lách · Điện thoại, email, internet",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4780,
+      "notebook": 1098
+    },
+    "rank": 899,
+    "source": "Hanzii"
+  },
+  "觉": {
+    "status": "ok",
+    "word": "觉",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3844,
+      "notebook": 279
+    },
+    "rank": 1254,
+    "source": "Hanzii"
+  },
+  "第": {
+    "status": "ok",
+    "word": "第",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5181,
+      "notebook": 765
+    },
+    "rank": 784,
+    "source": "Hanzii"
+  },
+  "饭": {
+    "status": "ok",
+    "word": "饭",
+    "hskLevel": "1",
+    "topicId": "20, 34, 66",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Thực phẩm · Nông nghiệp",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6371,
+      "notebook": 1589
+    },
+    "rank": 509,
+    "source": "Hanzii"
+  },
+  "热": {
+    "status": "ok",
+    "word": "热",
+    "hskLevel": "1",
+    "topicId": "20, 28, 46, 68, 44",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Vật lý và hóa học · Khí hậu · Các môn thể thao khác · Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8875,
+      "notebook": 2022
+    },
+    "rank": 238,
+    "source": "Hanzii"
+  },
+  "快": {
+    "status": "ok",
+    "word": "快",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9045,
+      "notebook": 1928
+    },
+    "rank": 231,
+    "source": "Hanzii"
+  },
+  "休": {
+    "status": "ok",
+    "word": "休",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2546,
+      "notebook": 173
+    },
+    "rank": 2114,
+    "source": "Hanzii"
+  },
+  "累": {
+    "status": "ok",
+    "word": "累",
+    "hskLevel": "1",
+    "topicId": "58",
+    "topicLabel": "Cảm xúc",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9072,
+      "notebook": 1839
+    },
+    "rank": 227,
+    "source": "Hanzii"
+  },
+  "孩": {
+    "status": "ok",
+    "word": "孩",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1763,
+      "notebook": 132
+    },
+    "rank": 3044,
+    "source": "Hanzii"
+  },
+  "画": {
+    "status": "ok",
+    "word": "画",
+    "hskLevel": "2",
+    "topicId": "38, 55",
+    "topicLabel": "Văn học và viết lách · Hội họa",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4661,
+      "notebook": 980
+    },
+    "rank": 930,
+    "source": "Hanzii"
+  },
+  "同": {
+    "status": "ok",
+    "word": "同",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4541,
+      "notebook": 494
+    },
+    "rank": 960,
+    "source": "Hanzii"
+  },
+  "希": {
+    "status": "ok",
+    "word": "希",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1019,
+      "notebook": 84
+    },
+    "rank": 5015,
+    "source": "Hanzii"
+  },
+  "望": {
+    "status": "ok",
+    "word": "望",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1891,
+      "notebook": 303
+    },
+    "rank": 2852,
+    "source": "Hanzii"
+  },
+  "商": {
+    "status": "ok",
+    "word": "商",
+    "hskLevel": "",
+    "topicId": "14",
+    "topicLabel": "Kinh doanh",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3057,
+      "notebook": 192
+    },
+    "rank": 1687,
+    "source": "Hanzii"
+  },
+  "全": {
+    "status": "ok",
+    "word": "全",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5700,
+      "notebook": 844
+    },
+    "rank": 648,
+    "source": "Hanzii"
+  },
+  "成": {
+    "status": "ok",
+    "word": "成",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6083,
+      "notebook": 750
+    },
+    "rank": 560,
+    "source": "Hanzii"
+  },
+  "之": {
+    "status": "ok",
+    "word": "之",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6715,
+      "notebook": 643
+    },
+    "rank": 458,
+    "source": "Hanzii"
+  },
+  "拿": {
+    "status": "ok",
+    "word": "拿",
+    "hskLevel": "1",
+    "topicId": "6, 13, 15, 16, 18, 23, 72, 74",
+    "topicLabel": "Thể thao · Ý kiến và tranh luận · Thành công · Giáo dục · Chiến tranh và xung đột · Thời trang và phong cách · Giải trí truyền thông · Phương tiện giao thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9079,
+      "notebook": 1975
+    },
+    "rank": 226,
+    "source": "Hanzii"
+  },
+  "着": {
+    "status": "ok",
+    "word": "着",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 15352,
+      "notebook": 1298
+    },
+    "rank": 21,
+    "source": "Hanzii"
+  },
+  "行": {
+    "status": "ok",
+    "word": "行",
+    "hskLevel": "1",
+    "topicId": "13, 40, 45, 58",
+    "topicLabel": "Ý kiến và tranh luận · Vận tải đường thủy · Thể thao dưới nước · Cảm xúc",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9338,
+      "notebook": 1714
+    },
+    "rank": 190,
+    "source": "Hanzii"
+  },
+  "思": {
+    "status": "ok",
+    "word": "思",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1789,
+      "notebook": 144
+    },
+    "rank": 2998,
+    "source": "Hanzii"
+  },
+  "其": {
+    "status": "ok",
+    "word": "其",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5920,
+      "notebook": 429
+    },
+    "rank": 595,
+    "source": "Hanzii"
+  },
+  "区": {
+    "status": "ok",
+    "word": "区",
+    "hskLevel": "3",
+    "topicId": "6, 9, 21",
+    "topicLabel": "Thể thao · Toán học · Địa lý",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2539,
+      "notebook": 459
+    },
+    "rank": 2122,
+    "source": "Hanzii"
+  },
+  "重": {
+    "status": "ok",
+    "word": "重",
+    "hskLevel": "1",
+    "topicId": "28, 38, 40, 69, 76",
+    "topicLabel": "Vật lý và hóa học · Văn học và viết lách · Vận tải đường thủy · Ngoại hình · Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7941,
+      "notebook": 1451
+    },
+    "rank": 314,
+    "source": "Hanzii"
+  },
+  "内": {
+    "status": "ok",
+    "word": "内",
+    "hskLevel": "3",
+    "topicId": "43, 76",
+    "topicLabel": "Tội lỗi và hình phạt · Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2185,
+      "notebook": 597
+    },
+    "rank": 2479,
+    "source": "Hanzii"
+  },
+  "户": {
+    "status": "ok",
+    "word": "户",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1465,
+      "notebook": 235
+    },
+    "rank": 3650,
+    "source": "Hanzii"
+  },
+  "存": {
+    "status": "ok",
+    "word": "存",
+    "hskLevel": "3",
+    "topicId": "5",
+    "topicLabel": "Không gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3929,
+      "notebook": 725
+    },
+    "rank": 1218,
+    "source": "Hanzii"
+  },
+  "导": {
+    "status": "ok",
+    "word": "导",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1337,
+      "notebook": 118
+    },
+    "rank": 3960,
+    "source": "Hanzii"
+  },
+  "场": {
+    "status": "ok",
+    "word": "场",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5903,
+      "notebook": 971
+    },
+    "rank": 601,
+    "source": "Hanzii"
+  },
+  "合": {
+    "status": "ok",
+    "word": "合",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3731,
+      "notebook": 344
+    },
+    "rank": 1307,
+    "source": "Hanzii"
+  },
+  "嘴": {
+    "status": "ok",
+    "word": "嘴",
+    "hskLevel": "2",
+    "topicId": "21, 52",
+    "topicLabel": "Địa lý · Cơ thể",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5176,
+      "notebook": 1125
+    },
+    "rank": 787,
+    "source": "Hanzii"
+  },
+  "交": {
+    "status": "ok",
+    "word": "交",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6487,
+      "notebook": 1406
+    },
+    "rank": 493,
+    "source": "Hanzii"
+  },
+  "公": {
+    "status": "ok",
+    "word": "公",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2889,
+      "notebook": 303
+    },
+    "rank": 1823,
+    "source": "Hanzii"
+  },
+  "改": {
+    "status": "ok",
+    "word": "改",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3265,
+      "notebook": 729
+    },
+    "rank": 1535,
+    "source": "Hanzii"
+  },
+  "信": {
+    "status": "ok",
+    "word": "信",
+    "hskLevel": "2",
+    "topicId": "38, 77",
+    "topicLabel": "Văn học và viết lách · Điện thoại, email, internet",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7004,
+      "notebook": 1313
+    },
+    "rank": 410,
+    "source": "Hanzii"
+  },
+  "微": {
+    "status": "ok",
+    "word": "微",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2085,
+      "notebook": 149
+    },
+    "rank": 2594,
+    "source": "Hanzii"
+  },
+  "需": {
+    "status": "ok",
+    "word": "需",
+    "hskLevel": "7-9",
+    "topicId": "57",
+    "topicLabel": "Quyền hạn và nghĩa vụ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2521,
+      "notebook": 216
+    },
+    "rank": 2146,
+    "source": "Hanzii"
+  },
+  "流": {
+    "status": "ok",
+    "word": "流",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2614,
+      "notebook": 443
+    },
+    "rank": 2042,
+    "source": "Hanzii"
+  },
+  "软": {
+    "status": "ok",
+    "word": "软",
+    "hskLevel": "5",
+    "topicId": "11, 25, 36, 64",
+    "topicLabel": "Ngôn ngữ · Màu sắc và hình dạng · Thức uống có cồn · Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2529,
+      "notebook": 690
+    },
+    "rank": 2138,
+    "source": "Hanzii"
+  },
+  "件": {
+    "status": "ok",
+    "word": "件",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8884,
+      "notebook": 1848
+    },
+    "rank": 237,
+    "source": "Hanzii"
+  },
+  "衣": {
+    "status": "ok",
+    "word": "衣",
+    "hskLevel": "",
+    "topicId": "23",
+    "topicLabel": "Thời trang và phong cách",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2481,
+      "notebook": 429
+    },
+    "rank": 2174,
+    "source": "Hanzii"
+  },
+  "服": {
+    "status": "ok",
+    "word": "服",
+    "hskLevel": "6",
+    "topicId": "23",
+    "topicLabel": "Thời trang và phong cách",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2527,
+      "notebook": 220
+    },
+    "rank": 2139,
+    "source": "Hanzii"
+  },
+  "总": {
+    "status": "ok",
+    "word": "总",
+    "hskLevel": "3",
+    "topicId": "9, 56, 76",
+    "topicLabel": "Toán học · Mua sắm · Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5988,
+      "notebook": 799
+    },
+    "rank": 577,
+    "source": "Hanzii"
+  },
+  "角": {
+    "status": "ok",
+    "word": "角",
+    "hskLevel": "2",
+    "topicId": "2, 48, 76, 27",
+    "topicLabel": "Âm nhạc · Động vật · Vận tải · Tiền tệ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6824,
+      "notebook": 1029
+    },
+    "rank": 437,
+    "source": "Hanzii"
+  },
+  "末": {
+    "status": "ok",
+    "word": "末",
+    "hskLevel": "4",
+    "topicId": "6, 38",
+    "topicLabel": "Thể thao · Văn học và viết lách",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3035,
+      "notebook": 233
+    },
+    "rank": 1702,
+    "source": "Hanzii"
+  },
+  "离": {
+    "status": "ok",
+    "word": "离",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7857,
+      "notebook": 1618
+    },
+    "rank": 322,
+    "source": "Hanzii"
+  },
+  "具": {
+    "status": "ok",
+    "word": "具",
+    "hskLevel": "",
+    "topicId": "20",
+    "topicLabel": "Nấu ăn và chế độ ăn uống",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2625,
+      "notebook": 178
+    },
+    "rank": 2029,
+    "source": "Hanzii"
+  },
+  "器": {
+    "status": "ok",
+    "word": "器",
+    "hskLevel": "",
+    "topicId": "35",
+    "topicLabel": "Kỹ thuật",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1666,
+      "notebook": 180
+    },
+    "rank": 3220,
+    "source": "Hanzii"
+  },
+  "组": {
+    "status": "ok",
+    "word": "组",
+    "hskLevel": "2",
+    "topicId": "2, 14, 51",
+    "topicLabel": "Âm nhạc · Kinh doanh · Con người và xã hội",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2639,
+      "notebook": 405
+    },
+    "rank": 2014,
+    "source": "Hanzii"
+  },
+  "装": {
+    "status": "ok",
+    "word": "装",
+    "hskLevel": "2",
+    "topicId": "5",
+    "topicLabel": "Không gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6637,
+      "notebook": 1015
+    },
+    "rank": 468,
+    "source": "Hanzii"
+  },
+  "书": {
+    "status": "ok",
+    "word": "书",
+    "hskLevel": "1",
+    "topicId": "6, 8, 11, 14, 16, 19, 20, 38, 56, 74",
+    "topicLabel": "Thể thao · Vận chuyển hàng không · Ngôn ngữ · Kinh doanh · Giáo dục · Kỳ nghỉ · Nấu ăn và chế độ ăn uống · Văn học và viết lách · Mua sắm · Phương tiện giao thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9187,
+      "notebook": 2055
+    },
+    "rank": 217,
+    "source": "Hanzii"
+  },
+  "正": {
+    "status": "ok",
+    "word": "正",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6968,
+      "notebook": 950
+    },
+    "rank": 416,
+    "source": "Hanzii"
+  },
+  "确": {
+    "status": "ok",
+    "word": "确",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2019,
+      "notebook": 140
+    },
+    "rank": 2681,
+    "source": "Hanzii"
+  },
+  "于": {
+    "status": "ok",
+    "word": "于",
+    "hskLevel": "6",
+    "topicId": "77",
+    "topicLabel": "Điện thoại, email, internet",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6783,
+      "notebook": 622
+    },
+    "rank": 446,
+    "source": "Hanzii"
+  },
+  "鸟": {
+    "status": "ok",
+    "word": "鸟",
+    "hskLevel": "2",
+    "topicId": "17",
+    "topicLabel": "Loài chim",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3511,
+      "notebook": 2982
+    },
+    "rank": 1408,
+    "source": "Hanzii"
+  },
+  "模": {
+    "status": "ok",
+    "word": "模",
+    "hskLevel": "",
+    "topicId": "13, 14",
+    "topicLabel": "Ý kiến và tranh luận · Kinh doanh",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1265,
+      "notebook": 83
+    },
+    "rank": 4164,
+    "source": "Hanzii"
+  },
+  "型": {
+    "status": "ok",
+    "word": "型",
+    "hskLevel": "4",
+    "topicId": "60",
+    "topicLabel": "Máy tính",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1687,
+      "notebook": 198
+    },
+    "rank": 3187,
+    "source": "Hanzii"
+  },
+  "把": {
+    "status": "ok",
+    "word": "把",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 12959,
+      "notebook": 1799
+    },
+    "rank": 58,
+    "source": "Hanzii"
+  },
+  "旧": {
+    "status": "ok",
+    "word": "旧",
+    "hskLevel": "3",
+    "topicId": "42",
+    "topicLabel": "Giai đoạn cuộc đời",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6080,
+      "notebook": 1897
+    },
+    "rank": 563,
+    "source": "Hanzii"
+  },
+  "头": {
+    "status": "ok",
+    "word": "头",
+    "hskLevel": "3",
+    "topicId": "6, 10, 16, 21, 51, 52, 75",
+    "topicLabel": "Thể thao · Sở thích và quyết định · Giáo dục · Địa lý · Con người và xã hội · Cơ thể · Vị trí công việc",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4253,
+      "notebook": 937
+    },
+    "rank": 1092,
+    "source": "Hanzii"
+  },
+  "先": {
+    "status": "ok",
+    "word": "先",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8267,
+      "notebook": 1703
+    },
+    "rank": 286,
+    "source": "Hanzii"
+  },
+  "筝": {
+    "status": "ok",
+    "word": "筝",
+    "hskLevel": "",
+    "topicId": "2, 3, 47",
+    "topicLabel": "Âm nhạc · Sở thích · Trò chơi và đồ chơi",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 182,
+      "notebook": 19
+    },
+    "rank": 16901,
+    "source": "Hanzii"
+  },
+  "蓝": {
+    "status": "ok",
+    "word": "蓝",
+    "hskLevel": "2",
+    "topicId": "25, 58, 63",
+    "topicLabel": "Màu sắc và hình dạng · Cảm xúc · Thực vật",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3898,
+      "notebook": 870
+    },
+    "rank": 1235,
+    "source": "Hanzii"
+  },
+  "色": {
+    "status": "ok",
+    "word": "色",
+    "hskLevel": "4",
+    "topicId": "25, 40, 51",
+    "topicLabel": "Màu sắc và hình dạng · Vận tải đường thủy · Con người và xã hội",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2150,
+      "notebook": 333
+    },
+    "rank": 2526,
+    "source": "Hanzii"
+  },
+  "跑": {
+    "status": "ok",
+    "word": "跑",
+    "hskLevel": "1",
+    "topicId": "6, 14, 24, 25, 33, 35, 40, 43, 60, 66, 68, 74, 76",
+    "topicLabel": "Thể thao · Kinh doanh · Chăm sóc sức khỏe · Màu sắc và hình dạng · Chính trị · Kỹ thuật · Vận tải đường thủy · Tội lỗi và hình phạt · Máy tính · Nông nghiệp · Các môn thể thao khác · Phương tiện giao thông · Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4451,
+      "notebook": 752
+    },
+    "rank": 1010,
+    "source": "Hanzii"
+  },
+  "飞": {
+    "status": "ok",
+    "word": "飞",
+    "hskLevel": "1",
+    "topicId": "5, 8, 17",
+    "topicLabel": "Không gian · Vận chuyển hàng không · Loài chim",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1738,
+      "notebook": 458
+    },
+    "rank": 3095,
+    "source": "Hanzii"
+  },
+  "单": {
+    "status": "ok",
+    "word": "单",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2449,
+      "notebook": 268
+    },
+    "rank": 2203,
+    "source": "Hanzii"
+  },
+  "切": {
+    "status": "ok",
+    "word": "切",
+    "hskLevel": "4",
+    "topicId": "20",
+    "topicLabel": "Nấu ăn và chế độ ăn uống",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4376,
+      "notebook": 725
+    },
+    "rank": 1032,
+    "source": "Hanzii"
+  },
+  "搞": {
+    "status": "ok",
+    "word": "搞",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4320,
+      "notebook": 813
+    },
+    "rank": 1061,
+    "source": "Hanzii"
+  },
+  "部": {
+    "status": "ok",
+    "word": "部",
+    "hskLevel": "3",
+    "topicId": "33, 71",
+    "topicLabel": "Chính trị · Tôn giáo và lễ hội",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4427,
+      "notebook": 646
+    },
+    "rank": 1018,
+    "source": "Hanzii"
+  },
+  "味": {
+    "status": "ok",
+    "word": "味",
+    "hskLevel": "",
+    "topicId": "10, 20",
+    "topicLabel": "Sở thích và quyết định · Nấu ăn và chế độ ăn uống",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1440,
+      "notebook": 143
+    },
+    "rank": 3703,
+    "source": "Hanzii"
+  },
+  "使": {
+    "status": "ok",
+    "word": "使",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8101,
+      "notebook": 1240
+    },
+    "rank": 298,
+    "source": "Hanzii"
+  },
+  "频": {
+    "status": "ok",
+    "word": "频",
+    "hskLevel": "",
+    "topicId": "9, 28, 30, 44",
+    "topicLabel": "Toán học · Vật lý và hóa học · Tin tức truyền hình và phát thanh · Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 673,
+      "notebook": 50
+    },
+    "rank": 6992,
+    "source": "Hanzii"
+  },
+  "率": {
+    "status": "ok",
+    "word": "率",
+    "hskLevel": "7-9",
+    "topicId": "27, 56, 70",
+    "topicLabel": "Tiền tệ · Mua sắm · Gia đình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2603,
+      "notebook": 369
+    },
+    "rank": 2054,
+    "source": "Hanzii"
+  },
+  "卡": {
+    "status": "ok",
+    "word": "卡",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3242,
+      "notebook": 532
+    },
+    "rank": 1547,
+    "source": "Hanzii"
+  },
+  "录": {
+    "status": "ok",
+    "word": "录",
+    "hskLevel": "3",
+    "topicId": "2, 15, 30, 41, 43, 68",
+    "topicLabel": "Âm nhạc · Thành công · Tin tức truyền hình và phát thanh · Pháp luật và công lý · Tội lỗi và hình phạt · Các môn thể thao khác",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1889,
+      "notebook": 213
+    },
+    "rank": 2854,
+    "source": "Hanzii"
+  },
+  "抄": {
+    "status": "ok",
+    "word": "抄",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1753,
+      "notebook": 538
+    },
+    "rank": 3060,
+    "source": "Hanzii"
+  },
+  "底": {
+    "status": "ok",
+    "word": "底",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3815,
+      "notebook": 507
+    },
+    "rank": 1264,
+    "source": "Hanzii"
+  },
+  "阳": {
+    "status": "ok",
+    "word": "阳",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2217,
+      "notebook": 159
+    },
+    "rank": 2431,
+    "source": "Hanzii"
+  },
+  "发": {
+    "status": "ok",
+    "word": "发",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6806,
+      "notebook": 1180
+    },
+    "rank": 441,
+    "source": "Hanzii"
+  },
+  "烫": {
+    "status": "ok",
+    "word": "烫",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2288,
+      "notebook": 701
+    },
+    "rank": 2352,
+    "source": "Hanzii"
+  },
+  "效": {
+    "status": "ok",
+    "word": "效",
+    "hskLevel": "",
+    "topicId": "73",
+    "topicLabel": "Nhân tố và tác động",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1311,
+      "notebook": 97
+    },
+    "rank": 4027,
+    "source": "Hanzii"
+  },
+  "制": {
+    "status": "ok",
+    "word": "制",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2284,
+      "notebook": 215
+    },
+    "rank": 2361,
+    "source": "Hanzii"
+  },
+  "影": {
+    "status": "ok",
+    "word": "影",
+    "hskLevel": "",
+    "topicId": "30, 72",
+    "topicLabel": "Tin tức truyền hình và phát thanh · Giải trí truyền thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2011,
+      "notebook": 192
+    },
+    "rank": 2691,
+    "source": "Hanzii"
+  },
+  "专": {
+    "status": "ok",
+    "word": "专",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1928,
+      "notebook": 222
+    },
+    "rank": 2809,
+    "source": "Hanzii"
+  },
+  "业": {
+    "status": "ok",
+    "word": "业",
+    "hskLevel": "7-9",
+    "topicId": "14, 67",
+    "topicLabel": "Kinh doanh · Sự nghiệp",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1848,
+      "notebook": 185
+    },
+    "rank": 2910,
+    "source": "Hanzii"
+  },
+  "镜": {
+    "status": "ok",
+    "word": "镜",
+    "hskLevel": "",
+    "topicId": "70",
+    "topicLabel": "Gia đình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1085,
+      "notebook": 95
+    },
+    "rank": 4772,
+    "source": "Hanzii"
+  },
+  "显": {
+    "status": "ok",
+    "word": "显",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1816,
+      "notebook": 229
+    },
+    "rank": 2953,
+    "source": "Hanzii"
+  },
+  "示": {
+    "status": "ok",
+    "word": "示",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1947,
+      "notebook": 249
+    },
+    "rank": 2786,
+    "source": "Hanzii"
+  },
+  "贴": {
+    "status": "ok",
+    "word": "贴",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3675,
+      "notebook": 887
+    },
+    "rank": 1337,
+    "source": "Hanzii"
+  },
+  "纸": {
+    "status": "ok",
+    "word": "纸",
+    "hskLevel": "2",
+    "topicId": "38, 55, 71",
+    "topicLabel": "Văn học và viết lách · Hội họa · Tôn giáo và lễ hội",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3729,
+      "notebook": 801
+    },
+    "rank": 1311,
+    "source": "Hanzii"
+  },
+  "旋": {
+    "status": "ok",
+    "word": "旋",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 779,
+      "notebook": 68
+    },
+    "rank": 6250,
+    "source": "Hanzii"
+  },
+  "转": {
+    "status": "ok",
+    "word": "转",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5291,
+      "notebook": 1003
+    },
+    "rank": 749,
+    "source": "Hanzii"
+  },
+  "拍": {
+    "status": "ok",
+    "word": "拍",
+    "hskLevel": "3",
+    "topicId": "6, 18, 43, 63, 72",
+    "topicLabel": "Thể thao · Chiến tranh và xung đột · Tội lỗi và hình phạt · Thực vật · Giải trí truyền thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5245,
+      "notebook": 1177
+    },
+    "rank": 761,
+    "source": "Hanzii"
+  },
+  "摄": {
+    "status": "ok",
+    "word": "摄",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 750,
+      "notebook": 46
+    },
+    "rank": 6419,
+    "source": "Hanzii"
+  },
+  "按": {
+    "status": "ok",
+    "word": "按",
+    "hskLevel": "3",
+    "topicId": "13",
+    "topicLabel": "Ý kiến và tranh luận",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5177,
+      "notebook": 754
+    },
+    "rank": 786,
+    "source": "Hanzii"
+  },
+  "键": {
+    "status": "ok",
+    "word": "键",
+    "hskLevel": "5",
+    "topicId": "2, 56",
+    "topicLabel": "Âm nhạc · Mua sắm",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 818,
+      "notebook": 117
+    },
+    "rank": 6012,
+    "source": "Hanzii"
+  },
+  "照": {
+    "status": "ok",
+    "word": "照",
+    "hskLevel": "3",
+    "topicId": "13",
+    "topicLabel": "Ý kiến và tranh luận",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4464,
+      "notebook": 674
+    },
+    "rank": 1000,
+    "source": "Hanzii"
+  },
+  "像": {
+    "status": "ok",
+    "word": "像",
+    "hskLevel": "2",
+    "topicId": "38",
+    "topicLabel": "Văn học và viết lách",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8720,
+      "notebook": 1637
+    },
+    "rank": 251,
+    "source": "Hanzii"
+  },
+  "屏": {
+    "status": "ok",
+    "word": "屏",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 747,
+      "notebook": 82
+    },
+    "rank": 6451,
+    "source": "Hanzii"
+  },
+  "触": {
+    "status": "ok",
+    "word": "触",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 858,
+      "notebook": 105
+    },
+    "rank": 5765,
+    "source": "Hanzii"
+  },
+  "载": {
+    "status": "ok",
+    "word": "载",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1892,
+      "notebook": 339
+    },
+    "rank": 2850,
+    "source": "Hanzii"
+  },
+  "连": {
+    "status": "ok",
+    "word": "连",
+    "hskLevel": "3",
+    "topicId": "18, 68",
+    "topicLabel": "Chiến tranh và xung đột · Các môn thể thao khác",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6458,
+      "notebook": 1275
+    },
+    "rank": 497,
+    "source": "Hanzii"
+  },
+  "接": {
+    "status": "ok",
+    "word": "接",
+    "hskLevel": "2",
+    "topicId": "6, 8, 43, 54, 62, 74",
+    "topicLabel": "Thể thao · Vận chuyển hàng không · Tội lỗi và hình phạt · Khó khăn và thất bại · Vấn đề sức khỏe · Phương tiện giao thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 14022,
+      "notebook": 2284
+    },
+    "rank": 42,
+    "source": "Hanzii"
+  },
+  "线": {
+    "status": "ok",
+    "word": "线",
+    "hskLevel": "3",
+    "topicId": "77",
+    "topicLabel": "Điện thoại, email, internet",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3923,
+      "notebook": 420
+    },
+    "rank": 1222,
+    "source": "Hanzii"
+  },
+  "激": {
+    "status": "ok",
+    "word": "激",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1356,
+      "notebook": 62
+    },
+    "rank": 3911,
+    "source": "Hanzii"
+  },
+  "活": {
+    "status": "ok",
+    "word": "活",
+    "hskLevel": "3",
+    "topicId": "2, 30, 35, 77",
+    "topicLabel": "Âm nhạc · Tin tức truyền hình và phát thanh · Kỹ thuật · Điện thoại, email, internet",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2898,
+      "notebook": 344
+    },
+    "rank": 1814,
+    "source": "Hanzii"
+  },
+  "往": {
+    "status": "ok",
+    "word": "往",
+    "hskLevel": "2",
+    "topicId": "11, 31, 44",
+    "topicLabel": "Ngôn ngữ · Lịch sử · Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8627,
+      "notebook": 1446
+    },
+    "rank": 263,
+    "source": "Hanzii"
+  },
+  "配": {
+    "status": "ok",
+    "word": "配",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3202,
+      "notebook": 402
+    },
+    "rank": 1574,
+    "source": "Hanzii"
+  },
+  "啥": {
+    "status": "ok",
+    "word": "啥",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1880,
+      "notebook": 405
+    },
+    "rank": 2866,
+    "source": "Hanzii"
+  },
+  "麦": {
+    "status": "ok",
+    "word": "麦",
+    "hskLevel": "",
+    "topicId": "34, 63, 66",
+    "topicLabel": "Thực phẩm · Thực vật · Nông nghiệp",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1204,
+      "notebook": 148
+    },
+    "rank": 4345,
+    "source": "Hanzii"
+  },
+  "夹": {
+    "status": "ok",
+    "word": "夹",
+    "hskLevel": "5",
+    "topicId": "60",
+    "topicLabel": "Máy tính",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3011,
+      "notebook": 486
+    },
+    "rank": 1727,
+    "source": "Hanzii"
+  },
+  "领": {
+    "status": "ok",
+    "word": "领",
+    "hskLevel": "3",
+    "topicId": "23",
+    "topicLabel": "Thời trang và phong cách",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3173,
+      "notebook": 454
+    },
+    "rank": 1595,
+    "source": "Hanzii"
+  },
+  "池": {
+    "status": "ok",
+    "word": "池",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1582,
+      "notebook": 202
+    },
+    "rank": 3385,
+    "source": "Hanzii"
+  },
+  "送": {
+    "status": "ok",
+    "word": "送",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 10089,
+      "notebook": 2071
+    },
+    "rank": 147,
+    "source": "Hanzii"
+  },
+  "持": {
+    "status": "ok",
+    "word": "持",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2413,
+      "notebook": 199
+    },
+    "rank": 2236,
+    "source": "Hanzii"
+  },
+  "反": {
+    "status": "ok",
+    "word": "反",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2352,
+      "notebook": 254
+    },
+    "rank": 2289,
+    "source": "Hanzii"
+  },
+  "防": {
+    "status": "ok",
+    "word": "防",
+    "hskLevel": "3",
+    "topicId": "6, 13, 18, 41",
+    "topicLabel": "Thể thao · Ý kiến và tranh luận · Chiến tranh và xung đột · Pháp luật và công lý",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1082,
+      "notebook": 145
+    },
+    "rank": 4782,
+    "source": "Hanzii"
+  },
+  "噪": {
+    "status": "ok",
+    "word": "噪",
+    "hskLevel": "",
+    "topicId": "60",
+    "topicLabel": "Máy tính",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 240,
+      "notebook": 17
+    },
+    "rank": 14215,
+    "source": "Hanzii"
+  },
+  "毛": {
+    "status": "ok",
+    "word": "毛",
+    "hskLevel": "1",
+    "topicId": "52, 69, 27",
+    "topicLabel": "Cơ thể · Ngoại hình · Tiền tệ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5024,
+      "notebook": 1367
+    },
+    "rank": 829,
+    "source": "Hanzii"
+  },
+  "充": {
+    "status": "ok",
+    "word": "充",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1762,
+      "notebook": 171
+    },
+    "rank": 3046,
+    "source": "Hanzii"
+  },
+  "丑": {
+    "status": "ok",
+    "word": "丑",
+    "hskLevel": "5",
+    "topicId": "69",
+    "topicLabel": "Ngoại hình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3358,
+      "notebook": 749
+    },
+    "rank": 1491,
+    "source": "Hanzii"
+  },
+  "保": {
+    "status": "ok",
+    "word": "保",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1956,
+      "notebook": 182
+    },
+    "rank": 2771,
+    "source": "Hanzii"
+  },
+  "修": {
+    "status": "ok",
+    "word": "修",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4049,
+      "notebook": 820
+    },
+    "rank": 1168,
+    "source": "Hanzii"
+  },
+  "壳": {
+    "status": "ok",
+    "word": "壳",
+    "hskLevel": "7-9",
+    "topicId": "1, 18, 40, 48, 49",
+    "topicLabel": "Kiến trúc · Chiến tranh và xung đột · Vận tải đường thủy · Động vật · Cá và động vật có vỏ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 907,
+      "notebook": 214
+    },
+    "rank": 5496,
+    "source": "Hanzii"
+  },
+  "研": {
+    "status": "ok",
+    "word": "研",
+    "hskLevel": "",
+    "topicId": "4, 16",
+    "topicLabel": "Nghiên cứu khoa học · Giáo dục",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1032,
+      "notebook": 68
+    },
+    "rank": 4959,
+    "source": "Hanzii"
+  },
+  "究": {
+    "status": "ok",
+    "word": "究",
+    "hskLevel": "",
+    "topicId": "4, 16",
+    "topicLabel": "Nghiên cứu khoa học · Giáo dục",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 959,
+      "notebook": 74
+    },
+    "rank": 5279,
+    "source": "Hanzii"
+  },
+  "款": {
+    "status": "ok",
+    "word": "款",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3172,
+      "notebook": 338
+    },
+    "rank": 1596,
+    "source": "Hanzii"
+  },
+  "入": {
+    "status": "ok",
+    "word": "入",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2145,
+      "notebook": 345
+    },
+    "rank": 2530,
+    "source": "Hanzii"
+  },
+  "插": {
+    "status": "ok",
+    "word": "插",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3886,
+      "notebook": 929
+    },
+    "rank": 1243,
+    "source": "Hanzii"
+  },
+  "否": {
+    "status": "ok",
+    "word": "否",
+    "hskLevel": "",
+    "topicId": "7, 13, 32",
+    "topicLabel": "Trao đổi thảo luận · Ý kiến và tranh luận · Hoài nghi và khẳng định",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2203,
+      "notebook": 200
+    },
+    "rank": 2450,
+    "source": "Hanzii"
+  },
+  "则": {
+    "status": "ok",
+    "word": "则",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6743,
+      "notebook": 792
+    },
+    "rank": 451,
+    "source": "Hanzii"
+  },
+  "法": {
+    "status": "ok",
+    "word": "法",
+    "hskLevel": "4",
+    "topicId": "4, 16, 33, 41, 57",
+    "topicLabel": "Nghiên cứu khoa học · Giáo dục · Chính trị · Pháp luật và công lý · Quyền hạn và nghĩa vụ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2930,
+      "notebook": 365
+    },
+    "rank": 1796,
+    "source": "Hanzii"
+  },
+  "办": {
+    "status": "ok",
+    "word": "办",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5141,
+      "notebook": 1020
+    },
+    "rank": 800,
+    "source": "Hanzii"
+  },
+  "将": {
+    "status": "ok",
+    "word": "将",
+    "hskLevel": "5",
+    "topicId": "27, 32, 41",
+    "topicLabel": "Tiền tệ · Hoài nghi và khẳng định · Pháp luật và công lý",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 11960,
+      "notebook": 1147
+    },
+    "rank": 79,
+    "source": "Hanzii"
+  },
+  "分": {
+    "status": "ok",
+    "word": "分",
+    "hskLevel": "1",
+    "topicId": "27",
+    "topicLabel": "Tiền tệ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8819,
+      "notebook": 2269
+    },
+    "rank": 245,
+    "source": "Hanzii"
+  },
+  "享": {
+    "status": "ok",
+    "word": "享",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1582,
+      "notebook": 137
+    },
+    "rank": 3386,
+    "source": "Hanzii"
+  },
+  "蛮": {
+    "status": "ok",
+    "word": "蛮",
+    "hskLevel": "7-9",
+    "topicId": "13",
+    "topicLabel": "Ý kiến và tranh luận",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1369,
+      "notebook": 411
+    },
+    "rank": 3878,
+    "source": "Hanzii"
+  },
+  "令": {
+    "status": "ok",
+    "word": "令",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3565,
+      "notebook": 470
+    },
+    "rank": 1385,
+    "source": "Hanzii"
+  },
+  "舍": {
+    "status": "ok",
+    "word": "舍",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2320,
+      "notebook": 192
+    },
+    "rank": 2320,
+    "source": "Hanzii"
+  },
+  "体": {
+    "status": "ok",
+    "word": "体",
+    "hskLevel": "",
+    "topicId": "23, 43, 52, 69, 76",
+    "topicLabel": "Thời trang và phong cách · Tội lỗi và hình phạt · Cơ thể · Ngoại hình · Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2462,
+      "notebook": 224
+    },
+    "rank": 2187,
+    "source": "Hanzii"
+  },
+  "贝": {
+    "status": "ok",
+    "word": "贝",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1880,
+      "notebook": 298
+    },
+    "rank": 2867,
+    "source": "Hanzii"
+  },
+  "雪": {
+    "status": "ok",
+    "word": "雪",
+    "hskLevel": "2",
+    "topicId": "46, 44",
+    "topicLabel": "Khí hậu · Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4927,
+      "notebook": 997
+    },
+    "rank": 860,
+    "source": "Hanzii"
+  },
+  "耳": {
+    "status": "ok",
+    "word": "耳",
+    "hskLevel": "",
+    "topicId": "52, 66",
+    "topicLabel": "Cơ thể · Nông nghiệp",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1944,
+      "notebook": 363
+    },
+    "rank": 2790,
+    "source": "Hanzii"
+  },
+  "环": {
+    "status": "ok",
+    "word": "环",
+    "hskLevel": "3",
+    "topicId": "74",
+    "topicLabel": "Phương tiện giao thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1968,
+      "notebook": 129
+    },
+    "rank": 2762,
+    "source": "Hanzii"
+  },
+  "掉": {
+    "status": "ok",
+    "word": "掉",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7379,
+      "notebook": 1540
+    },
+    "rank": 365,
+    "source": "Hanzii"
+  },
+  "难": {
+    "status": "ok",
+    "word": "难",
+    "hskLevel": "1",
+    "topicId": "54",
+    "topicLabel": "Khó khăn và thất bại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9429,
+      "notebook": 2267
+    },
+    "rank": 184,
+    "source": "Hanzii"
+  },
+  "过": {
+    "status": "ok",
+    "word": "过",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 12127,
+      "notebook": 2062
+    },
+    "rank": 75,
+    "source": "Hanzii"
+  },
+  "座": {
+    "status": "ok",
+    "word": "座",
+    "hskLevel": "2",
+    "topicId": "8, 33, 74",
+    "topicLabel": "Vận chuyển hàng không · Chính trị · Phương tiện giao thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4399,
+      "notebook": 770
+    },
+    "rank": 1026,
+    "source": "Hanzii"
+  },
+  "客": {
+    "status": "ok",
+    "word": "客",
+    "hskLevel": "",
+    "topicId": "19, 30",
+    "topicLabel": "Kỳ nghỉ · Tin tức truyền hình và phát thanh",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3905,
+      "notebook": 455
+    },
+    "rank": 1231,
+    "source": "Hanzii"
+  },
+  "急": {
+    "status": "ok",
+    "word": "急",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3768,
+      "notebook": 575
+    },
+    "rank": 1291,
+    "source": "Hanzii"
+  },
+  "余": {
+    "status": "ok",
+    "word": "余",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2758,
+      "notebook": 228
+    },
+    "rank": 1926,
+    "source": "Hanzii"
+  },
+  "超": {
+    "status": "ok",
+    "word": "超",
+    "hskLevel": "6",
+    "topicId": "76",
+    "topicLabel": "Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2670,
+      "notebook": 280
+    },
+    "rank": 1985,
+    "source": "Hanzii"
+  },
+  "比": {
+    "status": "ok",
+    "word": "比",
+    "hskLevel": "1",
+    "topicId": "51, 6",
+    "topicLabel": "Con người và xã hội · Thể thao",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6876,
+      "notebook": 1438
+    },
+    "rank": 429,
+    "source": "Hanzii"
+  },
+  "议": {
+    "status": "ok",
+    "word": "议",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1007,
+      "notebook": 78
+    },
+    "rank": 5057,
+    "source": "Hanzii"
+  },
+  "石": {
+    "status": "ok",
+    "word": "石",
+    "hskLevel": "",
+    "topicId": "1, 9, 23, 28",
+    "topicLabel": "Kiến trúc · Toán học · Thời trang và phong cách · Vật lý và hóa học",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1991,
+      "notebook": 393
+    },
+    "rank": 2724,
+    "source": "Hanzii"
+  },
+  "刍": {
+    "status": "ok",
+    "word": "刍",
+    "hskLevel": "",
+    "topicId": "63, 66",
+    "topicLabel": "Thực vật · Nông nghiệp",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 307,
+      "notebook": 14
+    },
+    "rank": 12153,
+    "source": "Hanzii"
+  },
+  "安": {
+    "status": "ok",
+    "word": "安",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3030,
+      "notebook": 325
+    },
+    "rank": 1710,
+    "source": "Hanzii"
+  },
+  "而": {
+    "status": "ok",
+    "word": "而",
+    "hskLevel": "4",
+    "topicId": "11",
+    "topicLabel": "Ngôn ngữ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7877,
+      "notebook": 1115
+    },
+    "rank": 321,
+    "source": "Hanzii"
+  },
+  "孝": {
+    "status": "ok",
+    "word": "孝",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1637,
+      "notebook": 188
+    },
+    "rank": 3268,
+    "source": "Hanzii"
+  },
+  "舌": {
+    "status": "ok",
+    "word": "舌",
+    "hskLevel": "",
+    "topicId": "23, 52",
+    "topicLabel": "Thời trang và phong cách · Cơ thể",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1633,
+      "notebook": 274
+    },
+    "rank": 3277,
+    "source": "Hanzii"
+  },
+  "莫": {
+    "status": "ok",
+    "word": "莫",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1911,
+      "notebook": 172
+    },
+    "rank": 2834,
+    "source": "Hanzii"
+  },
+  "氏": {
+    "status": "ok",
+    "word": "氏",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2531,
+      "notebook": 262
+    },
+    "rank": 2133,
+    "source": "Hanzii"
+  },
+  "京": {
+    "status": "ok",
+    "word": "京",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1820,
+      "notebook": 241
+    },
+    "rank": 2947,
+    "source": "Hanzii"
+  },
+  "景": {
+    "status": "ok",
+    "word": "景",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1416,
+      "notebook": 137
+    },
+    "rank": 3763,
+    "source": "Hanzii"
+  },
+  "吏": {
+    "status": "ok",
+    "word": "吏",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 385,
+      "notebook": 33
+    },
+    "rank": 10486,
+    "source": "Hanzii"
+  },
+  "止": {
+    "status": "ok",
+    "word": "止",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2365,
+      "notebook": 325
+    },
+    "rank": 2278,
+    "source": "Hanzii"
+  },
+  "勿": {
+    "status": "ok",
+    "word": "勿",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2831,
+      "notebook": 600
+    },
+    "rank": 1872,
+    "source": "Hanzii"
+  },
+  "匕": {
+    "status": "ok",
+    "word": "匕",
+    "hskLevel": "",
+    "topicId": "18",
+    "topicLabel": "Chiến tranh và xung đột",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1102,
+      "notebook": 223
+    },
+    "rank": 4723,
+    "source": "Hanzii"
+  },
+  "此": {
+    "status": "ok",
+    "word": "此",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3696,
+      "notebook": 409
+    },
+    "rank": 1325,
+    "source": "Hanzii"
+  },
+  "觜": {
+    "status": "ok",
+    "word": "觜",
+    "hskLevel": "",
+    "topicId": "5",
+    "topicLabel": "Không gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 195,
+      "notebook": 14
+    },
+    "rank": 16202,
+    "source": "Hanzii"
+  },
+  "建": {
+    "status": "ok",
+    "word": "建",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2825,
+      "notebook": 440
+    },
+    "rank": 1876,
+    "source": "Hanzii"
+  },
+  "丸": {
+    "status": "ok",
+    "word": "丸",
+    "hskLevel": "7-9",
+    "topicId": "29",
+    "topicLabel": "Y tế",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1189,
+      "notebook": 202
+    },
+    "rank": 4410,
+    "source": "Hanzii"
+  },
+  "执": {
+    "status": "ok",
+    "word": "执",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1896,
+      "notebook": 164
+    },
+    "rank": 2848,
+    "source": "Hanzii"
+  },
+  "臼": {
+    "status": "ok",
+    "word": "臼",
+    "hskLevel": "",
+    "topicId": "1, 4, 18",
+    "topicLabel": "Kiến trúc · Nghiên cứu khoa học · Chiến tranh và xung đột",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 408,
+      "notebook": 105
+    },
+    "rank": 10097,
+    "source": "Hanzii"
+  },
+  "千": {
+    "status": "ok",
+    "word": "千",
+    "hskLevel": "2",
+    "topicId": "9, 27",
+    "topicLabel": "Toán học · Tiền tệ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6574,
+      "notebook": 1565
+    },
+    "rank": 476,
+    "source": "Hanzii"
+  },
+  "且": {
+    "status": "ok",
+    "word": "且",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3259,
+      "notebook": 294
+    },
+    "rank": 1539,
+    "source": "Hanzii"
+  },
+  "方": {
+    "status": "ok",
+    "word": "方",
+    "hskLevel": "4",
+    "topicId": "1, 9, 13, 25, 47, 58, 64",
+    "topicLabel": "Kiến trúc · Toán học · Ý kiến và tranh luận · Màu sắc và hình dạng · Trò chơi và đồ chơi · Cảm xúc · Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4510,
+      "notebook": 562
+    },
+    "rank": 975,
+    "source": "Hanzii"
+  },
+  "卓": {
+    "status": "ok",
+    "word": "卓",
+    "hskLevel": "",
+    "topicId": "28",
+    "topicLabel": "Vật lý và hóa học",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 657,
+      "notebook": 45
+    },
+    "rank": 7124,
+    "source": "Hanzii"
+  },
+  "禸": {
+    "status": "ok",
+    "word": "禸",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 255,
+      "notebook": 94
+    },
+    "rank": 13683,
+    "source": "Hanzii"
+  },
+  "虫": {
+    "status": "ok",
+    "word": "虫",
+    "hskLevel": "",
+    "topicId": "61",
+    "topicLabel": "Côn trùng và sâu bọ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1529,
+      "notebook": 412
+    },
+    "rank": 3511,
+    "source": "Hanzii"
+  },
+  "争": {
+    "status": "ok",
+    "word": "争",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1683,
+      "notebook": 224
+    },
+    "rank": 3191,
+    "source": "Hanzii"
+  },
+  "召": {
+    "status": "ok",
+    "word": "召",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1019,
+      "notebook": 90
+    },
+    "rank": 5016,
+    "source": "Hanzii"
+  },
+  "级": {
+    "status": "ok",
+    "word": "级",
+    "hskLevel": "2",
+    "topicId": "16",
+    "topicLabel": "Giáo dục",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2808,
+      "notebook": 419
+    },
+    "rank": 1885,
+    "source": "Hanzii"
+  },
+  "及": {
+    "status": "ok",
+    "word": "及",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4915,
+      "notebook": 471
+    },
+    "rank": 865,
+    "source": "Hanzii"
+  },
+  "豕": {
+    "status": "ok",
+    "word": "豕",
+    "hskLevel": "",
+    "topicId": "48",
+    "topicLabel": "Động vật",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 753,
+      "notebook": 166
+    },
+    "rank": 6405,
+    "source": "Hanzii"
+  },
+  "免": {
+    "status": "ok",
+    "word": "免",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1675,
+      "notebook": 230
+    },
+    "rank": 3207,
+    "source": "Hanzii"
+  },
+  "尤": {
+    "status": "ok",
+    "word": "尤",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1564,
+      "notebook": 103
+    },
+    "rank": 3436,
+    "source": "Hanzii"
+  },
+  "跟": {
+    "status": "ok",
+    "word": "跟",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 12820,
+      "notebook": 2166
+    },
+    "rank": 61,
+    "source": "Hanzii"
+  },
+  "艮": {
+    "status": "ok",
+    "word": "艮",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1758,
+      "notebook": 211
+    },
+    "rank": 3052,
+    "source": "Hanzii"
+  },
+  "包": {
+    "status": "ok",
+    "word": "包",
+    "hskLevel": "1",
+    "topicId": "10, 23, 56",
+    "topicLabel": "Sở thích và quyết định · Thời trang và phong cách · Mua sắm",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6357,
+      "notebook": 1312
+    },
+    "rank": 512,
+    "source": "Hanzii"
+  },
+  "垂": {
+    "status": "ok",
+    "word": "垂",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1949,
+      "notebook": 171
+    },
+    "rank": 2784,
+    "source": "Hanzii"
+  },
+  "糸": {
+    "status": "ok",
+    "word": "糸",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1043,
+      "notebook": 227
+    },
+    "rank": 4929,
+    "source": "Hanzii"
+  },
+  "立": {
+    "status": "ok",
+    "word": "立",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2755,
+      "notebook": 374
+    },
+    "rank": 1929,
+    "source": "Hanzii"
+  },
+  "云": {
+    "status": "ok",
+    "word": "云",
+    "hskLevel": "2",
+    "topicId": "46, 58",
+    "topicLabel": "Khí hậu · Cảm xúc",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4059,
+      "notebook": 765
+    },
+    "rank": 1164,
+    "source": "Hanzii"
+  },
+  "呆": {
+    "status": "ok",
+    "word": "呆",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3980,
+      "notebook": 650
+    },
+    "rank": 1195,
+    "source": "Hanzii"
+  },
+  "亡": {
+    "status": "ok",
+    "word": "亡",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1240,
+      "notebook": 143
+    },
+    "rank": 4225,
+    "source": "Hanzii"
+  },
+  "壮": {
+    "status": "ok",
+    "word": "壮",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1008,
+      "notebook": 192
+    },
+    "rank": 5054,
+    "source": "Hanzii"
+  },
+  "史": {
+    "status": "ok",
+    "word": "史",
+    "hskLevel": "",
+    "topicId": "16, 31, 77",
+    "topicLabel": "Giáo dục · Lịch sử · Điện thoại, email, internet",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 938,
+      "notebook": 91
+    },
+    "rank": 5356,
+    "source": "Hanzii"
+  },
+  "穴": {
+    "status": "ok",
+    "word": "穴",
+    "hskLevel": "",
+    "topicId": "52",
+    "topicLabel": "Cơ thể",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 974,
+      "notebook": 236
+    },
+    "rank": 5209,
+    "source": "Hanzii"
+  },
+  "欠": {
+    "status": "ok",
+    "word": "欠",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4279,
+      "notebook": 883
+    },
+    "rank": 1080,
+    "source": "Hanzii"
+  },
+  "戋": {
+    "status": "ok",
+    "word": "戋",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 741,
+      "notebook": 40
+    },
+    "rank": 6496,
+    "source": "Hanzii"
+  },
+  "附": {
+    "status": "ok",
+    "word": "附",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1615,
+      "notebook": 128
+    },
+    "rank": 3326,
+    "source": "Hanzii"
+  },
+  "付": {
+    "status": "ok",
+    "word": "付",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3343,
+      "notebook": 670
+    },
+    "rank": 1500,
+    "source": "Hanzii"
+  },
+  "基": {
+    "status": "ok",
+    "word": "基",
+    "hskLevel": "",
+    "topicId": "6, 18, 64",
+    "topicLabel": "Thể thao · Chiến tranh và xung đột · Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1291,
+      "notebook": 57
+    },
+    "rank": 4083,
+    "source": "Hanzii"
+  },
+  "康": {
+    "status": "ok",
+    "word": "康",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 882,
+      "notebook": 90
+    },
+    "rank": 5635,
+    "source": "Hanzii"
+  },
+  "复": {
+    "status": "ok",
+    "word": "复",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2413,
+      "notebook": 164
+    },
+    "rank": 2235,
+    "source": "Hanzii"
+  },
+  "声": {
+    "status": "ok",
+    "word": "声",
+    "hskLevel": "5",
+    "topicId": "2, 11, 13",
+    "topicLabel": "Âm nhạc · Ngôn ngữ · Ý kiến và tranh luận",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2666,
+      "notebook": 409
+    },
+    "rank": 1988,
+    "source": "Hanzii"
+  },
+  "给": {
+    "status": "ok",
+    "word": "给",
+    "hskLevel": "1",
+    "topicId": "7, 27, 59, 62",
+    "topicLabel": "Trao đổi thảo luận · Tiền tệ · Vấn đề xã hội · Vấn đề sức khỏe",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 13345,
+      "notebook": 2555
+    },
+    "rank": 49,
+    "source": "Hanzii"
+  },
+  "鼓": {
+    "status": "ok",
+    "word": "鼓",
+    "hskLevel": "5",
+    "topicId": "2",
+    "topicLabel": "Âm nhạc",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1529,
+      "notebook": 224
+    },
+    "rank": 3514,
+    "source": "Hanzii"
+  },
+  "励": {
+    "status": "ok",
+    "word": "励",
+    "hskLevel": "",
+    "topicId": "7",
+    "topicLabel": "Trao đổi thảo luận",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 220,
+      "notebook": 26
+    },
+    "rank": 15022,
+    "source": "Hanzii"
+  },
+  "支": {
+    "status": "ok",
+    "word": "支",
+    "hskLevel": "3",
+    "topicId": "21, 63, 65, 74",
+    "topicLabel": "Địa lý · Thực vật · Gia đình · Phương tiện giao thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7903,
+      "notebook": 1378
+    },
+    "rank": 318,
+    "source": "Hanzii"
+  },
+  "母": {
+    "status": "ok",
+    "word": "母",
+    "hskLevel": "6",
+    "topicId": "42, 65",
+    "topicLabel": "Giai đoạn cuộc đời · Gia đình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1237,
+      "notebook": 191
+    },
+    "rank": 4238,
+    "source": "Hanzii"
+  },
+  "校": {
+    "status": "ok",
+    "word": "校",
+    "hskLevel": "",
+    "topicId": "1, 16, 49, 55",
+    "topicLabel": "Kiến trúc · Giáo dục · Cá và động vật có vỏ · Hội họa",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3140,
+      "notebook": 274
+    },
+    "rank": 1620,
+    "source": "Hanzii"
+  },
+  "管": {
+    "status": "ok",
+    "word": "管",
+    "hskLevel": "3",
+    "topicId": "30, 74",
+    "topicLabel": "Tin tức truyền hình và phát thanh · Phương tiện giao thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2944,
+      "notebook": 321
+    },
+    "rank": 1785,
+    "source": "Hanzii"
+  },
+  "培": {
+    "status": "ok",
+    "word": "培",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 609,
+      "notebook": 34
+    },
+    "rank": 7535,
+    "source": "Hanzii"
+  },
+  "育": {
+    "status": "ok",
+    "word": "育",
+    "hskLevel": "",
+    "topicId": "16, 42, 53",
+    "topicLabel": "Giáo dục · Giai đoạn cuộc đời · Sinh học",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1280,
+      "notebook": 118
+    },
+    "rank": 4113,
+    "source": "Hanzii"
+  },
+  "隶": {
+    "status": "ok",
+    "word": "隶",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 460,
+      "notebook": 98
+    },
+    "rank": 9291,
+    "source": "Hanzii"
+  },
+  "亲": {
+    "status": "ok",
+    "word": "亲",
+    "hskLevel": "3",
+    "topicId": "33",
+    "topicLabel": "Chính trị",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4364,
+      "notebook": 443
+    },
+    "rank": 1045,
+    "source": "Hanzii"
+  },
+  "帮": {
+    "status": "ok",
+    "word": "帮",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8390,
+      "notebook": 1828
+    },
+    "rank": 278,
+    "source": "Hanzii"
+  },
+  "仑": {
+    "status": "ok",
+    "word": "仑",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 240,
+      "notebook": 19
+    },
+    "rank": 14224,
+    "source": "Hanzii"
+  },
+  "庄": {
+    "status": "ok",
+    "word": "庄",
+    "hskLevel": "",
+    "topicId": "21",
+    "topicLabel": "Địa lý",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1564,
+      "notebook": 69
+    },
+    "rank": 3437,
+    "source": "Hanzii"
+  },
+  "远": {
+    "status": "ok",
+    "word": "远",
+    "hskLevel": "1",
+    "topicId": "44",
+    "topicLabel": "Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7152,
+      "notebook": 1722
+    },
+    "rank": 394,
+    "source": "Hanzii"
+  },
+  "冷": {
+    "status": "ok",
+    "word": "冷",
+    "hskLevel": "1",
+    "topicId": "21, 32, 46, 62, 44",
+    "topicLabel": "Địa lý · Hoài nghi và khẳng định · Khí hậu · Vấn đề sức khỏe · Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7575,
+      "notebook": 2017
+    },
+    "rank": 345,
+    "source": "Hanzii"
+  },
+  "步": {
+    "status": "ok",
+    "word": "步",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2157,
+      "notebook": 360
+    },
+    "rank": 2510,
+    "source": "Hanzii"
+  },
+  "自": {
+    "status": "ok",
+    "word": "自",
+    "hskLevel": "4",
+    "topicId": "44",
+    "topicLabel": "Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4534,
+      "notebook": 431
+    },
+    "rank": 967,
+    "source": "Hanzii"
+  },
+  "骑": {
+    "status": "ok",
+    "word": "骑",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6688,
+      "notebook": 1760
+    },
+    "rank": 462,
+    "source": "Hanzii"
+  },
+  "放": {
+    "status": "ok",
+    "word": "放",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9651,
+      "notebook": 1662
+    },
+    "rank": 169,
+    "source": "Hanzii"
+  },
+  "湖": {
+    "status": "ok",
+    "word": "湖",
+    "hskLevel": "2",
+    "topicId": "21",
+    "topicLabel": "Địa lý",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2151,
+      "notebook": 596
+    },
+    "rank": 2524,
+    "source": "Hanzii"
+  },
+  "散": {
+    "status": "ok",
+    "word": "散",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3067,
+      "notebook": 396
+    },
+    "rank": 1674,
+    "source": "Hanzii"
+  },
+  "店": {
+    "status": "ok",
+    "word": "店",
+    "hskLevel": "2",
+    "topicId": "19, 56",
+    "topicLabel": "Kỳ nghỉ · Mua sắm",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3130,
+      "notebook": 494
+    },
+    "rank": 1626,
+    "source": "Hanzii"
+  },
+  "碗": {
+    "status": "ok",
+    "word": "碗",
+    "hskLevel": "2",
+    "topicId": "6, 20, 47",
+    "topicLabel": "Thể thao · Nấu ăn và chế độ ăn uống · Trò chơi và đồ chơi",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8374,
+      "notebook": 2031
+    },
+    "rank": 279,
+    "source": "Hanzii"
+  },
+  "杯": {
+    "status": "ok",
+    "word": "杯",
+    "hskLevel": "1",
+    "topicId": "6",
+    "topicLabel": "Thể thao",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5637,
+      "notebook": 1455
+    },
+    "rank": 664,
+    "source": "Hanzii"
+  },
+  "汁": {
+    "status": "ok",
+    "word": "汁",
+    "hskLevel": "7-9",
+    "topicId": "36",
+    "topicLabel": "Thức uống có cồn",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1402,
+      "notebook": 171
+    },
+    "rank": 3799,
+    "source": "Hanzii"
+  },
+  "平": {
+    "status": "ok",
+    "word": "平",
+    "hskLevel": "2",
+    "topicId": "1, 2, 13, 14, 21, 23, 25, 36, 70, 76",
+    "topicLabel": "Kiến trúc · Âm nhạc · Ý kiến và tranh luận · Kinh doanh · Địa lý · Thời trang và phong cách · Màu sắc và hình dạng · Thức uống có cồn · Gia đình · Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3474,
+      "notebook": 441
+    },
+    "rank": 1427,
+    "source": "Hanzii"
+  },
+  "鸡": {
+    "status": "ok",
+    "word": "鸡",
+    "hskLevel": "2",
+    "topicId": "17, 34",
+    "topicLabel": "Loài chim · Thực phẩm",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3175,
+      "notebook": 1007
+    },
+    "rank": 1591,
+    "source": "Hanzii"
+  },
+  "青": {
+    "status": "ok",
+    "word": "青",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3566,
+      "notebook": 404
+    },
+    "rank": 1383,
+    "source": "Hanzii"
+  },
+  "饿": {
+    "status": "ok",
+    "word": "饿",
+    "hskLevel": "1",
+    "topicId": "58, 70",
+    "topicLabel": "Cảm xúc · Gia đình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5891,
+      "notebook": 1863
+    },
+    "rank": 604,
+    "source": "Hanzii"
+  },
+  "词": {
+    "status": "ok",
+    "word": "词",
+    "hskLevel": "2",
+    "topicId": "2, 11, 38, 71",
+    "topicLabel": "Âm nhạc · Ngôn ngữ · Văn học và viết lách · Tôn giáo và lễ hội",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3726,
+      "notebook": 474
+    },
+    "rank": 1313,
+    "source": "Hanzii"
+  },
+  "作": {
+    "status": "ok",
+    "word": "作",
+    "hskLevel": "6",
+    "topicId": "38",
+    "topicLabel": "Văn học và viết lách",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3479,
+      "notebook": 315
+    },
+    "rank": 1425,
+    "source": "Hanzii"
+  },
+  "决": {
+    "status": "ok",
+    "word": "决",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1320,
+      "notebook": 93
+    },
+    "rank": 4001,
+    "source": "Hanzii"
+  },
+  "网": {
+    "status": "ok",
+    "word": "网",
+    "hskLevel": "2",
+    "topicId": "14, 30, 60",
+    "topicLabel": "Kinh doanh · Tin tức truyền hình và phát thanh · Máy tính",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1936,
+      "notebook": 431
+    },
+    "rank": 2803,
+    "source": "Hanzii"
+  },
+  "柿": {
+    "status": "ok",
+    "word": "柿",
+    "hskLevel": "",
+    "topicId": "34",
+    "topicLabel": "Thực phẩm",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 475,
+      "notebook": 26
+    },
+    "rank": 9075,
+    "source": "Hanzii"
+  },
+  "蛋": {
+    "status": "ok",
+    "word": "蛋",
+    "hskLevel": "2",
+    "topicId": "17, 34, 49, 53, 61",
+    "topicLabel": "Loài chim · Thực phẩm · Cá và động vật có vỏ · Sinh học · Côn trùng và sâu bọ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2408,
+      "notebook": 561
+    },
+    "rank": 2240,
+    "source": "Hanzii"
+  },
+  "简": {
+    "status": "ok",
+    "word": "简",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1132,
+      "notebook": 57
+    },
+    "rank": 4614,
+    "source": "Hanzii"
+  },
+  "葱": {
+    "status": "ok",
+    "word": "葱",
+    "hskLevel": "7-9",
+    "topicId": "34",
+    "topicLabel": "Thực phẩm",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1076,
+      "notebook": 327
+    },
+    "rank": 4809,
+    "source": "Hanzii"
+  },
+  "盐": {
+    "status": "ok",
+    "word": "盐",
+    "hskLevel": "4",
+    "topicId": "20, 28, 34",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Vật lý và hóa học · Thực phẩm",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3122,
+      "notebook": 1096
+    },
+    "rank": 1632,
+    "source": "Hanzii"
+  },
+  "共": {
+    "status": "ok",
+    "word": "共",
+    "hskLevel": "4",
+    "topicId": "11",
+    "topicLabel": "Ngôn ngữ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2163,
+      "notebook": 230
+    },
+    "rank": 2504,
+    "source": "Hanzii"
+  },
+  "花": {
+    "status": "ok",
+    "word": "花",
+    "hskLevel": "1",
+    "topicId": "15, 63",
+    "topicLabel": "Thành công · Thực vật",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9209,
+      "notebook": 1864
+    },
+    "rank": 216,
+    "source": "Hanzii"
+  },
+  "块": {
+    "status": "ok",
+    "word": "块",
+    "hskLevel": "1",
+    "topicId": "2, 30, 47, 27",
+    "topicLabel": "Âm nhạc · Tin tức truyền hình và phát thanh · Trò chơi và đồ chơi · Tiền tệ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 12330,
+      "notebook": 2305
+    },
+    "rank": 70,
+    "source": "Hanzii"
+  },
+  "洗": {
+    "status": "ok",
+    "word": "洗",
+    "hskLevel": "1",
+    "topicId": "20",
+    "topicLabel": "Nấu ăn và chế độ ăn uống",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5660,
+      "notebook": 1269
+    },
+    "rank": 662,
+    "source": "Hanzii"
+  },
+  "刚": {
+    "status": "ok",
+    "word": "刚",
+    "hskLevel": "2",
+    "topicId": "13, 44, 64",
+    "topicLabel": "Ý kiến và tranh luận · Thời gian · Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7307,
+      "notebook": 1501
+    },
+    "rank": 374,
+    "source": "Hanzii"
+  },
+  "紧": {
+    "status": "ok",
+    "word": "紧",
+    "hskLevel": "3",
+    "topicId": "23, 58",
+    "topicLabel": "Thời trang và phong cách · Cảm xúc",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2961,
+      "notebook": 519
+    },
+    "rank": 1770,
+    "source": "Hanzii"
+  },
+  "张": {
+    "status": "ok",
+    "word": "张",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 10134,
+      "notebook": 1729
+    },
+    "rank": 141,
+    "source": "Hanzii"
+  },
+  "担": {
+    "status": "ok",
+    "word": "担",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1285,
+      "notebook": 103
+    },
+    "rank": 4103,
+    "source": "Hanzii"
+  },
+  "错": {
+    "status": "ok",
+    "word": "错",
+    "hskLevel": "1",
+    "topicId": "43, 64",
+    "topicLabel": "Tội lỗi và hình phạt · Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 10600,
+      "notebook": 1474
+    },
+    "rank": 128,
+    "source": "Hanzii"
+  },
+  "仅": {
+    "status": "ok",
+    "word": "仅",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3092,
+      "notebook": 378
+    },
+    "rank": 1651,
+    "source": "Hanzii"
+  },
+  "脸": {
+    "status": "ok",
+    "word": "脸",
+    "hskLevel": "2",
+    "topicId": "1, 52",
+    "topicLabel": "Kiến trúc · Cơ thể",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3842,
+      "notebook": 995
+    },
+    "rank": 1256,
+    "source": "Hanzii"
+  },
+  "祝": {
+    "status": "ok",
+    "word": "祝",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3817,
+      "notebook": 1091
+    },
+    "rank": 1261,
+    "source": "Hanzii"
+  },
+  "感": {
+    "status": "ok",
+    "word": "感",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3163,
+      "notebook": 289
+    },
+    "rank": 1601,
+    "source": "Hanzii"
+  },
+  "谢": {
+    "status": "ok",
+    "word": "谢",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4371,
+      "notebook": 442
+    },
+    "rank": 1035,
+    "source": "Hanzii"
+  },
+  "顾": {
+    "status": "ok",
+    "word": "顾",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2227,
+      "notebook": 192
+    },
+    "rank": 2420,
+    "source": "Hanzii"
+  },
+  "作业": {
+    "status": "ok",
+    "word": "作业",
+    "hskLevel": "2",
+    "topicId": "14, 29, 60",
+    "topicLabel": "Kinh doanh · Y tế · Máy tính",
+    "wordType": "Từ ghép",
+    "popularity": {
+      "search": 6982,
+      "notebook": 1707
+    },
+    "rank": 413,
+    "source": "Hanzii"
+  },
+  "遇": {
+    "status": "ok",
+    "word": "遇",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2988,
+      "notebook": 296
+    },
+    "rank": 1746,
+    "source": "Hanzii"
+  },
+  "除": {
+    "status": "ok",
+    "word": "除",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3139,
+      "notebook": 497
+    },
+    "rank": 1622,
+    "source": "Hanzii"
+  },
+  "蔬": {
+    "status": "ok",
+    "word": "蔬",
+    "hskLevel": "",
+    "topicId": "20, 34, 63",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Thực phẩm · Thực vật",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 776,
+      "notebook": 70
+    },
+    "rank": 6273,
+    "source": "Hanzii"
+  },
+  "务": {
+    "status": "ok",
+    "word": "务",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1378,
+      "notebook": 105
+    },
+    "rank": 3859,
+    "source": "Hanzii"
+  },
+  "员": {
+    "status": "ok",
+    "word": "员",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1944,
+      "notebook": 218
+    },
+    "rank": 2792,
+    "source": "Hanzii"
+  },
+  "情": {
+    "status": "ok",
+    "word": "情",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3395,
+      "notebook": 274
+    },
+    "rank": 1468,
+    "source": "Hanzii"
+  },
+  "满": {
+    "status": "ok",
+    "word": "满",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4732,
+      "notebook": 1107
+    },
+    "rank": 910,
+    "source": "Hanzii"
+  },
+  "准": {
+    "status": "ok",
+    "word": "准",
+    "hskLevel": "3",
+    "topicId": "7, 57",
+    "topicLabel": "Trao đổi thảo luận · Quyền hạn và nghĩa vụ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3558,
+      "notebook": 615
+    },
+    "rank": 1389,
+    "source": "Hanzii"
+  },
+  "备": {
+    "status": "ok",
+    "word": "备",
+    "hskLevel": "",
+    "topicId": "64",
+    "topicLabel": "Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1445,
+      "notebook": 113
+    },
+    "rank": 3686,
+    "source": "Hanzii"
+  },
+  "东": {
+    "status": "ok",
+    "word": "东",
+    "hskLevel": "1",
+    "topicId": "21, 46",
+    "topicLabel": "Địa lý · Khí hậu",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3419,
+      "notebook": 764
+    },
+    "rank": 1460,
+    "source": "Hanzii"
+  },
+  "澡": {
+    "status": "ok",
+    "word": "澡",
+    "hskLevel": "",
+    "topicId": "31, 70",
+    "topicLabel": "Lịch sử · Gia đình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1262,
+      "notebook": 104
+    },
+    "rank": 4174,
+    "source": "Hanzii"
+  },
+  "收": {
+    "status": "ok",
+    "word": "收",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5569,
+      "notebook": 1032
+    },
+    "rank": 684,
+    "source": "Hanzii"
+  },
+  "拾": {
+    "status": "ok",
+    "word": "拾",
+    "hskLevel": "5",
+    "topicId": "11",
+    "topicLabel": "Ngôn ngữ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1952,
+      "notebook": 331
+    },
+    "rank": 2780,
+    "source": "Hanzii"
+  },
+  "伴": {
+    "status": "ok",
+    "word": "伴",
+    "hskLevel": "7-9",
+    "topicId": "51, 65",
+    "topicLabel": "Con người và xã hội · Gia đình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1075,
+      "notebook": 181
+    },
+    "rank": 4811,
+    "source": "Hanzii"
+  },
+  "聊": {
+    "status": "ok",
+    "word": "聊",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3233,
+      "notebook": 362
+    },
+    "rank": 1557,
+    "source": "Hanzii"
+  },
+  "旅": {
+    "status": "ok",
+    "word": "旅",
+    "hskLevel": "",
+    "topicId": "19, 18",
+    "topicLabel": "Kỳ nghỉ · Chiến tranh và xung đột",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3076,
+      "notebook": 141
+    },
+    "rank": 1663,
+    "source": "Hanzii"
+  },
+  "程": {
+    "status": "ok",
+    "word": "程",
+    "hskLevel": "",
+    "topicId": "4, 29",
+    "topicLabel": "Nghiên cứu khoa học · Y tế",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2168,
+      "notebook": 136
+    },
+    "rank": 2496,
+    "source": "Hanzii"
+  },
+  "实": {
+    "status": "ok",
+    "word": "实",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2840,
+      "notebook": 214
+    },
+    "rank": 1863,
+    "source": "Hanzii"
+  },
+  "度": {
+    "status": "ok",
+    "word": "度",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4676,
+      "notebook": 1169
+    },
+    "rank": 922,
+    "source": "Hanzii"
+  },
+  "假": {
+    "status": "ok",
+    "word": "假",
+    "hskLevel": "2",
+    "topicId": "43, 55, 64",
+    "topicLabel": "Tội lỗi và hình phạt · Hội họa · Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4951,
+      "notebook": 852
+    },
+    "rank": 852,
+    "source": "Hanzii"
+  },
+  "箱": {
+    "status": "ok",
+    "word": "箱",
+    "hskLevel": "4",
+    "topicId": "6, 30, 68",
+    "topicLabel": "Thể thao · Tin tức truyền hình và phát thanh · Các môn thể thao khác",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2114,
+      "notebook": 318
+    },
+    "rank": 2565,
+    "source": "Hanzii"
+  },
+  "乱": {
+    "status": "ok",
+    "word": "乱",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3763,
+      "notebook": 1290
+    },
+    "rank": 1295,
+    "source": "Hanzii"
+  },
+  "类": {
+    "status": "ok",
+    "word": "类",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2166,
+      "notebook": 394
+    },
+    "rank": 2500,
+    "source": "Hanzii"
+  },
+  "护": {
+    "status": "ok",
+    "word": "护",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1029,
+      "notebook": 123
+    },
+    "rank": 4973,
+    "source": "Hanzii"
+  },
+  "肤": {
+    "status": "ok",
+    "word": "肤",
+    "hskLevel": "",
+    "topicId": "34, 52, 60, 69, 77",
+    "topicLabel": "Thực phẩm · Cơ thể · Máy tính · Ngoại hình · Điện thoại, email, internet",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 352,
+      "notebook": 32
+    },
+    "rank": 11103,
+    "source": "Hanzii"
+  },
+  "整": {
+    "status": "ok",
+    "word": "整",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4618,
+      "notebook": 734
+    },
+    "rank": 934,
+    "source": "Hanzii"
+  },
+  "占": {
+    "status": "ok",
+    "word": "占",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3144,
+      "notebook": 684
+    },
+    "rank": 1616,
+    "source": "Hanzii"
+  },
+  "卷": {
+    "status": "ok",
+    "word": "卷",
+    "hskLevel": "4",
+    "topicId": "11, 34, 40",
+    "topicLabel": "Ngôn ngữ · Thực phẩm · Vận tải đường thủy",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4040,
+      "notebook": 532
+    },
+    "rank": 1173,
+    "source": "Hanzii"
+  },
+  "叠": {
+    "status": "ok",
+    "word": "叠",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1337,
+      "notebook": 274
+    },
+    "rank": 3964,
+    "source": "Hanzii"
+  },
+  "铺": {
+    "status": "ok",
+    "word": "铺",
+    "hskLevel": "6",
+    "topicId": "56",
+    "topicLabel": "Mua sắm",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3423,
+      "notebook": 745
+    },
+    "rank": 1454,
+    "source": "Hanzii"
+  },
+  "乘": {
+    "status": "ok",
+    "word": "乘",
+    "hskLevel": "5",
+    "topicId": "9, 73",
+    "topicLabel": "Toán học · Nhân tố và tác động",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5316,
+      "notebook": 760
+    },
+    "rank": 738,
+    "source": "Hanzii"
+  },
+  "考": {
+    "status": "ok",
+    "word": "考",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3144,
+      "notebook": 474
+    },
+    "rank": 1618,
+    "source": "Hanzii"
+  },
+  "抽": {
+    "status": "ok",
+    "word": "抽",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4528,
+      "notebook": 783
+    },
+    "rank": 969,
+    "source": "Hanzii"
+  },
+  "由": {
+    "status": "ok",
+    "word": "由",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5412,
+      "notebook": 837
+    },
+    "rank": 718,
+    "source": "Hanzii"
+  },
+  "扁": {
+    "status": "ok",
+    "word": "扁",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1602,
+      "notebook": 342
+    },
+    "rank": 3340,
+    "source": "Hanzii"
+  },
+  "练": {
+    "status": "ok",
+    "word": "练",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2482,
+      "notebook": 388
+    },
+    "rank": 2173,
+    "source": "Hanzii"
+  },
+  "查": {
+    "status": "ok",
+    "word": "查",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3948,
+      "notebook": 1135
+    },
+    "rank": 1209,
+    "source": "Hanzii"
+  },
+  "旦": {
+    "status": "ok",
+    "word": "旦",
+    "hskLevel": "",
+    "topicId": "44",
+    "topicLabel": "Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1006,
+      "notebook": 102
+    },
+    "rank": 5060,
+    "source": "Hanzii"
+  },
+  "限": {
+    "status": "ok",
+    "word": "限",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2499,
+      "notebook": 346
+    },
+    "rank": 2166,
+    "source": "Hanzii"
+  },
+  "皱": {
+    "status": "ok",
+    "word": "皱",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 893,
+      "notebook": 224
+    },
+    "rank": 5568,
+    "source": "Hanzii"
+  },
+  "变": {
+    "status": "ok",
+    "word": "变",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4138,
+      "notebook": 849
+    },
+    "rank": 1135,
+    "source": "Hanzii"
+  },
+  "皮": {
+    "status": "ok",
+    "word": "皮",
+    "hskLevel": "3",
+    "topicId": "34, 52, 60, 69, 77",
+    "topicLabel": "Thực phẩm · Cơ thể · Máy tính · Ngoại hình · Điện thoại, email, internet",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2812,
+      "notebook": 471
+    },
+    "rank": 1883,
+    "source": "Hanzii"
+  },
+  "塞": {
+    "status": "ok",
+    "word": "塞",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2487,
+      "notebook": 553
+    },
+    "rank": 2169,
+    "source": "Hanzii"
+  },
+  "袜": {
+    "status": "ok",
+    "word": "袜",
+    "hskLevel": "",
+    "topicId": "23",
+    "topicLabel": "Thời trang và phong cách",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 708,
+      "notebook": 90
+    },
+    "rank": 6719,
+    "source": "Hanzii"
+  },
+  "缝": {
+    "status": "ok",
+    "word": "缝",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1223,
+      "notebook": 272
+    },
+    "rank": 4279,
+    "source": "Hanzii"
+  },
+  "隙": {
+    "status": "ok",
+    "word": "隙",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 312,
+      "notebook": 44
+    },
+    "rank": 12018,
+    "source": "Hanzii"
+  },
+  "瓶": {
+    "status": "ok",
+    "word": "瓶",
+    "hskLevel": "2",
+    "topicId": "20, 42, 64",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Giai đoạn cuộc đời · Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6717,
+      "notebook": 1479
+    },
+    "rank": 456,
+    "source": "Hanzii"
+  },
+  "品": {
+    "status": "ok",
+    "word": "品",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1913,
+      "notebook": 229
+    },
+    "rank": 2830,
+    "source": "Hanzii"
+  },
+  "省": {
+    "status": "ok",
+    "word": "省",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5376,
+      "notebook": 1142
+    },
+    "rank": 723,
+    "source": "Hanzii"
+  },
+  "移": {
+    "status": "ok",
+    "word": "移",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1443,
+      "notebook": 202
+    },
+    "rank": 3691,
+    "source": "Hanzii"
+  },
+  "硬": {
+    "status": "ok",
+    "word": "硬",
+    "hskLevel": "5",
+    "topicId": "11, 46, 54, 67",
+    "topicLabel": "Ngôn ngữ · Khí hậu · Khó khăn và thất bại · Sự nghiệp",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3380,
+      "notebook": 895
+    },
+    "rank": 1474,
+    "source": "Hanzii"
+  },
+  "盘": {
+    "status": "ok",
+    "word": "盘",
+    "hskLevel": "4",
+    "topicId": "5, 20",
+    "topicLabel": "Không gian · Nấu ăn và chế độ ăn uống",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2694,
+      "notebook": 469
+    },
+    "rank": 1970,
+    "source": "Hanzii"
+  },
+  "摔": {
+    "status": "ok",
+    "word": "摔",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4320,
+      "notebook": 824
+    },
+    "rank": 1060,
+    "source": "Hanzii"
+  },
+  "裹": {
+    "status": "ok",
+    "word": "裹",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 876,
+      "notebook": 192
+    },
+    "rank": 5658,
+    "source": "Hanzii"
+  },
+  "袋": {
+    "status": "ok",
+    "word": "袋",
+    "hskLevel": "4",
+    "topicId": "10, 23, 56",
+    "topicLabel": "Sở thích và quyết định · Thời trang và phong cách · Mua sắm",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2336,
+      "notebook": 538
+    },
+    "rank": 2305,
+    "source": "Hanzii"
+  },
+  "漏": {
+    "status": "ok",
+    "word": "漏",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2708,
+      "notebook": 713
+    },
+    "rank": 1959,
+    "source": "Hanzii"
+  },
+  "密": {
+    "status": "ok",
+    "word": "密",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 925,
+      "notebook": 107
+    },
+    "rank": 5414,
+    "source": "Hanzii"
+  },
+  "封": {
+    "status": "ok",
+    "word": "封",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4029,
+      "notebook": 646
+    },
+    "rank": 1178,
+    "source": "Hanzii"
+  },
+  "化": {
+    "status": "ok",
+    "word": "化",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2431,
+      "notebook": 267
+    },
+    "rank": 2213,
+    "source": "Hanzii"
+  },
+  "趣": {
+    "status": "ok",
+    "word": "趣",
+    "hskLevel": "",
+    "topicId": "3, 10",
+    "topicLabel": "Sở thích · Sở thích và quyết định",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2001,
+      "notebook": 199
+    },
+    "rank": 2714,
+    "source": "Hanzii"
+  },
+  "取": {
+    "status": "ok",
+    "word": "取",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9481,
+      "notebook": 1858
+    },
+    "rank": 182,
+    "source": "Hanzii"
+  },
+  "位": {
+    "status": "ok",
+    "word": "位",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6361,
+      "notebook": 1350
+    },
+    "rank": 511,
+    "source": "Hanzii"
+  },
+  "约": {
+    "status": "ok",
+    "word": "约",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5355,
+      "notebook": 910
+    },
+    "rank": 732,
+    "source": "Hanzii"
+  },
+  "犯": {
+    "status": "ok",
+    "word": "犯",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1965,
+      "notebook": 477
+    },
+    "rank": 2765,
+    "source": "Hanzii"
+  },
+  "与": {
+    "status": "ok",
+    "word": "与",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8840,
+      "notebook": 1320
+    },
+    "rank": 242,
+    "source": "Hanzii"
+  },
+  "提": {
+    "status": "ok",
+    "word": "提",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7261,
+      "notebook": 1413
+    },
+    "rank": 380,
+    "source": "Hanzii"
+  },
+  "渐": {
+    "status": "ok",
+    "word": "渐",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 873,
+      "notebook": 76
+    },
+    "rank": 5682,
+    "source": "Hanzii"
+  },
+  "购": {
+    "status": "ok",
+    "word": "购",
+    "hskLevel": "7-9",
+    "topicId": "14, 56",
+    "topicLabel": "Kinh doanh · Mua sắm",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1251,
+      "notebook": 139
+    },
+    "rank": 4209,
+    "source": "Hanzii"
+  },
+  "勾": {
+    "status": "ok",
+    "word": "勾",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 837,
+      "notebook": 89
+    },
+    "rank": 5897,
+    "source": "Hanzii"
+  },
+  "较": {
+    "status": "ok",
+    "word": "较",
+    "hskLevel": "3",
+    "topicId": "11",
+    "topicLabel": "Ngôn ngữ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3162,
+      "notebook": 261
+    },
+    "rank": 1604,
+    "source": "Hanzii"
+  },
+  "何": {
+    "status": "ok",
+    "word": "何",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1805,
+      "notebook": 148
+    },
+    "rank": 2967,
+    "source": "Hanzii"
+  },
+  "困": {
+    "status": "ok",
+    "word": "困",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5364,
+      "notebook": 1227
+    },
+    "rank": 728,
+    "source": "Hanzii"
+  },
+  "害": {
+    "status": "ok",
+    "word": "害",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1971,
+      "notebook": 287
+    },
+    "rank": 2752,
+    "source": "Hanzii"
+  },
+  "向": {
+    "status": "ok",
+    "word": "向",
+    "hskLevel": "2",
+    "topicId": "21",
+    "topicLabel": "Địa lý",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9249,
+      "notebook": 1226
+    },
+    "rank": 209,
+    "source": "Hanzii"
+  },
+  "寻": {
+    "status": "ok",
+    "word": "寻",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1597,
+      "notebook": 154
+    },
+    "rank": 3353,
+    "source": "Hanzii"
+  },
+  "助": {
+    "status": "ok",
+    "word": "助",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1709,
+      "notebook": 149
+    },
+    "rank": 3135,
+    "source": "Hanzii"
+  },
+  "纪": {
+    "status": "ok",
+    "word": "纪",
+    "hskLevel": "",
+    "topicId": "16, 42, 67",
+    "topicLabel": "Giáo dục · Giai đoạn cuộc đời · Sự nghiệp",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1143,
+      "notebook": 74
+    },
+    "rank": 4580,
+    "source": "Hanzii"
+  },
+  "利": {
+    "status": "ok",
+    "word": "利",
+    "hskLevel": "6",
+    "topicId": "14",
+    "topicLabel": "Kinh doanh",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1805,
+      "notebook": 182
+    },
+    "rank": 2968,
+    "source": "Hanzii"
+  },
+  "猜": {
+    "status": "ok",
+    "word": "猜",
+    "hskLevel": "5",
+    "topicId": "32",
+    "topicLabel": "Hoài nghi và khẳng định",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4991,
+      "notebook": 1468
+    },
+    "rank": 841,
+    "source": "Hanzii"
+  },
+  "寄": {
+    "status": "ok",
+    "word": "寄",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9144,
+      "notebook": 2048
+    },
+    "rank": 221,
+    "source": "Hanzii"
+  },
+  "都": {
+    "status": "ok",
+    "word": "都",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 14598,
+      "notebook": 2320
+    },
+    "rank": 32,
+    "source": "Hanzii"
+  },
+  "熟": {
+    "status": "ok",
+    "word": "熟",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5235,
+      "notebook": 959
+    },
+    "rank": 765,
+    "source": "Hanzii"
+  },
+  "点": {
+    "status": "ok",
+    "word": "点",
+    "hskLevel": "1",
+    "topicId": "6, 9, 11, 13, 74",
+    "topicLabel": "Thể thao · Toán học · Ngôn ngữ · Ý kiến và tranh luận · Phương tiện giao thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9137,
+      "notebook": 1915
+    },
+    "rank": 223,
+    "source": "Hanzii"
+  },
+  "袍": {
+    "status": "ok",
+    "word": "袍",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 198,
+      "notebook": 35
+    },
+    "rank": 16029,
+    "source": "Hanzii"
+  },
+  "项": {
+    "status": "ok",
+    "word": "项",
+    "hskLevel": "4",
+    "topicId": "30, 56",
+    "topicLabel": "Tin tức truyền hình và phát thanh · Mua sắm",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3830,
+      "notebook": 706
+    },
+    "rank": 1257,
+    "source": "Hanzii"
+  },
+  "落": {
+    "status": "ok",
+    "word": "落",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4539,
+      "notebook": 869
+    },
+    "rank": 963,
+    "source": "Hanzii"
+  },
+  "奖": {
+    "status": "ok",
+    "word": "奖",
+    "hskLevel": "4",
+    "topicId": "10, 16, 27",
+    "topicLabel": "Sở thích và quyết định · Giáo dục · Tiền tệ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2123,
+      "notebook": 315
+    },
+    "rank": 2557,
+    "source": "Hanzii"
+  },
+  "拉": {
+    "status": "ok",
+    "word": "拉",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5825,
+      "notebook": 1250
+    },
+    "rank": 623,
+    "source": "Hanzii"
+  },
+  "沉": {
+    "status": "ok",
+    "word": "沉",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2156,
+      "notebook": 352
+    },
+    "rank": 2515,
+    "source": "Hanzii"
+  },
+  "锁": {
+    "status": "ok",
+    "word": "锁",
+    "hskLevel": "5",
+    "topicId": "1, 6, 13, 69, 70, 76",
+    "topicLabel": "Kiến trúc · Thể thao · Ý kiến và tranh luận · Ngoại hình · Gia đình · Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2666,
+      "notebook": 773
+    },
+    "rank": 1989,
+    "source": "Hanzii"
+  },
+  "拎": {
+    "status": "ok",
+    "word": "拎",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 658,
+      "notebook": 245
+    },
+    "rank": 7118,
+    "source": "Hanzii"
+  },
+  "背": {
+    "status": "ok",
+    "word": "背",
+    "hskLevel": "2",
+    "topicId": "52",
+    "topicLabel": "Cơ thể",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6376,
+      "notebook": 1364
+    },
+    "rank": 506,
+    "source": "Hanzii"
+  },
+  "仍": {
+    "status": "ok",
+    "word": "仍",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2946,
+      "notebook": 378
+    },
+    "rank": 1783,
+    "source": "Hanzii"
+  },
+  "算": {
+    "status": "ok",
+    "word": "算",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5733,
+      "notebook": 911
+    },
+    "rank": 642,
+    "source": "Hanzii"
+  },
+  "松": {
+    "status": "ok",
+    "word": "松",
+    "hskLevel": "4",
+    "topicId": "23, 64",
+    "topicLabel": "Thời trang và phong cách · Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2079,
+      "notebook": 284
+    },
+    "rank": 2605,
+    "source": "Hanzii"
+  },
+  "毌": {
+    "status": "ok",
+    "word": "毌",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 66,
+      "notebook": 5
+    },
+    "rank": 30824,
+    "source": "Hanzii"
+  },
+  "格": {
+    "status": "ok",
+    "word": "格",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1391,
+      "notebook": 105
+    },
+    "rank": 3823,
+    "source": "Hanzii"
+  },
+  "质": {
+    "status": "ok",
+    "word": "质",
+    "hskLevel": "",
+    "topicId": "64",
+    "topicLabel": "Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1286,
+      "notebook": 89
+    },
+    "rank": 4099,
+    "source": "Hanzii"
+  },
+  "各种": {
+    "status": "ok",
+    "word": "各种",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ ghép",
+    "popularity": {
+      "search": 1117,
+      "notebook": 389
+    },
+    "rank": 4672,
+    "source": "Hanzii"
+  },
+  "结": {
+    "status": "ok",
+    "word": "结",
+    "hskLevel": "4",
+    "topicId": "9, 58, 69",
+    "topicLabel": "Toán học · Cảm xúc · Ngoại hình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2895,
+      "notebook": 348
+    },
+    "rank": 1818,
+    "source": "Hanzii"
+  },
+  "逛": {
+    "status": "ok",
+    "word": "逛",
+    "hskLevel": "4",
+    "topicId": "3, 19, 56",
+    "topicLabel": "Sở thích · Kỳ nghỉ · Mua sắm",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5193,
+      "notebook": 1361
+    },
+    "rank": 780,
+    "source": "Hanzii"
+  },
+  "告": {
+    "status": "ok",
+    "word": "告",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1876,
+      "notebook": 154
+    },
+    "rank": 2879,
+    "source": "Hanzii"
+  },
+  "报": {
+    "status": "ok",
+    "word": "报",
+    "hskLevel": "3",
+    "topicId": "30",
+    "topicLabel": "Tin tức truyền hình và phát thanh",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3416,
+      "notebook": 551
+    },
+    "rank": 1462,
+    "source": "Hanzii"
+  },
+  "讲": {
+    "status": "ok",
+    "word": "讲",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7413,
+      "notebook": 1518
+    },
+    "rank": 361,
+    "source": "Hanzii"
+  },
+  "井": {
+    "status": "ok",
+    "word": "井",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1761,
+      "notebook": 284
+    },
+    "rank": 3047,
+    "source": "Hanzii"
+  },
+  "怎": {
+    "status": "ok",
+    "word": "怎",
+    "hskLevel": "",
+    "topicId": "11",
+    "topicLabel": "Ngôn ngữ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1951,
+      "notebook": 169
+    },
+    "rank": 2782,
+    "source": "Hanzii"
+  },
+  "什": {
+    "status": "ok",
+    "word": "什",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1711,
+      "notebook": 199
+    },
+    "rank": 3132,
+    "source": "Hanzii"
+  },
+  "直": {
+    "status": "ok",
+    "word": "直",
+    "hskLevel": "3",
+    "topicId": "10, 25, 36, 51, 64, 69",
+    "topicLabel": "Sở thích và quyết định · Màu sắc và hình dạng · Thức uống có cồn · Con người và xã hội · Đặc điểm cá nhân · Ngoại hình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4082,
+      "notebook": 413
+    },
+    "rank": 1155,
+    "source": "Hanzii"
+  },
+  "终": {
+    "status": "ok",
+    "word": "终",
+    "hskLevel": "",
+    "topicId": "6, 38",
+    "topicLabel": "Thể thao · Văn học và viết lách",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1774,
+      "notebook": 163
+    },
+    "rank": 3023,
+    "source": "Hanzii"
+  },
+  "冬": {
+    "status": "ok",
+    "word": "冬",
+    "hskLevel": "",
+    "topicId": "44, 46",
+    "topicLabel": "Thời gian · Khí hậu",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1978,
+      "notebook": 344
+    },
+    "rank": 2742,
+    "source": "Hanzii"
+  },
+  "允": {
+    "status": "ok",
+    "word": "允",
+    "hskLevel": "",
+    "topicId": "7, 57",
+    "topicLabel": "Trao đổi thảo luận · Quyền hạn và nghĩa vụ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 851,
+      "notebook": 55
+    },
+    "rank": 5806,
+    "source": "Hanzii"
+  },
+  "站": {
+    "status": "ok",
+    "word": "站",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7141,
+      "notebook": 1796
+    },
+    "rank": 396,
+    "source": "Hanzii"
+  },
+  "铁": {
+    "status": "ok",
+    "word": "铁",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2346,
+      "notebook": 304
+    },
+    "rank": 2296,
+    "source": "Hanzii"
+  },
+  "适": {
+    "status": "ok",
+    "word": "适",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1563,
+      "notebook": 99
+    },
+    "rank": 3440,
+    "source": "Hanzii"
+  },
+  "应": {
+    "status": "ok",
+    "word": "应",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2842,
+      "notebook": 245
+    },
+    "rank": 1861,
+    "source": "Hanzii"
+  },
+  "亮": {
+    "status": "ok",
+    "word": "亮",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4722,
+      "notebook": 1144
+    },
+    "rank": 912,
+    "source": "Hanzii"
+  },
+  "等": {
+    "status": "ok",
+    "word": "等",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 12252,
+      "notebook": 2385
+    },
+    "rank": 72,
+    "source": "Hanzii"
+  },
+  "故": {
+    "status": "ok",
+    "word": "故",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2464,
+      "notebook": 205
+    },
+    "rank": 2185,
+    "source": "Hanzii"
+  },
+  "事": {
+    "status": "ok",
+    "word": "事",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8817,
+      "notebook": 1273
+    },
+    "rank": 247,
+    "source": "Hanzii"
+  },
+  "煮": {
+    "status": "ok",
+    "word": "煮",
+    "hskLevel": "6",
+    "topicId": "20",
+    "topicLabel": "Nấu ăn và chế độ ăn uống",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3156,
+      "notebook": 1039
+    },
+    "rank": 1610,
+    "source": "Hanzii"
+  },
+  "煲": {
+    "status": "ok",
+    "word": "煲",
+    "hskLevel": "7-9",
+    "topicId": "20, 22, 34, 59, 68",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Làm vườn · Thực phẩm · Vấn đề xã hội · Các môn thể thao khác",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 308,
+      "notebook": 63
+    },
+    "rank": 12128,
+    "source": "Hanzii"
+  },
+  "围": {
+    "status": "ok",
+    "word": "围",
+    "hskLevel": "3",
+    "topicId": "1",
+    "topicLabel": "Kiến trúc",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1709,
+      "notebook": 270
+    },
+    "rank": 3136,
+    "source": "Hanzii"
+  },
+  "观": {
+    "status": "ok",
+    "word": "观",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1628,
+      "notebook": 144
+    },
+    "rank": 3291,
+    "source": "Hanzii"
+  },
+  "检": {
+    "status": "ok",
+    "word": "检",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1110,
+      "notebook": 118
+    },
+    "rank": 4696,
+    "source": "Hanzii"
+  },
+  "静": {
+    "status": "ok",
+    "word": "静",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2548,
+      "notebook": 235
+    },
+    "rank": 2113,
+    "source": "Hanzii"
+  },
+  "庙": {
+    "status": "ok",
+    "word": "庙",
+    "hskLevel": "7-9",
+    "topicId": "1, 52, 71",
+    "topicLabel": "Kiến trúc · Cơ thể · Tôn giáo và lễ hội",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 683,
+      "notebook": 214
+    },
+    "rank": 6919,
+    "source": "Hanzii"
+  },
+  "董": {
+    "status": "ok",
+    "word": "董",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 661,
+      "notebook": 42
+    },
+    "rank": 7100,
+    "source": "Hanzii"
+  },
+  "表": {
+    "status": "ok",
+    "word": "表",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4563,
+      "notebook": 611
+    },
+    "rank": 953,
+    "source": "Hanzii"
+  },
+  "河": {
+    "status": "ok",
+    "word": "河",
+    "hskLevel": "2",
+    "topicId": "5, 21",
+    "topicLabel": "Không gian · Địa lý",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2942,
+      "notebook": 646
+    },
+    "rank": 1786,
+    "source": "Hanzii"
+  },
+  "楼": {
+    "status": "ok",
+    "word": "楼",
+    "hskLevel": "1",
+    "topicId": "1",
+    "topicLabel": "Kiến trúc",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6966,
+      "notebook": 1876
+    },
+    "rank": 418,
+    "source": "Hanzii"
+  },
+  "路": {
+    "status": "ok",
+    "word": "路",
+    "hskLevel": "1",
+    "topicId": "76",
+    "topicLabel": "Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6353,
+      "notebook": 1342
+    },
+    "rank": 515,
+    "source": "Hanzii"
+  },
+  "赶": {
+    "status": "ok",
+    "word": "赶",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6534,
+      "notebook": 1230
+    },
+    "rank": 482,
+    "source": "Hanzii"
+  },
+  "官": {
+    "status": "ok",
+    "word": "官",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1653,
+      "notebook": 334
+    },
+    "rank": 3246,
+    "source": "Hanzii"
+  },
+  "圣": {
+    "status": "ok",
+    "word": "圣",
+    "hskLevel": "",
+    "topicId": "64, 71",
+    "topicLabel": "Đặc điểm cá nhân · Tôn giáo và lễ hội",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 990,
+      "notebook": 99
+    },
+    "rank": 5148,
+    "source": "Hanzii"
+  },
+  "旡": {
+    "status": "ok",
+    "word": "旡",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 157,
+      "notebook": 30
+    },
+    "rank": 18492,
+    "source": "Hanzii"
+  },
+  "辛": {
+    "status": "ok",
+    "word": "辛",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1493,
+      "notebook": 157
+    },
+    "rank": 3593,
+    "source": "Hanzii"
+  },
+  "苦": {
+    "status": "ok",
+    "word": "苦",
+    "hskLevel": "4",
+    "topicId": "20, 58",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Cảm xúc",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3523,
+      "notebook": 1199
+    },
+    "rank": 1405,
+    "source": "Hanzii"
+  },
+  "馆": {
+    "status": "ok",
+    "word": "馆",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2860,
+      "notebook": 372
+    },
+    "rank": 1852,
+    "source": "Hanzii"
+  },
+  "既": {
+    "status": "ok",
+    "word": "既",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8551,
+      "notebook": 970
+    },
+    "rank": 268,
+    "source": "Hanzii"
+  },
+  "即": {
+    "status": "ok",
+    "word": "即",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4921,
+      "notebook": 412
+    },
+    "rank": 862,
+    "source": "Hanzii"
+  },
+  "必": {
+    "status": "ok",
+    "word": "必",
+    "hskLevel": "5",
+    "topicId": "12, 57",
+    "topicLabel": "Lời khuyên · Quyền hạn và nghĩa vụ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2541,
+      "notebook": 241
+    },
+    "rank": 2121,
+    "source": "Hanzii"
+  },
+  "产": {
+    "status": "ok",
+    "word": "产",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1429,
+      "notebook": 115
+    },
+    "rank": 3739,
+    "source": "Hanzii"
+  },
+  "采": {
+    "status": "ok",
+    "word": "采",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2004,
+      "notebook": 279
+    },
+    "rank": 2706,
+    "source": "Hanzii"
+  },
+  "价": {
+    "status": "ok",
+    "word": "价",
+    "hskLevel": "5",
+    "topicId": "14, 27, 56, 68",
+    "topicLabel": "Kinh doanh · Tiền tệ · Mua sắm · Các môn thể thao khác",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1347,
+      "notebook": 140
+    },
+    "rank": 3930,
+    "source": "Hanzii"
+  },
+  "弄": {
+    "status": "ok",
+    "word": "弄",
+    "hskLevel": "2",
+    "topicId": "6",
+    "topicLabel": "Thể thao",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6241,
+      "notebook": 1185
+    },
+    "rank": 533,
+    "source": "Hanzii"
+  },
+  "数": {
+    "status": "ok",
+    "word": "数",
+    "hskLevel": "2",
+    "topicId": "9, 11, 77",
+    "topicLabel": "Toán học · Ngôn ngữ · Điện thoại, email, internet",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7467,
+      "notebook": 1197
+    },
+    "rank": 353,
+    "source": "Hanzii"
+  },
+  "认": {
+    "status": "ok",
+    "word": "认",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2229,
+      "notebook": 244
+    },
+    "rank": 2416,
+    "source": "Hanzii"
+  },
+  "真": {
+    "status": "ok",
+    "word": "真",
+    "hskLevel": "1",
+    "topicId": "11, 32",
+    "topicLabel": "Ngôn ngữ · Hoài nghi và khẳng định",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 10859,
+      "notebook": 1738
+    },
+    "rank": 124,
+    "source": "Hanzii"
+  },
+  "颗": {
+    "status": "ok",
+    "word": "颗",
+    "hskLevel": "5",
+    "topicId": "11",
+    "topicLabel": "Ngôn ngữ",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2802,
+      "notebook": 678
+    },
+    "rank": 1897,
+    "source": "Hanzii"
+  },
+  "辆": {
+    "status": "ok",
+    "word": "辆",
+    "hskLevel": "2",
+    "topicId": "74, 76",
+    "topicLabel": "Phương tiện giao thông · Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4861,
+      "notebook": 1400
+    },
+    "rank": 872,
+    "source": "Hanzii"
+  },
+  "闻": {
+    "status": "ok",
+    "word": "闻",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3775,
+      "notebook": 695
+    },
+    "rank": 1286,
+    "source": "Hanzii"
+  },
+  "条": {
+    "status": "ok",
+    "word": "条",
+    "hskLevel": "2",
+    "topicId": "1, 6, 23, 70, 76",
+    "topicLabel": "Kiến trúc · Thể thao · Thời trang và phong cách · Gia đình · Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7826,
+      "notebook": 1601
+    },
+    "rank": 324,
+    "source": "Hanzii"
+  },
+  "短": {
+    "status": "ok",
+    "word": "短",
+    "hskLevel": "2",
+    "topicId": "27, 36, 69, 72",
+    "topicLabel": "Tiền tệ · Thức uống có cồn · Ngoại hình · Giải trí truyền thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6133,
+      "notebook": 1633
+    },
+    "rank": 555,
+    "source": "Hanzii"
+  },
+  "诉": {
+    "status": "ok",
+    "word": "诉",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 687,
+      "notebook": 78
+    },
+    "rank": 6895,
+    "source": "Hanzii"
+  },
+  "慢": {
+    "status": "ok",
+    "word": "慢",
+    "hskLevel": "1",
+    "topicId": "76",
+    "topicLabel": "Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6271,
+      "notebook": 1603
+    },
+    "rank": 526,
+    "source": "Hanzii"
+  },
+  "仔": {
+    "status": "ok",
+    "word": "仔",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1360,
+      "notebook": 66
+    },
+    "rank": 3898,
+    "source": "Hanzii"
+  },
+  "细": {
+    "status": "ok",
+    "word": "细",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2870,
+      "notebook": 517
+    },
+    "rank": 1839,
+    "source": "Hanzii"
+  },
+  "盒": {
+    "status": "ok",
+    "word": "盒",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2798,
+      "notebook": 637
+    },
+    "rank": 1902,
+    "source": "Hanzii"
+  },
+  "斤斧": {
+    "status": "ok",
+    "word": "斤斧",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ ghép",
+    "popularity": {
+      "search": 3,
+      "notebook": 0
+    },
+    "rank": 120475,
+    "source": "Hanzii"
+  },
+  "黑": {
+    "status": "ok",
+    "word": "黑",
+    "hskLevel": "2",
+    "topicId": "25, 51",
+    "topicLabel": "Màu sắc và hình dạng · Con người và xã hội",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5552,
+      "notebook": 1199
+    },
+    "rank": 691,
+    "source": "Hanzii"
+  },
+  "漂": {
+    "status": "ok",
+    "word": "漂",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1748,
+      "notebook": 206
+    },
+    "rank": 3069,
+    "source": "Hanzii"
+  },
+  "帽": {
+    "status": "ok",
+    "word": "帽",
+    "hskLevel": "",
+    "topicId": "6, 23, 52",
+    "topicLabel": "Thể thao · Thời trang và phong cách · Cơ thể",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 955,
+      "notebook": 108
+    },
+    "rank": 5289,
+    "source": "Hanzii"
+  },
+  "冒": {
+    "status": "ok",
+    "word": "冒",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2166,
+      "notebook": 275
+    },
+    "rank": 2498,
+    "source": "Hanzii"
+  },
+  "便": {
+    "status": "ok",
+    "word": "便",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6217,
+      "notebook": 612
+    },
+    "rank": 541,
+    "source": "Hanzii"
+  },
+  "宜": {
+    "status": "ok",
+    "word": "宜",
+    "hskLevel": "",
+    "topicId": "12, 13, 32",
+    "topicLabel": "Lời khuyên · Ý kiến và tranh luận · Hoài nghi và khẳng định",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1657,
+      "notebook": 159
+    },
+    "rank": 3240,
+    "source": "Hanzii"
+  },
+  "异": {
+    "status": "ok",
+    "word": "异",
+    "hskLevel": "",
+    "topicId": "13",
+    "topicLabel": "Ý kiến và tranh luận",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1189,
+      "notebook": 115
+    },
+    "rank": 4411,
+    "source": "Hanzii"
+  },
+  "沙": {
+    "status": "ok",
+    "word": "沙",
+    "hskLevel": "",
+    "topicId": "1, 19, 21, 28",
+    "topicLabel": "Kiến trúc · Kỳ nghỉ · Địa lý · Vật lý và hóa học",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1433,
+      "notebook": 126
+    },
+    "rank": 3721,
+    "source": "Hanzii"
+  },
+  "受": {
+    "status": "ok",
+    "word": "受",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4191,
+      "notebook": 573
+    },
+    "rank": 1116,
+    "source": "Hanzii"
+  },
+  "扶": {
+    "status": "ok",
+    "word": "扶",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3062,
+      "notebook": 818
+    },
+    "rank": 1682,
+    "source": "Hanzii"
+  },
+  "幸": {
+    "status": "ok",
+    "word": "幸",
+    "hskLevel": "",
+    "topicId": "15",
+    "topicLabel": "Thành công",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1499,
+      "notebook": 104
+    },
+    "rank": 3579,
+    "source": "Hanzii"
+  },
+  "勤": {
+    "status": "ok",
+    "word": "勤",
+    "hskLevel": "",
+    "topicId": "64",
+    "topicLabel": "Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1580,
+      "notebook": 121
+    },
+    "rank": 3394,
+    "source": "Hanzii"
+  },
+  "坏": {
+    "status": "ok",
+    "word": "坏",
+    "hskLevel": "1",
+    "topicId": "46, 58, 62, 64",
+    "topicLabel": "Khí hậu · Cảm xúc · Vấn đề sức khỏe · Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7265,
+      "notebook": 1653
+    },
+    "rank": 379,
+    "source": "Hanzii"
+  },
+  "身": {
+    "status": "ok",
+    "word": "身",
+    "hskLevel": "",
+    "topicId": "23, 43, 52, 69, 76",
+    "topicLabel": "Thời trang và phong cách · Tội lỗi và hình phạt · Cơ thể · Ngoại hình · Vận tải",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2790,
+      "notebook": 436
+    },
+    "rank": 1907,
+    "source": "Hanzii"
+  },
+  "章": {
+    "status": "ok",
+    "word": "章",
+    "hskLevel": "6",
+    "topicId": "31, 38, 44",
+    "topicLabel": "Lịch sử · Văn học và viết lách · Thời gian",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1590,
+      "notebook": 162
+    },
+    "rank": 3373,
+    "source": "Hanzii"
+  },
+  "漫": {
+    "status": "ok",
+    "word": "漫",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 622,
+      "notebook": 83
+    },
+    "rank": 7416,
+    "source": "Hanzii"
+  },
+  "轻": {
+    "status": "ok",
+    "word": "轻",
+    "hskLevel": "2",
+    "topicId": "20, 25, 28, 38, 67, 70",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Màu sắc và hình dạng · Vật lý và hóa học · Văn học và viết lách · Sự nghiệp · Gia đình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6253,
+      "notebook": 1384
+    },
+    "rank": 532,
+    "source": "Hanzii"
+  },
+  "识": {
+    "status": "ok",
+    "word": "识",
+    "hskLevel": "6",
+    "topicId": "16",
+    "topicLabel": "Giáo dục",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1711,
+      "notebook": 186
+    },
+    "rank": 3129,
+    "source": "Hanzii"
+  },
+  "挺": {
+    "status": "ok",
+    "word": "挺",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9285,
+      "notebook": 1727
+    },
+    "rank": 204,
+    "source": "Hanzii"
+  },
+  "消": {
+    "status": "ok",
+    "word": "消",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1978,
+      "notebook": 122
+    },
+    "rank": 2741,
+    "source": "Hanzii"
+  },
+  "屉": {
+    "status": "ok",
+    "word": "屉",
+    "hskLevel": "",
+    "topicId": "70",
+    "topicLabel": "Gia đình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 123,
+      "notebook": 21
+    },
+    "rank": 21417,
+    "source": "Hanzii"
+  },
+  "零": {
+    "status": "ok",
+    "word": "零",
+    "hskLevel": "1",
+    "topicId": "46",
+    "topicLabel": "Khí hậu",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 9403,
+      "notebook": 1625
+    },
+    "rank": 187,
+    "source": "Hanzii"
+  },
+  "闲": {
+    "status": "ok",
+    "word": "闲",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2277,
+      "notebook": 489
+    },
+    "rank": 2367,
+    "source": "Hanzii"
+  },
+  "擦": {
+    "status": "ok",
+    "word": "擦",
+    "hskLevel": "4",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6919,
+      "notebook": 1496
+    },
+    "rank": 425,
+    "source": "Hanzii"
+  },
+  "精": {
+    "status": "ok",
+    "word": "精",
+    "hskLevel": "6",
+    "topicId": "28",
+    "topicLabel": "Vật lý và hóa học",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2020,
+      "notebook": 147
+    },
+    "rank": 2680,
+    "source": "Hanzii"
+  },
+  "神": {
+    "status": "ok",
+    "word": "神",
+    "hskLevel": "5",
+    "topicId": "71, 72",
+    "topicLabel": "Tôn giáo và lễ hội · Giải trí truyền thông",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1742,
+      "notebook": 233
+    },
+    "rank": 3084,
+    "source": "Hanzii"
+  },
+  "孤": {
+    "status": "ok",
+    "word": "孤",
+    "hskLevel": "",
+    "topicId": "51, 58",
+    "topicLabel": "Con người và xã hội · Cảm xúc",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 724,
+      "notebook": 40
+    },
+    "rank": 6616,
+    "source": "Hanzii"
+  },
+  "暖": {
+    "status": "ok",
+    "word": "暖",
+    "hskLevel": "5",
+    "topicId": "20, 32, 46, 64",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Hoài nghi và khẳng định · Khí hậu · Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2412,
+      "notebook": 422
+    },
+    "rank": 2237,
+    "source": "Hanzii"
+  },
+  "倒": {
+    "status": "ok",
+    "word": "倒",
+    "hskLevel": "2",
+    "topicId": "20",
+    "topicLabel": "Nấu ăn và chế độ ăn uống",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7961,
+      "notebook": 1423
+    },
+    "rank": 311,
+    "source": "Hanzii"
+  },
+  "谦": {
+    "status": "ok",
+    "word": "谦",
+    "hskLevel": "",
+    "topicId": "64",
+    "topicLabel": "Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 645,
+      "notebook": 41
+    },
+    "rank": 7223,
+    "source": "Hanzii"
+  },
+  "虚": {
+    "status": "ok",
+    "word": "虚",
+    "hskLevel": "7-9",
+    "topicId": "60",
+    "topicLabel": "Máy tính",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1611,
+      "notebook": 152
+    },
+    "rank": 3331,
+    "source": "Hanzii"
+  },
+  "厕": {
+    "status": "ok",
+    "word": "厕",
+    "hskLevel": "",
+    "topicId": "70",
+    "topicLabel": "Gia đình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 502,
+      "notebook": 22
+    },
+    "rank": 8699,
+    "source": "Hanzii"
+  },
+  "憋": {
+    "status": "ok",
+    "word": "憋",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1467,
+      "notebook": 525
+    },
+    "rank": 3644,
+    "source": "Hanzii"
+  },
+  "相": {
+    "status": "ok",
+    "word": "相",
+    "hskLevel": "",
+    "topicId": "51",
+    "topicLabel": "Con người và xã hội",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4457,
+      "notebook": 281
+    },
+    "rank": 1003,
+    "source": "Hanzii"
+  },
+  "香": {
+    "status": "ok",
+    "word": "香",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4559,
+      "notebook": 984
+    },
+    "rank": 956,
+    "source": "Hanzii"
+  },
+  "炒": {
+    "status": "ok",
+    "word": "炒",
+    "hskLevel": "6",
+    "topicId": "20",
+    "topicLabel": "Nấu ăn và chế độ ăn uống",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3016,
+      "notebook": 981
+    },
+    "rank": 1723,
+    "source": "Hanzii"
+  },
+  "嫩": {
+    "status": "ok",
+    "word": "嫩",
+    "hskLevel": "7-9",
+    "topicId": "20, 40, 62, 64",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Vận tải đường thủy · Vấn đề sức khỏe · Đặc điểm cá nhân",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1802,
+      "notebook": 607
+    },
+    "rank": 2976,
+    "source": "Hanzii"
+  },
+  "饮": {
+    "status": "ok",
+    "word": "饮",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1617,
+      "notebook": 150
+    },
+    "rank": 3319,
+    "source": "Hanzii"
+  },
+  "据": {
+    "status": "ok",
+    "word": "据",
+    "hskLevel": "6",
+    "topicId": "13",
+    "topicLabel": "Ý kiến và tranh luận",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2013,
+      "notebook": 282
+    },
+    "rank": 2688,
+    "source": "Hanzii"
+  },
+  "根": {
+    "status": "ok",
+    "word": "根",
+    "hskLevel": "4",
+    "topicId": "9, 34, 52, 63, 73",
+    "topicLabel": "Toán học · Thực phẩm · Cơ thể · Thực vật · Nhân tố và tác động",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 3826,
+      "notebook": 581
+    },
+    "rank": 1258,
+    "source": "Hanzii"
+  },
+  "厚": {
+    "status": "ok",
+    "word": "厚",
+    "hskLevel": "4",
+    "topicId": "20, 65, 69",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Gia đình · Ngoại hình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4562,
+      "notebook": 1202
+    },
+    "rank": 955,
+    "source": "Hanzii"
+  },
+  "穿": {
+    "status": "ok",
+    "word": "穿",
+    "hskLevel": "1",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 10818,
+      "notebook": 2022
+    },
+    "rank": 125,
+    "source": "Hanzii"
+  },
+  "套": {
+    "status": "ok",
+    "word": "套",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 8418,
+      "notebook": 1294
+    },
+    "rank": 274,
+    "source": "Hanzii"
+  },
+  "深": {
+    "status": "ok",
+    "word": "深",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 7519,
+      "notebook": 1866
+    },
+    "rank": 348,
+    "source": "Hanzii"
+  },
+  "薄": {
+    "status": "ok",
+    "word": "薄",
+    "hskLevel": "4",
+    "topicId": "20, 69",
+    "topicLabel": "Nấu ăn và chế độ ăn uống · Ngoại hình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4953,
+      "notebook": 947
+    },
+    "rank": 849,
+    "source": "Hanzii"
+  },
+  "藏": {
+    "status": "ok",
+    "word": "藏",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4119,
+      "notebook": 786
+    },
+    "rank": 1144,
+    "source": "Hanzii"
+  },
+  "跳": {
+    "status": "ok",
+    "word": "跳",
+    "hskLevel": "3",
+    "topicId": "16",
+    "topicLabel": "Giáo dục",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 4041,
+      "notebook": 634
+    },
+    "rank": 1172,
+    "source": "Hanzii"
+  },
+  "被": {
+    "status": "ok",
+    "word": "被",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 11045,
+      "notebook": 1450
+    },
+    "rank": 121,
+    "source": "Hanzii"
+  },
+  "逗": {
+    "status": "ok",
+    "word": "逗",
+    "hskLevel": "7-9",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2342,
+      "notebook": 709
+    },
+    "rank": 2300,
+    "source": "Hanzii"
+  },
+  "越": {
+    "status": "ok",
+    "word": "越",
+    "hskLevel": "2",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5992,
+      "notebook": 664
+    },
+    "rank": 575,
+    "source": "Hanzii"
+  },
+  "托": {
+    "status": "ok",
+    "word": "托",
+    "hskLevel": "6",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2149,
+      "notebook": 282
+    },
+    "rank": 2528,
+    "source": "Hanzii"
+  },
+  "摩": {
+    "status": "ok",
+    "word": "摩",
+    "hskLevel": "",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 660,
+      "notebook": 45
+    },
+    "rank": 7105,
+    "source": "Hanzii"
+  },
+  "造": {
+    "status": "ok",
+    "word": "造",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 1629,
+      "notebook": 213
+    },
+    "rank": 3286,
+    "source": "Hanzii"
+  },
+  "挂": {
+    "status": "ok",
+    "word": "挂",
+    "hskLevel": "3",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 6365,
+      "notebook": 1525
+    },
+    "rank": 510,
+    "source": "Hanzii"
+  },
+  "丢": {
+    "status": "ok",
+    "word": "丢",
+    "hskLevel": "5",
+    "topicId": "",
+    "topicLabel": "Hanzii chưa phân loại",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 5163,
+      "notebook": 1349
+    },
+    "rank": 791,
+    "source": "Hanzii"
+  },
+  "屋": {
+    "status": "ok",
+    "word": "屋",
+    "hskLevel": "5",
+    "topicId": "1, 19, 70",
+    "topicLabel": "Kiến trúc · Kỳ nghỉ · Gia đình",
+    "wordType": "Từ đơn",
+    "popularity": {
+      "search": 2860,
+      "notebook": 304
+    },
+    "rank": 1848,
+    "source": "Hanzii"
+  }
+}

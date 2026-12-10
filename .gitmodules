@@ -1,0 +1,3 @@
+[submodule "zerokey_source"]
+	path = zerokey_source
+	url = https://github.com/Cyberpradeep/ZeroKey.git

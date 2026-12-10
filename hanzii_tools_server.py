@@ -43,10 +43,13 @@ def _resolve_sync_dir() -> Path:
     configured = os.getenv("LUYEN_PHAN_XA_SYNC_DIR")
     if configured:
         return Path(configured).expanduser().resolve()
+    local = Path(__file__).resolve().parent / "Sync"
+    if local.is_dir():
+        return local
     shared = Path(r"D:\ChineseLearning\Sync")
     if shared.is_dir():
         return shared
-    return Path(__file__).resolve().parent / "Sync"
+    return local
 
 
 SYNC_DIR = _resolve_sync_dir()
@@ -1223,7 +1226,12 @@ async def sync_current(
     if category_id != SYNC_CATEGORY_ID:
         raise HTTPException(status_code=400, detail=f"App chỉ dùng category {SYNC_CATEGORY_ID}.")
     await _ensure_topic_catalog()
-    _payload, rows = _read_sync_cache(category_id)
+    payload, _rows = _read_sync_cache(category_id)
+    # Refresh stale/failed Hanzii metadata before building the response.  The
+    # bank intentionally includes popular single-character words as well as
+    # compounds, and both need search/rank metadata to pass the frontend gate.
+    metadata = await _enrich_sync_metadata(category_id, payload)
+    rows = _sync_rows(payload, metadata)
     response = _sync_response(category_id, rows, f"Đã tải {len(rows)} từ Sync đang lưu trên máy.")
     response["compoundBank"] = _compound_response(
         category_id,

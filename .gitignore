@@ -1,0 +1,8 @@
+# Machine-local runtime output
+logs/*.log
+__pycache__/
+**/__pycache__/
+*_test*/
+zerokey_source/user_data/
+zerokey_source/logs/
+zerokey_source/temp_uploads/

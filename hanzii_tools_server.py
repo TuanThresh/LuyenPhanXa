@@ -37,6 +37,9 @@ SYNC_CATEGORY_ID = 623201
 COMPOUND_MIN_SEARCH_POPULARITY = 50
 COMPOUND_MAX_RANK = 50000
 COMPOUND_MAX_CANDIDATES = 3000
+COMPOUND_MIN_LENGTH = 2
+COMPOUND_MAX_LENGTH = 4
+COMPOUND_RULE_VERSION = "hanzii-popular-compounds-2-4-v2"
 
 
 def _resolve_sync_dir() -> Path:
@@ -971,9 +974,21 @@ def _memory_words(payload: Any) -> tuple[list[str], set[str]]:
     return words, characters
 
 
+def _is_valid_compound_word(value: Any) -> bool:
+    word = _text(value)
+    character_count = _chinese_char_count(word)
+    if (
+        character_count < COMPOUND_MIN_LENGTH
+        or character_count > COMPOUND_MAX_LENGTH
+        or not CHINESE_RE.fullmatch(word)
+    ):
+        return False
+    return True
+
+
 def _is_memory_compound(value: Any, memory_characters: set[str]) -> bool:
     word = _text(value)
-    if _chinese_char_count(word) < 2 or not CHINESE_RE.fullmatch(word):
+    if not _is_valid_compound_word(word):
         return False
     return set(word).issubset(memory_characters)
 
@@ -1008,7 +1023,7 @@ def _compound_response(
 ) -> dict[str, Any]:
     rows: list[list[str]] = []
     for raw_row in cache.get("rows", []):
-        if not isinstance(raw_row, list):
+        if not isinstance(raw_row, list) or len(raw_row) < 2 or not _is_valid_compound_word(raw_row[1]):
             continue
         row = [str(value or "") for value in raw_row]
         if len(row) > 6 and row[6].strip():
@@ -1019,10 +1034,13 @@ def _compound_response(
         "categoryId": category_id,
         "rows": rows,
         "stats": stats,
+        "ruleVersion": cache.get("ruleVersion", ""),
         "popularity": {
             "minSearch": COMPOUND_MIN_SEARCH_POPULARITY,
             "maxRank": COMPOUND_MAX_RANK,
-            "rule": "search popularity >= minSearch AND rank <= maxRank",
+            "minLength": COMPOUND_MIN_LENGTH,
+            "maxLength": COMPOUND_MAX_LENGTH,
+            "rule": "compound length 2-4; when both metrics exist, search >= minSearch AND rank <= maxRank",
         },
         "message": message,
     }
@@ -1036,15 +1054,19 @@ async def _generate_compound_bank(
 ) -> dict[str, Any]:
     words, memory_characters = _memory_words(category)
     old_cache = _read_compound_cache(category_id)
+    cache_reusable = (
+        not force
+        and old_cache.get("ruleVersion") == COMPOUND_RULE_VERSION
+    )
     cached_source_keys = {
         str(value)
-        for value in old_cache.get("sourceKeys", [])
+        for value in (old_cache.get("sourceKeys", []) if cache_reusable else [])
         if str(value).strip()
     }
     source_keys = {_word_key(word) for word in words}
 
     candidate_hits: dict[str, dict[str, Any]] = {}
-    if not force:
+    if cache_reusable:
         for key, value in (old_cache.get("candidateHits") or {}).items():
             if isinstance(value, dict):
                 candidate = _text(value.get("word"))
@@ -1055,13 +1077,13 @@ async def _generate_compound_bank(
             if candidate:
                 candidate_hits[str(key)] = {"word": candidate, "hits": hits}
 
-    processed = set() if force else {
+    processed = set() if not cache_reusable else {
         str(value)
         for value in old_cache.get("processedCandidates", [])
         if str(value).strip()
     }
     accepted_by_key: dict[str, list[str]] = {}
-    if not force:
+    if cache_reusable:
         for row in old_cache.get("rows", []):
             if not isinstance(row, list) or len(row) < 2:
                 continue
@@ -1076,7 +1098,7 @@ async def _generate_compound_bank(
             entry = candidate_hits.setdefault(key, {"word": word, "hits": 0})
             entry["hits"] = (_number(entry.get("hits")) or 0) + 2
 
-    seed_words = words if force else [
+    seed_words = words if force or not cache_reusable else [
         word for word in words if _word_key(word) not in cached_source_keys
     ]
     seed_errors = 0
@@ -1184,9 +1206,12 @@ async def _generate_compound_bank(
         "pending": max(0, len(pending_keys) - len(selected_keys)),
         "minSearchPopularity": COMPOUND_MIN_SEARCH_POPULARITY,
         "maxRank": COMPOUND_MAX_RANK,
+        "minLength": COMPOUND_MIN_LENGTH,
+        "maxLength": COMPOUND_MAX_LENGTH,
     }
     cache = {
         "categoryId": category_id,
+        "ruleVersion": COMPOUND_RULE_VERSION,
         "sourceKeys": sorted(source_keys),
         "candidateHits": candidate_hits,
         "processedCandidates": sorted(processed),
@@ -1228,8 +1253,8 @@ async def sync_current(
     await _ensure_topic_catalog()
     payload, _rows = _read_sync_cache(category_id)
     # Refresh stale/failed Hanzii metadata before building the response.  The
-    # bank intentionally includes popular single-character words as well as
-    # compounds, and both need search/rank metadata to pass the frontend gate.
+    # frontend applies the popularity gate only to compound rows; single-character
+    # rows remain available even when Hanzii has no popularity metadata for them.
     metadata = await _enrich_sync_metadata(category_id, payload)
     rows = _sync_rows(payload, metadata)
     response = _sync_response(category_id, rows, f"Đã tải {len(rows)} từ Sync đang lưu trên máy.")
